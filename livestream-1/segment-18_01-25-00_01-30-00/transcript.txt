@@ -1,0 +1,120 @@
+# Segment 18: 01:25:00 → 01:30:00
+
+[01:24:58 → 01:25:02] and I think they give you a $30 30-day free trial. So, you can use it easily
+[01:25:02 → 01:25:02] free trial. So, you can use it easily
+[01:25:02 → 01:25:05] free trial. So, you can use it easily like for a month without paying.
+[01:25:05 → 01:25:05] like for a month without paying.
+[01:25:05 → 01:25:07] like for a month without paying. So, and anyways, like this is not
+[01:25:07 → 01:25:07] So, and anyways, like this is not
+[01:25:07 → 01:25:09] So, and anyways, like this is not sponsored by them, but I like personally
+[01:25:09 → 01:25:09] sponsored by them, but I like personally
+[01:25:09 → 01:25:11] sponsored by them, but I like personally have been using it uh from a very long
+[01:25:11 → 01:25:11] have been using it uh from a very long
+[01:25:11 → 01:25:31] have been using it uh from a very long time, and I am a big fan of the product.
+[01:25:31 → 01:25:34] So, let's go back on our document. We
+[01:25:34 → 01:25:35] So, let's go back on our document. We are uh
+[01:25:35 → 01:25:36] are uh
+[01:25:36 → 01:25:38] are uh done with all the steps. We are just on
+[01:25:38 → 01:25:38] done with all the steps. We are just on
+[01:25:38 → 01:25:40] done with all the steps. We are just on the last part here. I will see that if
+[01:25:40 → 01:25:40] the last part here. I will see that if
+[01:25:40 → 01:25:42] the last part here. I will see that if there are any prompts that I did not
+[01:25:42 → 01:25:42] there are any prompts that I did not
+[01:25:42 → 01:25:44] there are any prompts that I did not update over here.
+[01:25:44 → 01:25:44] update over here.
+[01:25:44 → 01:25:46] update over here. So, this is basically for debugging. I
+[01:25:46 → 01:25:46] So, this is basically for debugging. I
+[01:25:46 → 01:25:48] So, this is basically for debugging. I think for debugging you All you have to
+[01:25:48 → 01:25:48] think for debugging you All you have to
+[01:25:48 → 01:25:50] think for debugging you All you have to do is you have to just copy the error
+[01:25:50 → 01:25:50] do is you have to just copy the error
+[01:25:50 → 01:25:53] do is you have to just copy the error that you're facing. Like, uh with time
+[01:25:53 → 01:25:53] that you're facing. Like, uh with time
+[01:25:53 → 01:25:56] that you're facing. Like, uh with time you will also become much more aware
+[01:25:56 → 01:25:56] you will also become much more aware
+[01:25:56 → 01:25:58] you will also become much more aware in that sense that, you know, you will
+[01:25:58 → 01:25:58] in that sense that, you know, you will
+[01:25:58 → 01:26:00] in that sense that, you know, you will understand if some of these errors are
+[01:26:00 → 01:26:00] understand if some of these errors are
+[01:26:00 → 01:26:02] understand if some of these errors are basically uh
+[01:26:02 → 01:26:02] basically uh
+[01:26:02 → 01:26:03] basically uh you know, something that you can fix
+[01:26:03 → 01:26:03] you know, something that you can fix
+[01:26:03 → 01:26:06] you know, something that you can fix yourself. For example, the error that we
+[01:26:06 → 01:26:06] yourself. For example, the error that we
+[01:26:06 → 01:26:09] yourself. For example, the error that we were facing
+[01:26:09 → 01:26:11] Yeah, like it was basically a value
+[01:26:11 → 01:26:14] Yeah, like it was basically a value error. It could not understand like it
+[01:26:14 → 01:26:14] error. It could not understand like it
+[01:26:14 → 01:26:16] error. It could not understand like it did not find these uh
+[01:26:16 → 01:26:16] did not find these uh
+[01:26:16 → 01:26:19] did not find these uh keys that needed to be there. So, all we
+[01:26:19 → 01:26:19] keys that needed to be there. So, all we
+[01:26:19 → 01:26:22] keys that needed to be there. So, all we had to do is deploy that.
+[01:26:22 → 01:26:22] had to do is deploy that.
+[01:26:22 → 01:26:25] had to do is deploy that. But, apart from that, there might be
+[01:26:25 → 01:26:25] But, apart from that, there might be
+[01:26:25 → 01:26:28] But, apart from that, there might be some other errors where the server might
+[01:26:28 → 01:26:28] some other errors where the server might
+[01:26:28 → 01:26:30] some other errors where the server might crash out and all of that. You don't
+[01:26:30 → 01:26:30] crash out and all of that. You don't
+[01:26:30 → 01:26:32] crash out and all of that. You don't need to understand it clearly. All you
+[01:26:32 → 01:26:32] need to understand it clearly. All you
+[01:26:32 → 01:26:34] need to understand it clearly. All you have to do is just get it from the
+[01:26:34 → 01:26:35] have to do is just get it from the
+[01:26:35 → 01:26:36] have to do is just get it from the specific platform where you are facing
+[01:26:36 → 01:26:36] specific platform where you are facing
+[01:26:36 → 01:26:40] specific platform where you are facing that error, like Capso or fly.io, and
+[01:26:40 → 01:26:40] that error, like Capso or fly.io, and
+[01:26:40 → 01:26:42] that error, like Capso or fly.io, and come back to your central agent, which
+[01:26:42 → 01:26:42] come back to your central agent, which
+[01:26:42 → 01:26:45] come back to your central agent, which would be within Claude code or
+[01:26:45 → 01:26:45] would be within Claude code or
+[01:26:45 → 01:26:47] would be within Claude code or cursor, whichever you are using, and
+[01:26:47 → 01:26:47] cursor, whichever you are using, and
+[01:26:47 → 01:26:50] cursor, whichever you are using, and then take help of it with it.
+[01:26:50 → 01:26:50] then take help of it with it.
+[01:26:50 → 01:26:52] then take help of it with it. You know, sometimes even smaller models
+[01:26:52 → 01:26:53] You know, sometimes even smaller models
+[01:26:53 → 01:26:55] You know, sometimes even smaller models make mistakes there. Like, I usually use
+[01:26:55 → 01:26:55] make mistakes there. Like, I usually use
+[01:26:55 → 01:26:59] make mistakes there. Like, I usually use Composer 2.5 for simpler things, and
+[01:26:59 → 01:26:59] Composer 2.5 for simpler things, and
+[01:26:59 → 01:27:01] Composer 2.5 for simpler things, and Opus becomes really helpful when you're
+[01:27:01 → 01:27:01] Opus becomes really helpful when you're
+[01:27:01 → 01:27:03] Opus becomes really helpful when you're trying to do something complex or if
+[01:27:03 → 01:27:03] trying to do something complex or if
+[01:27:03 → 01:27:04] trying to do something complex or if you're stuck
+[01:27:04 → 01:27:04] you're stuck
+[01:27:04 → 01:27:07] you're stuck with an error for a while, then like all
+[01:27:07 → 01:27:07] with an error for a while, then like all
+[01:27:07 → 01:27:09] with an error for a while, then like all these bigger models like
+[01:27:09 → 01:27:09] these bigger models like
+[01:27:09 → 01:27:31] these bigger models like Opus 4.8 and GPT 5.5 are really helpful.
+[01:27:31 → 01:27:35] So, let's see what are the steps here.
+[01:27:35 → 01:27:38] So, let's see what are the steps here. Local Capso prep. So, let's also
+[01:27:38 → 01:27:38] Local Capso prep. So, let's also
+[01:27:38 → 01:27:41] Local Capso prep. So, let's also mention, please note
+[01:27:41 → 01:27:41] mention, please note
+[01:27:41 → 01:27:43] mention, please note we are not
+[01:27:43 → 01:27:43] we are not
+[01:27:43 → 01:27:47] we are not running the agent locally now.
+[01:27:47 → 01:27:47] running the agent locally now.
+[01:27:47 → 01:27:48] running the agent locally now. And
+[01:27:48 → 01:28:21] And directly running it on fly.io.
+[01:28:21 → 01:28:22] &gt;&gt; And
+[01:28:22 → 01:28:23] &gt;&gt; And I
+[01:28:23 → 01:28:25] I we we are just on debugging. I think it
+[01:28:25 → 01:28:25] we we are just on debugging. I think it
+[01:28:25 → 01:28:28] we we are just on debugging. I think it would take some more time.
+[01:28:28 → 01:28:28] would take some more time.
+[01:28:28 → 01:29:47] would take some more time. And with that, the step should be done.
+[01:29:48 → 01:29:50] Meanwhile meanwhile it's working on that
+[01:29:50 → 01:29:52] Meanwhile meanwhile it's working on that like uh
+[01:29:52 → 01:29:54] like uh I think one another thing that becomes
+[01:29:54 → 01:29:54] I think one another thing that becomes
+[01:29:54 → 01:29:57] I think one another thing that becomes really useful is that Capsule also
+[01:29:57 → 01:29:57] really useful is that Capsule also
+[01:29:57 → 01:29:59] really useful is that Capsule also allows you to uh
+[01:29:59 → 01:29:59] allows you to uh
+[01:29:59 → 01:30:03] allows you to uh turn your voice recordings into text.

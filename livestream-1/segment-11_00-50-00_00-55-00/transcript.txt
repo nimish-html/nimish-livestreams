@@ -1,0 +1,227 @@
+# Segment 11: 00:50:00 → 00:55:00
+
+[00:49:55 → 00:50:02] Plan for it. We have already created a capsule number.
+[00:50:02 → 00:50:04] And then I will drop the link of
+[00:50:04 → 00:50:07] And then I will drop the link of documentation of both
+[00:50:07 → 00:50:07] documentation of both
+[00:50:07 → 00:50:09] documentation of both the Hermes agent and capsule and it will
+[00:50:09 → 00:50:09] the Hermes agent and capsule and it will
+[00:50:09 → 00:50:11] the Hermes agent and capsule and it will go through the relevant parts and it
+[00:50:11 → 00:50:11] go through the relevant parts and it
+[00:50:11 → 00:50:13] go through the relevant parts and it will make out a plan.
+[00:50:13 → 00:50:13] will make out a plan.
+[00:50:13 → 00:50:18] will make out a plan. Official docs of capsule AI.
+[00:50:18 → 00:50:18] Official docs of capsule AI.
+[00:50:18 → 00:50:20] Official docs of capsule AI. Please look up
+[00:50:20 → 00:50:20] Please look up
+[00:50:20 → 00:50:24] Please look up the relevant sections.
+[00:50:24 → 00:50:27] So, I will just copy the link of the
+[00:50:27 → 00:50:29] So, I will just copy the link of the documentation from here.
+[00:50:29 → 00:50:29] documentation from here.
+[00:50:29 → 00:50:31] documentation from here. And I will paste this here. Similarly, I
+[00:50:31 → 00:50:31] And I will paste this here. Similarly, I
+[00:50:31 → 00:50:34] And I will paste this here. Similarly, I will also copy the link of the
+[00:50:34 → 00:50:34] will also copy the link of the
+[00:50:34 → 00:50:37] will also copy the link of the documentation of Hermes agent.
+[00:50:37 → 00:50:37] documentation of Hermes agent.
+[00:50:37 → 00:50:39] documentation of Hermes agent. So,
+[00:50:39 → 00:50:44] also docs of the Hermes agent and I will
+[00:50:44 → 00:50:46] also docs of the Hermes agent and I will also paste this here. Now, this is
+[00:50:46 → 00:50:46] also paste this here. Now, this is
+[00:50:46 → 00:50:49] also paste this here. Now, this is technically a bit challenging. So, I
+[00:50:49 → 00:50:49] technically a bit challenging. So, I
+[00:50:49 → 00:50:54] technically a bit challenging. So, I would want it to multitask.
+[00:50:54 → 00:50:56] I don't think so it can do planning and
+[00:50:56 → 00:50:58] I don't think so it can do planning and multitask at the same time. So, let's
+[00:50:58 → 00:50:58] multitask at the same time. So, let's
+[00:50:58 → 00:51:01] multitask at the same time. So, let's stick with planning mode. And I will use
+[00:51:01 → 00:51:01] stick with planning mode. And I will use
+[00:51:01 → 00:51:03] stick with planning mode. And I will use a better model than composer. So,
+[00:51:03 → 00:51:03] a better model than composer. So,
+[00:51:03 → 00:51:07] a better model than composer. So, composer is the native model of cursor,
+[00:51:07 → 00:51:07] composer is the native model of cursor,
+[00:51:07 → 00:51:09] composer is the native model of cursor, which is actually good for most most
+[00:51:09 → 00:51:09] which is actually good for most most
+[00:51:09 → 00:51:11] which is actually good for most most task, but not that well for complex
+[00:51:11 → 00:51:11] task, but not that well for complex
+[00:51:11 → 00:51:14] task, but not that well for complex task. I will use codex 5.3 here, which
+[00:51:14 → 00:51:14] task. I will use codex 5.3 here, which
+[00:51:14 → 00:51:16] task. I will use codex 5.3 here, which is specifically made for coding and it
+[00:51:16 → 00:51:16] is specifically made for coding and it
+[00:51:16 → 00:51:19] is specifically made for coding and it is actually pretty good. And I will then
+[00:51:19 → 00:51:19] is actually pretty good. And I will then
+[00:51:19 → 00:51:21] is actually pretty good. And I will then send the message. So, it will create the
+[00:51:21 → 00:51:21] send the message. So, it will create the
+[00:51:21 → 00:51:23] send the message. So, it will create the relevant plan.
+[00:51:23 → 00:51:23] relevant plan.
+[00:51:23 → 00:51:25] relevant plan. And then it will tell us that what are
+[00:51:25 → 00:51:25] And then it will tell us that what are
+[00:51:25 → 00:51:28] And then it will tell us that what are the next step and then it can work on
+[00:51:28 → 00:51:28] the next step and then it can work on
+[00:51:28 → 00:51:29] the next step and then it can work on all of these steps
+[00:51:29 → 00:51:29] all of these steps
+[00:51:29 → 00:51:30] all of these steps parallel.
+[00:51:30 → 00:51:30] parallel.
+[00:51:30 → 00:51:34] parallel. So, that's the next step, but this is
+[00:51:34 → 00:51:34] So, that's the next step, but this is
+[00:51:34 → 00:51:38] So, that's the next step, but this is how you basically uh
+[00:51:38 → 00:51:38] how you basically uh
+[00:51:38 → 00:51:40] how you basically uh approach any new project that you are
+[00:51:40 → 00:51:40] approach any new project that you are
+[00:51:40 → 00:51:43] approach any new project that you are trying to create with wipe coding. I
+[00:51:43 → 00:51:43] trying to create with wipe coding. I
+[00:51:43 → 00:51:45] trying to create with wipe coding. I think like most people uh
+[00:51:45 → 00:51:45] think like most people uh
+[00:51:45 → 00:51:48] think like most people uh ignore this part. Like they directly
+[00:51:48 → 00:51:48] ignore this part. Like they directly
+[00:51:48 → 00:51:52] ignore this part. Like they directly tell what the agent has to do instead.
+[00:51:52 → 00:51:52] tell what the agent has to do instead.
+[00:51:52 → 00:51:54] tell what the agent has to do instead. Or sometimes they just use the plan mode
+[00:51:54 → 00:51:54] Or sometimes they just use the plan mode
+[00:51:54 → 00:51:56] Or sometimes they just use the plan mode and then move on to the next step of
+[00:51:56 → 00:51:56] and then move on to the next step of
+[00:51:56 → 00:51:59] and then move on to the next step of building or coding. Uh I wanted to keep
+[00:51:59 → 00:51:59] building or coding. Uh I wanted to keep
+[00:51:59 → 00:52:02] building or coding. Uh I wanted to keep it build then, but then RCPB does not
+[00:52:02 → 00:52:02] it build then, but then RCPB does not
+[00:52:02 → 00:52:03] it build then, but then RCPB does not sound that good. That's why I kept it
+[00:52:03 → 00:52:03] sound that good. That's why I kept it
+[00:52:03 → 00:52:07] sound that good. That's why I kept it coding. So, uh we have RCPC. Now, uh the
+[00:52:07 → 00:52:07] coding. So, uh we have RCPC. Now, uh the
+[00:52:07 → 00:52:09] coding. So, uh we have RCPC. Now, uh the thing is that, you know, first if you
+[00:52:09 → 00:52:09] thing is that, you know, first if you
+[00:52:09 → 00:52:12] thing is that, you know, first if you focus on research, for which you can use
+[00:52:12 → 00:52:12] focus on research, for which you can use
+[00:52:12 → 00:52:15] focus on research, for which you can use tools like Perplexity and Claude, uh
+[00:52:15 → 00:52:15] tools like Perplexity and Claude, uh
+[00:52:15 → 00:52:17] tools like Perplexity and Claude, uh you know, on what you want to build,
+[00:52:17 → 00:52:17] you know, on what you want to build,
+[00:52:17 → 00:52:19] you know, on what you want to build, what are the relevant APIs or services
+[00:52:19 → 00:52:19] what are the relevant APIs or services
+[00:52:19 → 00:52:22] what are the relevant APIs or services you would need for it. And in in after
+[00:52:22 → 00:52:22] you would need for it. And in in after
+[00:52:22 → 00:52:24] you would need for it. And in in after that, if you move on to the next step,
+[00:52:24 → 00:52:24] that, if you move on to the next step,
+[00:52:24 → 00:52:26] that, if you move on to the next step, which is to collect all the relevant
+[00:52:26 → 00:52:26] which is to collect all the relevant
+[00:52:26 → 00:52:29] which is to collect all the relevant information about these technologies,
+[00:52:29 → 00:52:29] information about these technologies,
+[00:52:29 → 00:52:32] information about these technologies, like their documentation and like if you
+[00:52:32 → 00:52:32] like their documentation and like if you
+[00:52:32 → 00:52:34] like their documentation and like if you are even building something more complex
+[00:52:34 → 00:52:34] are even building something more complex
+[00:52:34 → 00:52:36] are even building something more complex than what we are building right now, you
+[00:52:36 → 00:52:36] than what we are building right now, you
+[00:52:36 → 00:52:39] than what we are building right now, you would want to first go on the specific
+[00:52:39 → 00:52:39] would want to first go on the specific
+[00:52:39 → 00:52:42] would want to first go on the specific pages of these documentation, like uh
+[00:52:42 → 00:52:43] pages of these documentation, like uh
+[00:52:43 → 00:52:45] pages of these documentation, like uh the information that we need to use
+[00:52:45 → 00:52:45] the information that we need to use
+[00:52:45 → 00:52:47] the information that we need to use specifically. For example, we want to
+[00:52:47 → 00:52:47] specifically. For example, we want to
+[00:52:47 → 00:52:52] specifically. For example, we want to send messages. So, uh if you want to uh
+[00:52:52 → 00:52:52] send messages. So, uh if you want to uh
+[00:52:52 → 00:52:55] send messages. So, uh if you want to uh be very very systematic in how you
+[00:52:55 → 00:52:55] be very very systematic in how you
+[00:52:55 → 00:52:58] be very very systematic in how you prompt your agent, you would want to uh
+[00:52:58 → 00:52:58] prompt your agent, you would want to uh
+[00:52:58 → 00:53:00] prompt your agent, you would want to uh go to the specific pages here. Like if
+[00:53:00 → 00:53:00] go to the specific pages here. Like if
+[00:53:00 → 00:53:02] go to the specific pages here. Like if you if you want your agent to also send
+[00:53:02 → 00:53:02] you if you want your agent to also send
+[00:53:02 → 00:53:03] you if you want your agent to also send images,
+[00:53:03 → 00:53:03] images,
+[00:53:03 → 00:53:06] images, then you also copy this page along with
+[00:53:06 → 00:53:06] then you also copy this page along with
+[00:53:06 → 00:53:08] then you also copy this page along with the rest of the information, so that it
+[00:53:08 → 00:53:08] the rest of the information, so that it
+[00:53:08 → 00:53:10] the rest of the information, so that it knows that it needs to focus more on
+[00:53:10 → 00:53:10] knows that it needs to focus more on
+[00:53:10 → 00:53:12] knows that it needs to focus more on this exact page.
+[00:53:12 → 00:53:12] this exact page.
+[00:53:12 → 00:53:14] this exact page. So, that is where the uh second step
+[00:53:14 → 00:53:14] So, that is where the uh second step
+[00:53:14 → 00:53:17] So, that is where the uh second step collect comes in, and then you just give
+[00:53:17 → 00:53:17] collect comes in, and then you just give
+[00:53:17 → 00:53:20] collect comes in, and then you just give the right prompt to your uh AI. You ask
+[00:53:20 → 00:53:20] the right prompt to your uh AI. You ask
+[00:53:20 → 00:53:22] the right prompt to your uh AI. You ask it to plan it. Uh you probably review it
+[00:53:22 → 00:53:22] it to plan it. Uh you probably review it
+[00:53:22 → 00:53:25] it to plan it. Uh you probably review it once, and then you just ask it to code.
+[00:53:25 → 00:53:25] once, and then you just ask it to code.
+[00:53:25 → 00:53:27] once, and then you just ask it to code. And that's mostly the process that you
+[00:53:27 → 00:53:27] And that's mostly the process that you
+[00:53:27 → 00:53:29] And that's mostly the process that you need to use, uh that I've been
+[00:53:29 → 00:53:29] need to use, uh that I've been
+[00:53:29 → 00:53:31] need to use, uh that I've been personally using, I think, uh for the
+[00:53:31 → 00:53:31] personally using, I think, uh for the
+[00:53:31 → 00:53:33] personally using, I think, uh for the first time when I heard it, it was like
+[00:53:33 → 00:53:33] first time when I heard it, it was like
+[00:53:33 → 00:53:36] first time when I heard it, it was like 2 years back when uh some guy called AI
+[00:53:36 → 00:53:36] 2 years back when uh some guy called AI
+[00:53:36 → 00:53:39] 2 years back when uh some guy called AI Jason was using this on their YouTube
+[00:53:39 → 00:53:39] Jason was using this on their YouTube
+[00:53:39 → 00:53:42] Jason was using this on their YouTube channel. And since then, like this has
+[00:53:42 → 00:53:42] channel. And since then, like this has
+[00:53:42 → 00:53:44] channel. And since then, like this has got refined, this has got better, agents
+[00:53:44 → 00:53:44] got refined, this has got better, agents
+[00:53:44 → 00:53:45] got refined, this has got better, agents has gotten better.
+[00:53:45 → 00:53:45] has gotten better.
+[00:53:45 → 00:53:47] has gotten better. But it has just remained the same. Now
+[00:53:47 → 00:53:47] But it has just remained the same. Now
+[00:53:47 → 00:53:50] But it has just remained the same. Now it is asking us a couple of questions
+[00:53:50 → 00:53:50] it is asking us a couple of questions
+[00:53:50 → 00:53:51] it is asking us a couple of questions before moving ahead. Which
+[00:53:51 → 00:53:51] before moving ahead. Which
+[00:53:51 → 00:53:53] before moving ahead. Which implementation do you want me to plan
+[00:53:53 → 00:53:53] implementation do you want me to plan
+[00:53:53 → 00:53:56] implementation do you want me to plan for? Capso official path, Capso
+[00:53:56 → 00:53:56] for? Capso official path, Capso
+[00:53:56 → 00:53:58] for? Capso official path, Capso webhooks, Capso send API integrated with
+[00:53:58 → 00:53:58] webhooks, Capso send API integrated with
+[00:53:58 → 00:54:01] webhooks, Capso send API integrated with Hermes via webhook middleware or plugin?
+[00:54:01 → 00:54:01] Hermes via webhook middleware or plugin?
+[00:54:01 → 00:54:04] Hermes via webhook middleware or plugin? Hermes built-in WhatsApp bridge? No, we
+[00:54:04 → 00:54:04] Hermes built-in WhatsApp bridge? No, we
+[00:54:04 → 00:54:06] Hermes built-in WhatsApp bridge? No, we don't want to use it.
+[00:54:06 → 00:54:06] don't want to use it.
+[00:54:06 → 00:54:08] don't want to use it. And two. So, we want to use the Capso
+[00:54:08 → 00:54:09] And two. So, we want to use the Capso
+[00:54:09 → 00:54:11] And two. So, we want to use the Capso official path because that's exactly
+[00:54:11 → 00:54:11] official path because that's exactly
+[00:54:11 → 00:54:13] official path because that's exactly what we wanted to do. We wanted to give
+[00:54:13 → 00:54:13] what we wanted to do. We wanted to give
+[00:54:13 → 00:54:15] what we wanted to do. We wanted to give our agent their own phone number. Where
+[00:54:15 → 00:54:15] our agent their own phone number. Where
+[00:54:15 → 00:54:18] our agent their own phone number. Where will the webhook endpoint run? Needed
+[00:54:18 → 00:54:18] will the webhook endpoint run? Needed
+[00:54:18 → 00:54:21] will the webhook endpoint run? Needed for HTTPS URL plus optional.
+[00:54:21 → 00:54:21] for HTTPS URL plus optional.
+[00:54:21 → 00:54:23] for HTTPS URL plus optional. So, on our existing backend server
+[00:54:23 → 00:54:23] So, on our existing backend server
+[00:54:23 → 00:54:25] So, on our existing backend server domain. So,
+[00:54:25 → 00:54:25] domain. So,
+[00:54:25 → 00:54:29] domain. So, right now we would be running this
+[00:54:29 → 00:54:29] right now we would be running this
+[00:54:29 → 00:54:31] right now we would be running this basically on our local server and then
+[00:54:31 → 00:54:31] basically on our local server and then
+[00:54:31 → 00:54:33] basically on our local server and then we will move on to fly. So, I'll just
+[00:54:33 → 00:54:33] we will move on to fly. So, I'll just
+[00:54:33 → 00:54:35] we will move on to fly. So, I'll just mention this.
+[00:54:35 → 00:54:35] mention this.
+[00:54:35 → 00:54:37] mention this. For testing,
+[00:54:37 → 00:54:37] For testing,
+[00:54:37 → 00:54:40] For testing, we will run the agent
+[00:54:40 → 00:54:40] we will run the agent
+[00:54:40 → 00:54:43] we will run the agent on our local machine.
+[00:54:43 → 00:54:43] on our local machine.
+[00:54:43 → 00:54:45] on our local machine. And after that,
+[00:54:45 → 00:54:45] And after that,
+[00:54:45 → 00:54:52] And after that, we will move on to fly.io.
+[00:54:52 → 00:54:54] And I'll just click on continue. By the
+[00:54:54 → 00:54:57] And I'll just click on continue. By the way, I will also drop this prompt in the
+[00:54:57 → 00:54:57] way, I will also drop this prompt in the
+[00:54:57 → 00:54:58] way, I will also drop this prompt in the same document.
+[00:54:58 → 00:54:59] same document.
+[00:54:59 → 00:55:00] same document. So,

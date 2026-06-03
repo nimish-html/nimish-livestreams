@@ -1,0 +1,212 @@
+# Segment 17: 01:20:00 → 01:25:00
+
+[01:19:59 → 01:20:01] Okay, and a real the plan trip. You are roughly three quarters
+[01:20:01 → 01:20:01] roughly three quarters
+[01:20:01 → 01:20:03] roughly three quarters of wiring for a live
+[01:20:03 → 01:20:03] of wiring for a live
+[01:20:03 → 01:20:05] of wiring for a live Okay.
+[01:20:05 → 01:20:08] Okay. Do the rest of the steps now.
+[01:20:08 → 01:20:08] Do the rest of the steps now.
+[01:20:08 → 01:20:18] Do the rest of the steps now. And also update the doodles.
+[01:20:18 → 01:20:20] So, this is probably the final stretch
+[01:20:20 → 01:20:22] So, this is probably the final stretch of creating this. Like if you are stuck
+[01:20:22 → 01:20:22] of creating this. Like if you are stuck
+[01:20:22 → 01:20:23] of creating this. Like if you are stuck so far,
+[01:20:23 → 01:20:23] so far,
+[01:20:23 → 01:20:26] so far, you have already built out the agent.
+[01:20:26 → 01:20:26] you have already built out the agent.
+[01:20:26 → 01:20:28] you have already built out the agent. Like it's just
+[01:20:28 → 01:20:28] Like it's just
+[01:20:28 → 01:20:30] Like it's just a couple of more steps after which it
+[01:20:30 → 01:20:30] a couple of more steps after which it
+[01:20:30 → 01:20:32] a couple of more steps after which it should be working. If you're stuck
+[01:20:32 → 01:20:32] should be working. If you're stuck
+[01:20:32 → 01:20:35] should be working. If you're stuck somewhere in between, like you know,
+[01:20:35 → 01:20:35] somewhere in between, like you know,
+[01:20:35 → 01:20:38] somewhere in between, like you know, feel free to drop a comment.
+[01:20:38 → 01:20:38] feel free to drop a comment.
+[01:20:38 → 01:20:40] feel free to drop a comment. I would love to help you out wherever
+[01:20:40 → 01:20:40] I would love to help you out wherever
+[01:20:40 → 01:20:43] I would love to help you out wherever you are stuck.
+[01:20:46 → 01:20:47] And honestly, like if you are stuck at some
+[01:20:47 → 01:20:47] honestly, like if you are stuck at some
+[01:20:47 → 01:20:51] honestly, like if you are stuck at some point, you can just go back to that
+[01:20:51 → 01:20:51] point, you can just go back to that
+[01:20:51 → 01:20:53] point, you can just go back to that like you can
+[01:20:53 → 01:20:53] like you can
+[01:20:53 → 01:20:55] like you can basically revert all the changes that
+[01:20:55 → 01:20:55] basically revert all the changes that
+[01:20:55 → 01:20:57] basically revert all the changes that you have done within your GitHub and
+[01:20:57 → 01:20:57] you have done within your GitHub and
+[01:20:57 → 01:20:59] you have done within your GitHub and start from the last point until which
+[01:20:59 → 01:20:59] start from the last point until which
+[01:20:59 → 01:21:01] start from the last point until which like you have saved all your code
+[01:21:01 → 01:21:01] like you have saved all your code
+[01:21:01 → 01:21:03] like you have saved all your code because uh
+[01:21:03 → 01:21:03] because uh
+[01:21:03 → 01:21:05] because uh you know, this is what makes live coding
+[01:21:05 → 01:21:05] you know, this is what makes live coding
+[01:21:05 → 01:21:07] you know, this is what makes live coding fun. It's It's sort of like video games
+[01:21:07 → 01:21:07] fun. It's It's sort of like video games
+[01:21:07 → 01:21:10] fun. It's It's sort of like video games where you can keep saving checkpoints.
+[01:21:10 → 01:21:10] where you can keep saving checkpoints.
+[01:21:10 → 01:21:12] where you can keep saving checkpoints. And like if you mess up at one point,
+[01:21:12 → 01:21:12] And like if you mess up at one point,
+[01:21:12 → 01:21:14] And like if you mess up at one point, you can come back to the last checkpoint
+[01:21:14 → 01:21:14] you can come back to the last checkpoint
+[01:21:14 → 01:21:15] you can come back to the last checkpoint and try again.
+[01:21:15 → 01:21:15] and try again.
+[01:21:15 → 01:21:18] and try again. And with time like you would start keep
+[01:21:18 → 01:21:18] And with time like you would start keep
+[01:21:18 → 01:21:21] And with time like you would start keep betting getting better at it and only
+[01:21:21 → 01:21:21] betting getting better at it and only
+[01:21:21 → 01:21:24] betting getting better at it and only like at very complex or difficult levels
+[01:21:24 → 01:21:24] like at very complex or difficult levels
+[01:21:24 → 01:21:26] like at very complex or difficult levels you fail. And that is only when you have
+[01:21:26 → 01:21:26] you fail. And that is only when you have
+[01:21:26 → 01:21:31] you fail. And that is only when you have to start from the last checkpoint.
+[01:21:34 → 01:21:37] So I think it's still working on the last
+[01:21:37 → 01:21:37] I think it's still working on the last
+[01:21:37 → 01:21:39] I think it's still working on the last pieces of running this.
+[01:21:39 → 01:21:39] pieces of running this.
+[01:21:39 → 01:21:43] pieces of running this. Let's wait for it to wrap that up. But
+[01:21:43 → 01:21:43] Let's wait for it to wrap that up. But
+[01:21:43 → 01:21:44] Let's wait for it to wrap that up. But you know, from our end like we have
+[01:21:44 → 01:21:44] you know, from our end like we have
+[01:21:44 → 01:21:47] you know, from our end like we have added the capsule keys. We have put the
+[01:21:47 → 01:21:47] added the capsule keys. We have put the
+[01:21:47 → 01:21:49] added the capsule keys. We have put the secret keys in the .env file. We have
+[01:21:49 → 01:21:49] secret keys in the .env file. We have
+[01:21:49 → 01:21:52] secret keys in the .env file. We have still not tested locally because
+[01:21:52 → 01:21:52] still not tested locally because
+[01:21:52 → 01:21:55] still not tested locally because we needed a webhook to do it. So we have
+[01:21:55 → 01:21:55] we needed a webhook to do it. So we have
+[01:21:55 → 01:21:57] we needed a webhook to do it. So we have tested the Hermes agent locally. So I
+[01:21:57 → 01:21:57] tested the Hermes agent locally. So I
+[01:21:57 → 01:21:59] tested the Hermes agent locally. So I will just remove this step. We have
+[01:21:59 → 01:21:59] will just remove this step. We have
+[01:21:59 → 01:22:02] will just remove this step. We have pushed the code We have pushed the code
+[01:22:02 → 01:22:02] pushed the code We have pushed the code
+[01:22:02 → 01:22:05] pushed the code We have pushed the code to fly.io.
+[01:22:05 → 01:22:05] to fly.io.
+[01:22:05 → 01:22:08] to fly.io. code code So we have done that. Now the
+[01:22:08 → 01:22:08] code code So we have done that. Now the
+[01:22:08 → 01:22:09] code code So we have done that. Now the next step is you would be doing
+[01:22:09 → 01:22:09] next step is you would be doing
+[01:22:09 → 01:22:12] next step is you would be doing debugging. So and we are starting with
+[01:22:12 → 01:22:12] debugging. So and we are starting with
+[01:22:12 → 01:22:14] debugging. So and we are starting with that. Like now we would be testing if
+[01:22:14 → 01:22:14] that. Like now we would be testing if
+[01:22:14 → 01:22:18] that. Like now we would be testing if the agent is working and we would be
+[01:22:18 → 01:22:18] the agent is working and we would be
+[01:22:18 → 01:22:19] the agent is working and we would be debugging if there are any errors over
+[01:22:19 → 01:22:20] debugging if there are any errors over
+[01:22:20 → 01:22:21] debugging if there are any errors over there.
+[01:22:21 → 01:22:21] there.
+[01:22:21 → 01:22:23] there. So let's wait for the agent to wrap that
+[01:22:23 → 01:22:23] So let's wait for the agent to wrap that
+[01:22:23 → 01:22:27] So let's wait for the agent to wrap that up. And meanwhile, I'll just open up all
+[01:22:27 → 01:22:27] up. And meanwhile, I'll just open up all
+[01:22:27 → 01:22:31] up. And meanwhile, I'll just open up all these. I will close all these tabs.
+[01:22:31 → 01:22:31] these. I will close all these tabs.
+[01:22:31 → 01:22:34] these. I will close all these tabs. Uh this is the repository. Then uh this
+[01:22:34 → 01:22:34] Uh this is the repository. Then uh this
+[01:22:34 → 01:22:36] Uh this is the repository. Then uh this is our fly.io panel. I will keep this
+[01:22:36 → 01:22:36] is our fly.io panel. I will keep this
+[01:22:36 → 01:22:38] is our fly.io panel. I will keep this open for a while.
+[01:22:38 → 01:22:38] open for a while.
+[01:22:38 → 01:22:39] open for a while. And then let's
+[01:22:39 → 01:22:39] And then let's
+[01:22:39 → 01:22:40] And then let's keep
+[01:22:40 → 01:22:40] keep
+[01:22:40 → 01:22:42] keep tabs over here as well because we'll be
+[01:22:42 → 01:22:42] tabs over here as well because we'll be
+[01:22:42 → 01:22:45] tabs over here as well because we'll be checking the inbox to see if it's
+[01:22:45 → 01:22:45] checking the inbox to see if it's
+[01:22:45 → 01:22:47] checking the inbox to see if it's getting all our messages.
+[01:22:47 → 01:22:47] getting all our messages.
+[01:22:47 → 01:22:48] getting all our messages. And
+[01:22:48 → 01:23:20] And we'll close the rest of the things here.
+[01:23:20 → 01:23:23] So, I think it is done with one of these
+[01:23:23 → 01:23:26] So, I think it is done with one of these steps. You can also open up these panels
+[01:23:26 → 01:23:26] steps. You can also open up these panels
+[01:23:26 → 01:23:29] steps. You can also open up these panels and see what these sub agents are doing.
+[01:23:29 → 01:23:29] and see what these sub agents are doing.
+[01:23:29 → 01:23:30] and see what these sub agents are doing. Uh
+[01:23:30 → 01:23:32] Uh I don't think so everyone is using
+[01:23:32 → 01:23:32] I don't think so everyone is using
+[01:23:32 → 01:23:33] I don't think so everyone is using Cursor head like
+[01:23:33 → 01:23:33] Cursor head like
+[01:23:33 → 01:23:35] Cursor head like I see that
+[01:23:35 → 01:23:35] I see that
+[01:23:35 → 01:23:36] I see that uh
+[01:23:36 → 01:23:38] uh Shivam was using VS Code with Cloud
+[01:23:38 → 01:23:38] Shivam was using VS Code with Cloud
+[01:23:38 → 01:23:40] Shivam was using VS Code with Cloud Code, which is actually also a very
+[01:23:40 → 01:23:40] Code, which is actually also a very
+[01:23:40 → 01:23:43] Code, which is actually also a very powerful setup. But, you know, since the
+[01:23:43 → 01:23:43] powerful setup. But, you know, since the
+[01:23:43 → 01:23:46] powerful setup. But, you know, since the beginning of the entire white coding
+[01:23:46 → 01:23:46] beginning of the entire white coding
+[01:23:46 → 01:23:48] beginning of the entire white coding era, you know, even when people
+[01:23:48 → 01:23:48] era, you know, even when people
+[01:23:48 → 01:23:50] era, you know, even when people didn't used to call it white coding.
+[01:23:50 → 01:23:50] didn't used to call it white coding.
+[01:23:50 → 01:23:52] didn't used to call it white coding. Like I have uh played around with
+[01:23:52 → 01:23:52] Like I have uh played around with
+[01:23:52 → 01:23:55] Like I have uh played around with different AI IDs. Like Cursor was
+[01:23:55 → 01:23:55] different AI IDs. Like Cursor was
+[01:23:55 → 01:23:58] different AI IDs. Like Cursor was probably the first one of those. Uh and
+[01:23:58 → 01:23:58] probably the first one of those. Uh and
+[01:23:58 → 01:24:01] probably the first one of those. Uh and then like all of these easier ones
+[01:24:01 → 01:24:01] then like all of these easier ones
+[01:24:01 → 01:24:03] then like all of these easier ones started coming on
+[01:24:03 → 01:24:03] started coming on
+[01:24:03 → 01:24:05] started coming on you know, platforms like
+[01:24:05 → 01:24:05] you know, platforms like
+[01:24:05 → 01:24:09] you know, platforms like Kiro and Windsors and antigravity. But,
+[01:24:09 → 01:24:09] Kiro and Windsors and antigravity. But,
+[01:24:09 → 01:24:12] Kiro and Windsors and antigravity. But, I think still Cursor is the best one
+[01:24:12 → 01:24:12] I think still Cursor is the best one
+[01:24:12 → 01:24:14] I think still Cursor is the best one when it comes to reliability of
+[01:24:14 → 01:24:14] when it comes to reliability of
+[01:24:14 → 01:24:15] when it comes to reliability of features.
+[01:24:15 → 01:24:15] features.
+[01:24:15 → 01:24:18] features. Like I think I have seen it, you know,
+[01:24:18 → 01:24:18] Like I think I have seen it, you know,
+[01:24:18 → 01:24:21] Like I think I have seen it, you know, running into issues far lesser than any
+[01:24:21 → 01:24:21] running into issues far lesser than any
+[01:24:21 → 01:24:23] running into issues far lesser than any other
+[01:24:23 → 01:24:23] other
+[01:24:23 → 01:24:26] other platforms like anti-gravity or Cloud
+[01:24:26 → 01:24:26] platforms like anti-gravity or Cloud
+[01:24:26 → 01:24:28] platforms like anti-gravity or Cloud Code that I've used in the past.
+[01:24:28 → 01:24:28] Code that I've used in the past.
+[01:24:28 → 01:24:30] Code that I've used in the past. Uh I still feel like in terms of usage
+[01:24:30 → 01:24:30] Uh I still feel like in terms of usage
+[01:24:30 → 01:24:33] Uh I still feel like in terms of usage you get a lot more with Cloud Code, uh
+[01:24:33 → 01:24:33] you get a lot more with Cloud Code, uh
+[01:24:33 → 01:24:34] you get a lot more with Cloud Code, uh you know, in in the same amount of
+[01:24:34 → 01:24:34] you know, in in the same amount of
+[01:24:34 → 01:24:35] you know, in in the same amount of money.
+[01:24:35 → 01:24:35] money.
+[01:24:35 → 01:24:37] money. But, uh you know, if you are just
+[01:24:37 → 01:24:37] But, uh you know, if you are just
+[01:24:37 → 01:24:39] But, uh you know, if you are just focusing on better quality, I think
+[01:24:39 → 01:24:39] focusing on better quality, I think
+[01:24:39 → 01:24:41] focusing on better quality, I think Cloud Code
+[01:24:41 → 01:24:41] Cloud Code
+[01:24:41 → 01:24:43] Cloud Code Cursor is way better than other
+[01:24:43 → 01:24:43] Cursor is way better than other
+[01:24:43 → 01:24:45] Cursor is way better than other alternatives like Cloud Code and
+[01:24:45 → 01:24:45] alternatives like Cloud Code and
+[01:24:45 → 01:24:48] alternatives like Cloud Code and anti-gravity.
+[01:24:48 → 01:24:50] And I think like if you're a student, uh
+[01:24:50 → 01:24:52] And I think like if you're a student, uh you can get
+[01:24:52 → 01:24:52] you can get
+[01:24:52 → 01:24:55] you can get the $20 plan for free.
+[01:24:55 → 01:24:55] the $20 plan for free.
+[01:24:55 → 01:24:56] the $20 plan for free. Uh
+[01:24:56 → 01:24:58] Uh and I think they give you a $30 30-day
+[01:24:58 → 01:24:58] and I think they give you a $30 30-day
+[01:24:58 → 01:25:02] and I think they give you a $30 30-day free trial. So, you can use it easily

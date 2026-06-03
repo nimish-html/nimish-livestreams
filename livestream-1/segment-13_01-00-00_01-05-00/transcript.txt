@@ -1,0 +1,165 @@
+# Segment 13: 01:00:00 → 01:05:00
+
+[00:59:59 → 01:00:02] putting our
+[01:00:02 → 01:00:05] secret keys
+[01:00:05 → 01:00:06] secret keys in the
+[01:00:06 → 01:00:06] in the
+[01:00:06 → 01:00:09] in the in the .env file. Then, we will test it
+[01:00:09 → 01:00:09] in the .env file. Then, we will test it
+[01:00:09 → 01:00:10] in the .env file. Then, we will test it locally.
+[01:00:10 → 01:00:13] locally. And finally, uh once we are able to test
+[01:00:13 → 01:00:13] And finally, uh once we are able to test
+[01:00:13 → 01:00:16] And finally, uh once we are able to test it locally, then we will push it to
+[01:00:16 → 01:00:16] it locally, then we will push it to
+[01:00:16 → 01:00:17] it locally, then we will push it to fly.io.
+[01:00:17 → 01:00:17] fly.io.
+[01:00:17 → 01:00:31] fly.io. Push the code to fly.io.
+[01:00:31 → 01:00:33] Build is complete. You can wire up your
+[01:00:33 → 01:00:35] Build is complete. You can wire up your Capsule credentials and
+[01:00:35 → 01:00:35] Capsule credentials and
+[01:00:35 → 01:00:37] Capsule credentials and for run the local steps for the bridge
+[01:00:37 → 01:00:37] for run the local steps for the bridge
+[01:00:37 → 01:00:39] for run the local steps for the bridge readme when you are ready.
+[01:00:39 → 01:00:39] readme when you are ready.
+[01:00:39 → 01:00:43] readme when you are ready. So, let's uh go through the uh
+[01:00:43 → 01:00:43] So, let's uh go through the uh
+[01:00:43 → 01:00:45] So, let's uh go through the uh So, let's check like what are the next
+[01:00:45 → 01:00:45] So, let's check like what are the next
+[01:00:45 → 01:00:48] So, let's check like what are the next steps.
+[01:00:48 → 01:00:50] So, I see that it has not completed all
+[01:00:50 → 01:00:53] So, I see that it has not completed all the steps at once. It first wants us to
+[01:00:53 → 01:00:53] the steps at once. It first wants us to
+[01:00:53 → 01:00:55] the steps at once. It first wants us to test this locally and then it will move
+[01:00:55 → 01:00:55] test this locally and then it will move
+[01:00:55 → 01:01:24] test this locally and then it will move on with the rest of the steps.
+[01:01:24 → 01:01:27] So, for creating the webhook, we would
+[01:01:27 → 01:01:29] So, for creating the webhook, we would also need like a URL on where our server
+[01:01:29 → 01:01:29] also need like a URL on where our server
+[01:01:29 → 01:01:31] also need like a URL on where our server is running. So I will just quickly check
+[01:01:31 → 01:01:31] is running. So I will just quickly check
+[01:01:31 → 01:01:32] is running. So I will just quickly check it.
+[01:01:32 → 01:01:32] it.
+[01:01:32 → 01:01:34] it. Uh
+[01:01:34 → 01:01:36] Uh and please also
+[01:01:36 → 01:01:36] and please also
+[01:01:36 → 01:01:39] and please also please also provide
+[01:01:39 → 01:01:39] please also provide
+[01:01:39 → 01:01:42] please also provide the URL we should use
+[01:01:42 → 01:01:42] the URL we should use
+[01:01:42 → 01:01:44] the URL we should use for uh
+[01:01:44 → 01:01:44] for uh
+[01:01:44 → 01:02:02] for uh creating the webhook.
+[01:02:02 → 01:02:05] Okay, so I edited my first prompt itself
+[01:02:05 → 01:02:07] Okay, so I edited my first prompt itself rather than creating a new prompt here
+[01:02:07 → 01:02:07] rather than creating a new prompt here
+[01:02:07 → 01:02:10] rather than creating a new prompt here because I wanted I don't want to clutter
+[01:02:10 → 01:02:10] because I wanted I don't want to clutter
+[01:02:10 → 01:02:14] because I wanted I don't want to clutter the entire uh
+[01:02:14 → 01:02:16] context of the AI agent and which is
+[01:02:16 → 01:02:18] context of the AI agent and which is usually a better practice when you are
+[01:02:18 → 01:02:18] usually a better practice when you are
+[01:02:18 → 01:02:19] usually a better practice when you are creating uh
+[01:02:19 → 01:02:19] creating uh
+[01:02:19 → 01:02:22] creating uh you know, anything using AI. So like try
+[01:02:22 → 01:02:22] you know, anything using AI. So like try
+[01:02:22 → 01:02:24] you know, anything using AI. So like try editing your last prompt rather than
+[01:02:24 → 01:02:24] editing your last prompt rather than
+[01:02:24 → 01:02:31] editing your last prompt rather than dumping new prompt again and again.
+[01:02:31 → 01:02:33] So can I build it for free or do I need
+[01:02:33 → 01:02:34] So can I build it for free or do I need to buy any subscription? Lakshya, it's
+[01:02:34 → 01:02:34] to buy any subscription? Lakshya, it's
+[01:02:34 → 01:02:36] to buy any subscription? Lakshya, it's available for free.
+[01:02:36 → 01:02:36] available for free.
+[01:02:36 → 01:02:37] available for free. Uh
+[01:02:37 → 01:02:39] Uh Mr. Codes, is there a node version for
+[01:02:39 → 01:02:39] Mr. Codes, is there a node version for
+[01:02:39 → 01:02:41] Mr. Codes, is there a node version for Hermes agent?
+[01:02:41 → 01:02:41] Hermes agent?
+[01:02:41 → 01:02:44] Hermes agent? Uh so I'm not sure about it, but I think
+[01:02:44 → 01:02:44] Uh so I'm not sure about it, but I think
+[01:02:44 → 01:02:47] Uh so I'm not sure about it, but I think you should be able to use it uh
+[01:02:47 → 01:02:47] you should be able to use it uh
+[01:02:47 → 01:02:49] you should be able to use it uh like uh
+[01:02:49 → 01:02:49] like uh
+[01:02:49 → 01:02:51] like uh there is definitely one, but I'm not
+[01:02:51 → 01:02:51] there is definitely one, but I'm not
+[01:02:51 → 01:02:53] there is definitely one, but I'm not sure about it.
+[01:02:53 → 01:02:53] sure about it.
+[01:02:53 → 01:02:59] sure about it. Probably ChatGPT can help in here. So uh
+[01:02:59 → 01:03:02] Now it uh asked us. So let's directly
+[01:03:02 → 01:03:06] Now it uh asked us. So let's directly push this on uh then fly.io because for
+[01:03:06 → 01:03:06] push this on uh then fly.io because for
+[01:03:06 → 01:03:08] push this on uh then fly.io because for testing this locally like we would have
+[01:03:08 → 01:03:08] testing this locally like we would have
+[01:03:08 → 01:03:12] testing this locally like we would have to create anyways a URL. So uh let's
+[01:03:12 → 01:03:12] to create anyways a URL. So uh let's
+[01:03:12 → 01:03:14] to create anyways a URL. So uh let's change this. Uh
+[01:03:14 → 01:03:14] change this. Uh
+[01:03:14 → 01:03:17] change this. Uh Let's push the code
+[01:03:17 → 01:03:17] Let's push the code
+[01:03:17 → 01:03:23] Let's push the code to fly.io.
+[01:03:23 → 01:03:27] First.
+[01:03:27 → 01:03:30] So when you push it to fly.io, then we
+[01:03:30 → 01:03:33] So when you push it to fly.io, then we will have like a live URL. And that is
+[01:03:33 → 01:03:33] will have like a live URL. And that is
+[01:03:33 → 01:03:36] will have like a live URL. And that is basically a step that is needed for us
+[01:03:36 → 01:03:36] basically a step that is needed for us
+[01:03:36 → 01:03:38] basically a step that is needed for us to do the rest of the stuff stuff within
+[01:03:38 → 01:03:38] to do the rest of the stuff stuff within
+[01:03:38 → 01:03:41] to do the rest of the stuff stuff within Capsule. So that's why I'm asking it to
+[01:03:41 → 01:03:41] Capsule. So that's why I'm asking it to
+[01:03:41 → 01:03:44] Capsule. So that's why I'm asking it to deploy on fly.io. Now for deploying on
+[01:03:44 → 01:03:44] deploy on fly.io. Now for deploying on
+[01:03:44 → 01:03:47] deploy on fly.io. Now for deploying on fly.io, it can directly run it through
+[01:03:47 → 01:03:47] fly.io, it can directly run it through
+[01:03:47 → 01:03:49] fly.io, it can directly run it through the terminal, but you would still have
+[01:03:49 → 01:03:49] the terminal, but you would still have
+[01:03:49 → 01:03:52] the terminal, but you would still have to log in into your account when it asks
+[01:03:52 → 01:03:52] to log in into your account when it asks
+[01:03:52 → 01:03:54] to log in into your account when it asks you to do so. So make sure that you have
+[01:03:54 → 01:03:55] you to do so. So make sure that you have
+[01:03:55 → 01:03:57] you to do so. So make sure that you have a fly.io account.
+[01:03:57 → 01:03:57] a fly.io account.
+[01:03:57 → 01:03:58] a fly.io account. So
+[01:03:58 → 01:04:00] So and basically you need to connect a
+[01:04:00 → 01:04:00] and basically you need to connect a
+[01:04:00 → 01:04:02] and basically you need to connect a payment method to it, but they don't
+[01:04:02 → 01:04:02] payment method to it, but they don't
+[01:04:02 → 01:04:05] payment method to it, but they don't charge you unless you spend more than $5
+[01:04:05 → 01:04:05] charge you unless you spend more than $5
+[01:04:05 → 01:04:07] charge you unless you spend more than $5 a month. And
+[01:04:07 → 01:04:07] a month. And
+[01:04:07 → 01:04:10] a month. And you know, I've been using it from
+[01:04:10 → 01:04:10] you know, I've been using it from
+[01:04:10 → 01:04:12] you know, I've been using it from like I've been using it for running my
+[01:04:12 → 01:04:12] like I've been using it for running my
+[01:04:12 → 01:04:15] like I've been using it for running my agent and so far
+[01:04:15 → 01:04:15] agent and so far
+[01:04:15 → 01:04:18] agent and so far I think like I've only spent around two
+[01:04:18 → 01:04:18] I think like I've only spent around two
+[01:04:18 → 01:04:22] I think like I've only spent around two to and a half dollars. So it would be
+[01:04:22 → 01:04:22] to and a half dollars. So it would be
+[01:04:22 → 01:04:25] to and a half dollars. So it would be easily within $5 threshold that they
+[01:04:25 → 01:04:25] easily within $5 threshold that they
+[01:04:25 → 01:04:27] easily within $5 threshold that they have.
+[01:04:27 → 01:04:27] have.
+[01:04:27 → 01:04:29] have. So yeah, like my spend for the last one
+[01:04:29 → 01:04:30] So yeah, like my spend for the last one
+[01:04:30 → 01:04:33] So yeah, like my spend for the last one week is 2.29 and if I change it to the
+[01:04:33 → 01:04:33] week is 2.29 and if I change it to the
+[01:04:33 → 01:04:35] week is 2.29 and if I change it to the entire month,
+[01:04:35 → 01:04:35] entire month,
+[01:04:35 → 01:04:38] entire month, it's only 2.65. So basically this is
+[01:04:38 → 01:04:38] it's only 2.65. So basically this is
+[01:04:38 → 01:04:40] it's only 2.65. So basically this is available for free.
+[01:04:40 → 01:04:44] available for free. So create a fly.io account and once it
+[01:04:44 → 01:04:44] So create a fly.io account and once it
+[01:04:44 → 01:04:47] So create a fly.io account and once it prompts you to do so, just log in into
+[01:04:47 → 01:04:47] prompts you to do so, just log in into
+[01:04:47 → 01:04:52] prompts you to do so, just log in into that fly.io account.
+[01:04:52 → 01:04:55] So it's deploying this on fly.io and
+[01:04:55 → 01:04:56] So it's deploying this on fly.io and once that is done, then we will be able
+[01:04:56 → 01:04:56] once that is done, then we will be able
+[01:04:56 → 01:04:59] once that is done, then we will be able to do rest of the steps with Capsule.
+[01:04:59 → 01:04:59] to do rest of the steps with Capsule.
+[01:04:59 → 01:05:02] to do rest of the steps with Capsule. So I will move on to Capsule now. I will

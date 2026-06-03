@@ -1,0 +1,93 @@
+# Segment 20: 01:35:00 → 01:36:50
+
+[01:34:57 → 01:35:01] here. The agent is working. All it is doing at
+[01:35:01 → 01:35:01] The agent is working. All it is doing at
+[01:35:01 → 01:35:03] The agent is working. All it is doing at at the end is you know going through the
+[01:35:03 → 01:35:03] at the end is you know going through the
+[01:35:03 → 01:35:06] at the end is you know going through the logs and fixing like what exactly went
+[01:35:06 → 01:35:06] logs and fixing like what exactly went
+[01:35:06 → 01:35:09] logs and fixing like what exactly went wrong. And this process takes a couple
+[01:35:09 → 01:35:09] wrong. And this process takes a couple
+[01:35:09 → 01:35:10] wrong. And this process takes a couple of iterations and once you are through
+[01:35:10 → 01:35:10] of iterations and once you are through
+[01:35:10 → 01:35:13] of iterations and once you are through this then your agent should start
+[01:35:13 → 01:35:13] this then your agent should start
+[01:35:13 → 01:35:14] this then your agent should start working.
+[01:35:14 → 01:35:14] working.
+[01:35:14 → 01:35:18] working. So that's the entire process of creating
+[01:35:18 → 01:35:18] So that's the entire process of creating
+[01:35:18 → 01:35:20] So that's the entire process of creating the app. Like let's see if it works in a
+[01:35:20 → 01:35:20] the app. Like let's see if it works in a
+[01:35:20 → 01:35:23] the app. Like let's see if it works in a couple of minutes. If not then we will
+[01:35:23 → 01:35:23] couple of minutes. If not then we will
+[01:35:23 → 01:35:26] couple of minutes. If not then we will just end this here because the entire
+[01:35:26 → 01:35:26] just end this here because the entire
+[01:35:26 → 01:35:29] just end this here because the entire process we are done through 99% of the
+[01:35:29 → 01:35:29] process we are done through 99% of the
+[01:35:29 → 01:35:32] process we are done through 99% of the steps. We are just wrapping up the last
+[01:35:32 → 01:35:32] steps. We are just wrapping up the last
+[01:35:32 → 01:35:34] steps. We are just wrapping up the last bits and pieces and once we are through
+[01:35:34 → 01:35:34] bits and pieces and once we are through
+[01:35:34 → 01:35:36] bits and pieces and once we are through that then your agent should start
+[01:35:36 → 01:35:36] that then your agent should start
+[01:35:36 → 01:35:38] that then your agent should start working.
+[01:35:38 → 01:35:40] working. So let's wait for a couple of seconds.
+[01:35:40 → 01:35:41] So let's wait for a couple of seconds.
+[01:35:41 → 01:35:43] So let's wait for a couple of seconds. Let's see if this is working.
+[01:35:43 → 01:35:43] Let's see if this is working.
+[01:35:43 → 01:35:46] Let's see if this is working. I think this should this would take some
+[01:35:46 → 01:35:46] I think this should this would take some
+[01:35:46 → 01:35:48] I think this should this would take some more time like it is going through logs
+[01:35:48 → 01:35:48] more time like it is going through logs
+[01:35:48 → 01:35:50] more time like it is going through logs and it is understanding if it's working
+[01:35:50 → 01:35:50] and it is understanding if it's working
+[01:35:50 → 01:35:53] and it is understanding if it's working and like where the error is. So, let it
+[01:35:53 → 01:35:53] and like where the error is. So, let it
+[01:35:53 → 01:35:56] and like where the error is. So, let it wrap up that part and with that
+[01:35:56 → 01:35:56] wrap up that part and with that
+[01:35:56 → 01:35:58] wrap up that part and with that we will wrap up the stream.
+[01:35:58 → 01:35:58] we will wrap up the stream.
+[01:35:58 → 01:36:01] we will wrap up the stream. Do let me know like what did you build
+[01:36:01 → 01:36:01] Do let me know like what did you build
+[01:36:01 → 01:36:03] Do let me know like what did you build in the stream? I'm really curious to
+[01:36:03 → 01:36:03] in the stream? I'm really curious to
+[01:36:03 → 01:36:05] in the stream? I'm really curious to know that.
+[01:36:05 → 01:36:05] know that.
+[01:36:05 → 01:36:06] know that. Uh,
+[01:36:06 → 01:36:08] Uh, I was hoping
+[01:36:08 → 01:36:08] I was hoping
+[01:36:08 → 01:36:10] I was hoping and yeah like I was hoping you got to
+[01:36:10 → 01:36:10] and yeah like I was hoping you got to
+[01:36:10 → 01:36:13] and yeah like I was hoping you got to learn something out of the stream and
+[01:36:13 → 01:36:13] learn something out of the stream and
+[01:36:13 → 01:36:15] learn something out of the stream and going ahead we would be building out
+[01:36:15 → 01:36:15] going ahead we would be building out
+[01:36:15 → 01:36:18] going ahead we would be building out specialized agents in this call I wanted
+[01:36:18 → 01:36:18] specialized agents in this call I wanted
+[01:36:18 → 01:36:20] specialized agents in this call I wanted to keep it in this stream I wanted to
+[01:36:20 → 01:36:20] to keep it in this stream I wanted to
+[01:36:20 → 01:36:22] to keep it in this stream I wanted to keep it beginner-friendly so that anyone
+[01:36:22 → 01:36:22] keep it beginner-friendly so that anyone
+[01:36:22 → 01:36:25] keep it beginner-friendly so that anyone can follow it. But in the streams after
+[01:36:25 → 01:36:25] can follow it. But in the streams after
+[01:36:25 → 01:36:27] can follow it. But in the streams after this like we would be building on top of
+[01:36:27 → 01:36:27] this like we would be building on top of
+[01:36:27 → 01:36:28] this like we would be building on top of this agent you can also build out
+[01:36:28 → 01:36:28] this agent you can also build out
+[01:36:28 → 01:36:31] this agent you can also build out anything that you want to.
+[01:36:31 → 01:36:31] anything that you want to.
+[01:36:31 → 01:36:34] anything that you want to. Uh, and you know just hang out for
+[01:36:34 → 01:36:34] Uh, and you know just hang out for
+[01:36:34 → 01:36:36] Uh, and you know just hang out for hang out for a couple of hours and build
+[01:36:36 → 01:36:36] hang out for a couple of hours and build
+[01:36:36 → 01:36:38] hang out for a couple of hours and build something useful on Sundays.
+[01:36:38 → 01:36:38] something useful on Sundays.
+[01:36:38 → 01:36:41] something useful on Sundays. And that's all for the stream.
+[01:36:41 → 01:36:41] And that's all for the stream.
+[01:36:41 → 01:36:43] And that's all for the stream. And yeah, this was really cool. Thanks a
+[01:36:43 → 01:36:43] And yeah, this was really cool. Thanks a
+[01:36:43 → 01:36:44] And yeah, this was really cool. Thanks a lot for joining in.
+[01:36:44 → 01:36:44] lot for joining in.
+[01:36:44 → 01:36:47] lot for joining in. I think I'm going to do it much more
+[01:36:47 → 01:36:47] I think I'm going to do it much more
+[01:36:47 → 01:36:51] I think I'm going to do it much more often and that's all.

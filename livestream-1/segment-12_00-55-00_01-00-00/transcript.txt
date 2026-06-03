@@ -1,0 +1,204 @@
+# Segment 12: 00:55:00 → 01:00:00
+
+[00:54:59 → 00:55:00] same document. So,
+[00:55:00 → 00:55:12] So, this is prompt number three.
+[00:55:13 → 00:55:15] And we also have this here.
+[00:55:15 → 00:55:18] And we also have this here. So, I see that it has created the final
+[00:55:18 → 00:55:18] So, I see that it has created the final
+[00:55:18 → 00:55:19] So, I see that it has created the final plan for us.
+[00:55:19 → 00:55:19] plan for us.
+[00:55:19 → 00:55:22] plan for us. Capso WhatsApp dedicated number plan.
+[00:55:22 → 00:55:22] Capso WhatsApp dedicated number plan.
+[00:55:22 → 00:55:25] Capso WhatsApp dedicated number plan. Then it also referenced the
+[00:55:25 → 00:55:25] Then it also referenced the
+[00:55:25 → 00:55:27] Then it also referenced the documentation that it went through. What
+[00:55:27 → 00:55:27] documentation that it went through. What
+[00:55:27 → 00:55:30] documentation that it went through. What is the architecture? So, honestly, like
+[00:55:30 → 00:55:30] is the architecture? So, honestly, like
+[00:55:30 → 00:55:32] is the architecture? So, honestly, like I love these
+[00:55:32 → 00:55:32] I love these
+[00:55:32 → 00:55:35] I love these small workflows or like these small
+[00:55:35 → 00:55:35] small workflows or like these small
+[00:55:35 → 00:55:38] small workflows or like these small architecture diagrams that Cursor makes.
+[00:55:38 → 00:55:38] architecture diagrams that Cursor makes.
+[00:55:38 → 00:55:40] architecture diagrams that Cursor makes. It makes it very easy to understand what
+[00:55:40 → 00:55:40] It makes it very easy to understand what
+[00:55:40 → 00:55:42] It makes it very easy to understand what it's planning to use. So, we have
+[00:55:42 → 00:55:42] it's planning to use. So, we have
+[00:55:42 → 00:55:44] it's planning to use. So, we have WhatsApp user.
+[00:55:44 → 00:55:44] WhatsApp user.
+[00:55:44 → 00:55:45] WhatsApp user. Capso phone number, they send the
+[00:55:45 → 00:55:45] Capso phone number, they send the
+[00:55:45 → 00:55:47] Capso phone number, they send the message there. The webhook receives it
+[00:55:47 → 00:55:48] message there. The webhook receives it
+[00:55:48 → 00:55:50] message there. The webhook receives it and then there is like a bridge for
+[00:55:50 → 00:55:50] and then there is like a bridge for
+[00:55:50 → 00:55:53] and then there is like a bridge for connecting Capso and Hermes.
+[00:55:53 → 00:55:53] connecting Capso and Hermes.
+[00:55:53 → 00:55:56] connecting Capso and Hermes. Uh this sends the prompt here. Hermes
+[00:55:56 → 00:55:56] Uh this sends the prompt here. Hermes
+[00:55:56 → 00:55:59] Uh this sends the prompt here. Hermes agent works on it and then it responds
+[00:55:59 → 00:55:59] agent works on it and then it responds
+[00:55:59 → 00:56:01] agent works on it and then it responds back to this
+[00:56:01 → 00:56:01] back to this
+[00:56:01 → 00:56:01] back to this uh
+[00:56:01 → 00:56:05] uh bridge and then we get the message.
+[00:56:05 → 00:56:05] bridge and then we get the message.
+[00:56:05 → 00:56:07] bridge and then we get the message. So, it basically first create like a
+[00:56:07 → 00:56:07] So, it basically first create like a
+[00:56:07 → 00:56:11] So, it basically first create like a small bridge local first and then it
+[00:56:11 → 00:56:11] small bridge local first and then it
+[00:56:11 → 00:56:13] small bridge local first and then it connects the bridge to the runtime and
+[00:56:13 → 00:56:13] connects the bridge to the runtime and
+[00:56:13 → 00:56:15] connects the bridge to the runtime and do a bunch of different steps.
+[00:56:15 → 00:56:16] do a bunch of different steps.
+[00:56:16 → 00:56:18] do a bunch of different steps. So, it has major four to-dos and on a
+[00:56:18 → 00:56:18] So, it has major four to-dos and on a
+[00:56:18 → 00:56:21] So, it has major four to-dos and on a broader level this looks good to me. So,
+[00:56:21 → 00:56:21] broader level this looks good to me. So,
+[00:56:21 → 00:56:24] broader level this looks good to me. So, I will move on to uh cursor 2.5 because
+[00:56:24 → 00:56:24] I will move on to uh cursor 2.5 because
+[00:56:24 → 00:56:26] I will move on to uh cursor 2.5 because it is much more faster when it comes to
+[00:56:26 → 00:56:26] it is much more faster when it comes to
+[00:56:26 → 00:56:27] it is much more faster when it comes to building.
+[00:56:27 → 00:56:27] building.
+[00:56:27 → 00:56:31] building. And I will ask it to build in parallel.
+[00:56:31 → 00:56:31] And I will ask it to build in parallel.
+[00:56:31 → 00:56:34] And I will ask it to build in parallel. So, it is now getting started on
+[00:56:34 → 00:56:34] So, it is now getting started on
+[00:56:34 → 00:56:36] So, it is now getting started on building all of it. Meanwhile, let's go
+[00:56:36 → 00:56:36] building all of it. Meanwhile, let's go
+[00:56:36 → 00:56:39] building all of it. Meanwhile, let's go back to Capso and see if our number is
+[00:56:39 → 00:56:39] back to Capso and see if our number is
+[00:56:39 → 00:56:42] back to Capso and see if our number is connected yet or not.
+[00:56:42 → 00:56:42] connected yet or not.
+[00:56:42 → 00:56:43] connected yet or not. So,
+[00:56:43 → 00:56:47] So, let's see if our WhatsApp number is now
+[00:56:47 → 00:56:47] let's see if our WhatsApp number is now
+[00:56:47 → 00:56:50] let's see if our WhatsApp number is now live or not.
+[00:56:50 → 00:56:53] I think this takes a bit fair bit of
+[00:56:53 → 00:56:55] I think this takes a bit fair bit of time. Like in the past, I think this
+[00:56:55 → 00:56:55] time. Like in the past, I think this
+[00:56:55 → 00:56:58] time. Like in the past, I think this also take me like 20 30 minutes for this
+[00:56:58 → 00:56:58] also take me like 20 30 minutes for this
+[00:56:58 → 00:57:02] also take me like 20 30 minutes for this to be running. So, probably
+[00:57:02 → 00:57:05] So, probably we can wait a while, but I
+[00:57:05 → 00:57:07] So, probably we can wait a while, but I think it should be functional now. No,
+[00:57:07 → 00:57:07] think it should be functional now. No,
+[00:57:07 → 00:57:08] think it should be functional now. No, it's not.
+[00:57:08 → 00:57:08] it's not.
+[00:57:08 → 00:57:10] it's not. So,
+[00:57:10 → 00:57:12] So, let's wait for some more time. If it
+[00:57:12 → 00:57:12] let's wait for some more time. If it
+[00:57:12 → 00:57:15] let's wait for some more time. If it works, it works. Then if not, then we
+[00:57:15 → 00:57:15] works, it works. Then if not, then we
+[00:57:15 → 00:57:18] works, it works. Then if not, then we will wait for some time and then do it.
+[00:57:18 → 00:57:18] will wait for some time and then do it.
+[00:57:18 → 00:57:20] will wait for some time and then do it. WhatsApp number limited business account
+[00:57:20 → 00:57:20] WhatsApp number limited business account
+[00:57:20 → 00:57:22] WhatsApp number limited business account may be pending. So, let's see if we can
+[00:57:22 → 00:57:23] may be pending. So, let's see if we can
+[00:57:23 → 00:57:25] may be pending. So, let's see if we can add some more information to make this
+[00:57:25 → 00:57:25] add some more information to make this
+[00:57:25 → 00:57:27] add some more information to make this process faster.
+[00:57:27 → 00:57:27] process faster.
+[00:57:27 → 00:57:32] process faster. So, I see it has some information uh
+[00:57:32 → 00:57:32] So, I see it has some information uh
+[00:57:32 → 00:57:37] So, I see it has some information uh your details.
+[00:57:40 → 00:57:42] is there a quick verification that we
+[00:57:42 → 00:57:48] is there a quick verification that we can do?
+[00:57:48 → 00:57:50] No trusted domains added to peer
+[00:57:50 → 00:57:52] No trusted domains added to peer approval.
+[00:57:52 → 00:57:53] approval.
+[00:57:53 → 00:57:55] approval. Okay, uh
+[00:57:55 → 00:57:55] Okay, uh
+[00:57:55 → 00:57:57] Okay, uh I don't think so there is any specific
+[00:57:57 → 00:57:57] I don't think so there is any specific
+[00:57:57 → 00:57:59] I don't think so there is any specific step for us to do here.
+[00:57:59 → 00:57:59] step for us to do here.
+[00:57:59 → 00:58:01] step for us to do here. But,
+[00:58:01 → 00:58:03] But, I think then this is majorly
+[00:58:03 → 00:58:03] I think then this is majorly
+[00:58:03 → 00:58:06] I think then this is majorly uh
+[00:58:06 → 00:58:09] majorly basically a delay between these
+[00:58:09 → 00:58:11] majorly basically a delay between these numbers getting started. I see that it's
+[00:58:11 → 00:58:11] numbers getting started. I see that it's
+[00:58:11 → 00:58:14] numbers getting started. I see that it's unhealthy right now because the account
+[00:58:14 → 00:58:14] unhealthy right now because the account
+[00:58:14 → 00:58:16] unhealthy right now because the account is under review. This is normal for new
+[00:58:16 → 00:58:16] is under review. This is normal for new
+[00:58:16 → 00:58:19] is under review. This is normal for new accounts and usually takes a few hours.
+[00:58:19 → 00:58:19] accounts and usually takes a few hours.
+[00:58:19 → 00:58:21] accounts and usually takes a few hours. Okay. So, we would be waiting for a
+[00:58:21 → 00:58:21] Okay. So, we would be waiting for a
+[00:58:21 → 00:58:24] Okay. So, we would be waiting for a while for this to run and but meanwhile
+[00:58:24 → 00:58:24] while for this to run and but meanwhile
+[00:58:24 → 00:58:29] while for this to run and but meanwhile let's build out the rest of the agent.
+[00:58:29 → 00:58:31] If you already have a Meta Business
+[00:58:31 → 00:58:32] If you already have a Meta Business account, this would be much more faster
+[00:58:32 → 00:58:32] account, this would be much more faster
+[00:58:32 → 00:58:33] account, this would be much more faster for you.
+[00:58:33 → 00:58:33] for you.
+[00:58:33 → 00:58:36] for you. But, uh since we created a new one for
+[00:58:36 → 00:58:36] But, uh since we created a new one for
+[00:58:36 → 00:58:38] But, uh since we created a new one for this video, that's why it is taking a
+[00:58:38 → 00:58:38] this video, that's why it is taking a
+[00:58:38 → 00:58:39] this video, that's why it is taking a while.
+[00:58:39 → 00:58:39] while.
+[00:58:39 → 00:58:41] while. So, let's wait for that to be uh
+[00:58:41 → 00:58:41] So, let's wait for that to be uh
+[00:58:41 → 00:58:43] So, let's wait for that to be uh completed.
+[00:58:43 → 00:58:43] completed.
+[00:58:43 → 00:58:46] completed. And uh meanwhile like I will also open
+[00:58:46 → 00:58:46] And uh meanwhile like I will also open
+[00:58:46 → 00:58:48] And uh meanwhile like I will also open up a second Captcha account so that uh
+[00:58:48 → 00:58:48] up a second Captcha account so that uh
+[00:58:48 → 00:58:51] up a second Captcha account so that uh we can use details from there so that I
+[00:58:51 → 00:58:51] we can use details from there so that I
+[00:58:51 → 00:58:53] we can use details from there so that I can show you the exact process. And if
+[00:58:53 → 00:58:53] can show you the exact process. And if
+[00:58:53 → 00:58:54] can show you the exact process. And if you created a new account, you can just
+[00:58:54 → 00:58:54] you created a new account, you can just
+[00:58:54 → 00:58:56] you created a new account, you can just take a pause here and then come back to
+[00:58:56 → 00:58:56] take a pause here and then come back to
+[00:58:56 → 00:58:58] take a pause here and then come back to the video after a couple of hours.
+[00:58:58 → 00:58:58] the video after a couple of hours.
+[00:58:58 → 00:59:01] the video after a couple of hours. If uh you already have like a second
+[00:59:01 → 00:59:01] If uh you already have like a second
+[00:59:01 → 00:59:02] If uh you already have like a second account, then you can follow that as
+[00:59:02 → 00:59:02] account, then you can follow that as
+[00:59:02 → 00:59:04] account, then you can follow that as well.
+[00:59:04 → 00:59:04] well.
+[00:59:04 → 00:59:06] well. So, I will just uh log out from this
+[00:59:06 → 00:59:06] So, I will just uh log out from this
+[00:59:06 → 00:59:07] So, I will just uh log out from this project and then I will get all the
+[00:59:07 → 00:59:07] project and then I will get all the
+[00:59:07 → 00:59:09] project and then I will get all the relevant information from my other
+[00:59:09 → 00:59:09] relevant information from my other
+[00:59:09 → 00:59:12] relevant information from my other Captcha account.
+[00:59:12 → 00:59:14] Meanwhile, let's wait for Cursor to wrap
+[00:59:14 → 00:59:17] Meanwhile, let's wait for Cursor to wrap this up so that we can move ahead. I
+[00:59:17 → 00:59:17] this up so that we can move ahead. I
+[00:59:17 → 00:59:19] this up so that we can move ahead. I think in the process so far we have
+[00:59:19 → 00:59:19] think in the process so far we have
+[00:59:19 → 00:59:22] think in the process so far we have completed uh adding
+[00:59:22 → 00:59:22] completed uh adding
+[00:59:22 → 00:59:28] completed uh adding So, we have created a Captcha account.
+[00:59:28 → 00:59:32] So, account and added
+[00:59:32 → 00:59:34] So, account and added a number to it.
+[00:59:34 → 00:59:34] a number to it.
+[00:59:34 → 00:59:36] a number to it. Then, uh we would be adding WhatsApp
+[00:59:36 → 00:59:36] Then, uh we would be adding WhatsApp
+[00:59:36 → 00:59:39] Then, uh we would be adding WhatsApp number for agent uh for using Capsule.
+[00:59:39 → 00:59:39] number for agent uh for using Capsule.
+[00:59:39 → 00:59:41] number for agent uh for using Capsule. Like, that is also done.
+[00:59:41 → 00:59:41] Like, that is also done.
+[00:59:41 → 00:59:41] Like, that is also done. Uh
+[00:59:42 → 00:59:44] Uh connect
+[00:59:44 → 00:59:47] Capsule with Hermes. This is the next
+[00:59:47 → 00:59:50] Capsule with Hermes. This is the next step that our code editor is working on.
+[00:59:50 → 00:59:50] step that our code editor is working on.
+[00:59:50 → 00:59:54] step that our code editor is working on. So, I will um make this unchecked. And
+[00:59:54 → 00:59:54] So, I will um make this unchecked. And
+[00:59:54 → 00:59:59] So, I will um make this unchecked. And the last thing from here would be uh
+[00:59:59 → 01:00:02] putting our

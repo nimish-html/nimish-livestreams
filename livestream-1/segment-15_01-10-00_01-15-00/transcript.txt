@@ -1,0 +1,200 @@
+# Segment 15: 01:10:00 → 01:15:00
+
+[01:09:57 → 01:10:00] using here in the same document. So, uh after this point, I think uh the next
+[01:10:00 → 01:10:00] after this point, I think uh the next
+[01:10:00 → 01:10:02] after this point, I think uh the next prompt that we dropped what are the next
+[01:10:02 → 01:10:02] prompt that we dropped what are the next
+[01:10:02 → 01:10:05] prompt that we dropped what are the next steps? Like let me copy this and let me
+[01:10:05 → 01:10:05] steps? Like let me copy this and let me
+[01:10:05 → 01:10:09] steps? Like let me copy this and let me also add this on the same agent.
+[01:10:09 → 01:10:09] also add this on the same agent.
+[01:10:09 → 01:10:11] also add this on the same agent. Sorry, on the same document.
+[01:10:11 → 01:10:11] Sorry, on the same document.
+[01:10:11 → 01:10:14] Sorry, on the same document. So, we have prompt number four.
+[01:10:14 → 01:10:14] So, we have prompt number four.
+[01:10:14 → 01:10:16] So, we have prompt number four. And
+[01:10:16 → 01:10:20] let's remove the formatting.
+[01:10:20 → 01:10:23] let's remove the formatting. Yeah.
+[01:10:23 → 01:10:37] And then we have prompt number five.
+[01:10:37 → 01:10:40] And we are also done here.
+[01:10:40 → 01:10:41] And we are also done here. I think it's still working on the
+[01:10:41 → 01:10:42] I think it's still working on the
+[01:10:42 → 01:10:45] I think it's still working on the flyer.io deployment. Uh let me check
+[01:10:45 → 01:10:45] flyer.io deployment. Uh let me check
+[01:10:45 → 01:10:47] flyer.io deployment. Uh let me check like what this is working on. It is
+[01:10:47 → 01:10:47] like what this is working on. It is
+[01:10:47 → 01:10:50] like what this is working on. It is waiting for a command to complete like
+[01:10:50 → 01:10:50] waiting for a command to complete like
+[01:10:50 → 01:10:52] waiting for a command to complete like to get completed.
+[01:10:52 → 01:10:52] to get completed.
+[01:10:52 → 01:10:52] to get completed. Uh
+[01:10:52 → 01:10:56] Uh okay. So, it's working. Let's wait for
+[01:10:56 → 01:10:56] okay. So, it's working. Let's wait for
+[01:10:56 → 01:10:57] okay. So, it's working. Let's wait for it to be done.
+[01:10:57 → 01:10:57] it to be done.
+[01:10:57 → 01:11:00] it to be done. Uh meanwhile, uh I will just copy my
+[01:11:00 → 01:11:00] Uh meanwhile, uh I will just copy my
+[01:11:00 → 01:11:02] Uh meanwhile, uh I will just copy my phone number from Capso.
+[01:11:02 → 01:11:02] phone number from Capso.
+[01:11:02 → 01:11:13] phone number from Capso. And I will paste this here.
+[01:11:13 → 01:11:18] Yes, so this is our phone number.
+[01:11:18 → 01:11:21] We need to remove all the spaces and the
+[01:11:21 → 01:11:23] We need to remove all the spaces and the plus
+[01:11:23 → 01:11:23] plus
+[01:11:23 → 01:11:26] plus icon from here. Yes, so this is perfect.
+[01:11:26 → 01:11:26] icon from here. Yes, so this is perfect.
+[01:11:26 → 01:11:30] icon from here. Yes, so this is perfect. And now I see that it has done deploying
+[01:11:30 → 01:11:30] And now I see that it has done deploying
+[01:11:30 → 01:11:32] And now I see that it has done deploying the uh
+[01:11:32 → 01:11:32] the uh
+[01:11:32 → 01:11:35] the uh the agent over here. So, uh now the next
+[01:11:35 → 01:11:35] the agent over here. So, uh now the next
+[01:11:35 → 01:11:37] the agent over here. So, uh now the next step that it provided us is that this is
+[01:11:37 → 01:11:37] step that it provided us is that this is
+[01:11:37 → 01:11:40] step that it provided us is that this is the URL that we need for
+[01:11:40 → 01:11:40] the URL that we need for
+[01:11:40 → 01:11:41] the URL that we need for uh
+[01:11:41 → 01:11:43] uh creating the Capso
+[01:11:43 → 01:11:43] creating the Capso
+[01:11:43 → 01:11:44] creating the Capso uh
+[01:11:44 → 01:11:47] uh webhook. So, that is the next step. So,
+[01:11:47 → 01:11:47] webhook. So, that is the next step. So,
+[01:11:47 → 01:11:49] webhook. So, that is the next step. So, I will just come back again on Capso. I
+[01:11:49 → 01:11:49] I will just come back again on Capso. I
+[01:11:49 → 01:11:52] I will just come back again on Capso. I will go on API and webhooks. And within
+[01:11:52 → 01:11:52] will go on API and webhooks. And within
+[01:11:52 → 01:11:54] will go on API and webhooks. And within this uh I will click on WhatsApp
+[01:11:54 → 01:11:54] this uh I will click on WhatsApp
+[01:11:54 → 01:11:55] this uh I will click on WhatsApp webhooks.
+[01:11:55 → 01:11:55] webhooks.
+[01:11:55 → 01:11:57] webhooks. I already have one webhook uh that I
+[01:11:57 → 01:11:57] I already have one webhook uh that I
+[01:11:57 → 01:12:00] I already have one webhook uh that I created. I will add a new one.
+[01:12:00 → 01:12:00] created. I will add a new one.
+[01:12:00 → 01:12:03] created. I will add a new one. Uh this is Capso events. And I will just
+[01:12:03 → 01:12:03] Uh this is Capso events. And I will just
+[01:12:03 → 01:12:06] Uh this is Capso events. And I will just add the add add this URL here. And this
+[01:12:06 → 01:12:06] add the add add this URL here. And this
+[01:12:06 → 01:12:08] add the add add this URL here. And this is specifically just for letting our
+[01:12:08 → 01:12:08] is specifically just for letting our
+[01:12:08 → 01:12:10] is specifically just for letting our agent know whenever we send a message
+[01:12:10 → 01:12:11] agent know whenever we send a message
+[01:12:11 → 01:12:13] agent know whenever we send a message using uh our WhatsApp that it has
+[01:12:13 → 01:12:13] using uh our WhatsApp that it has
+[01:12:13 → 01:12:15] using uh our WhatsApp that it has received a message.
+[01:12:15 → 01:12:15] received a message.
+[01:12:15 → 01:12:17] received a message. So, I will just create this webhook.
+[01:12:17 → 01:12:17] So, I will just create this webhook.
+[01:12:17 → 01:12:21] So, I will just create this webhook. And this will give us a webhook secret.
+[01:12:21 → 01:12:21] And this will give us a webhook secret.
+[01:12:21 → 01:12:24] And this will give us a webhook secret. So, I will copy this webhook secret from
+[01:12:24 → 01:12:24] So, I will copy this webhook secret from
+[01:12:24 → 01:12:26] So, I will copy this webhook secret from here.
+[01:12:26 → 01:12:28] here. I think this is the new one that we
+[01:12:28 → 01:12:28] I think this is the new one that we
+[01:12:28 → 01:12:31] I think this is the new one that we created, right? Hermes Bridge. Yes, this
+[01:12:31 → 01:12:31] created, right? Hermes Bridge. Yes, this
+[01:12:31 → 01:12:32] created, right? Hermes Bridge. Yes, this is the right one.
+[01:12:32 → 01:12:32] is the right one.
+[01:12:32 → 01:12:37] is the right one. And uh let's come back on our chat head.
+[01:12:37 → 01:12:37] And uh let's come back on our chat head.
+[01:12:37 → 01:12:39] And uh let's come back on our chat head. So, I will just go again in the
+[01:12:39 → 01:12:39] So, I will just go again in the
+[01:12:39 → 01:12:41] So, I will just go again in the .env.example file.
+[01:12:41 → 01:12:41] .env.example file.
+[01:12:41 → 01:12:44] .env.example file. And I see that final thing that we had
+[01:12:44 → 01:12:44] And I see that final thing that we had
+[01:12:44 → 01:12:47] And I see that final thing that we had to add is our Capso secret.
+[01:12:47 → 01:12:47] to add is our Capso secret.
+[01:12:47 → 01:12:50] to add is our Capso secret. So, let me just copy this entire webhook
+[01:12:50 → 01:12:50] So, let me just copy this entire webhook
+[01:12:50 → 01:12:58] So, let me just copy this entire webhook secret from here along with the name.
+[01:12:58 → 01:12:59] And yeah,
+[01:12:59 → 01:13:02] And yeah, I will come back on the .env file and I
+[01:13:02 → 01:13:02] I will come back on the .env file and I
+[01:13:02 → 01:13:05] I will come back on the .env file and I will just paste this. And yes,
+[01:13:05 → 01:13:05] will just paste this. And yes,
+[01:13:05 → 01:13:07] will just paste this. And yes, at this point it should start running.
+[01:13:07 → 01:13:08] at this point it should start running.
+[01:13:08 → 01:13:10] at this point it should start running. So, next step is like all of these are
+[01:13:10 → 01:13:10] So, next step is like all of these are
+[01:13:10 → 01:13:12] So, next step is like all of these are right now on our local system, all these
+[01:13:12 → 01:13:12] right now on our local system, all these
+[01:13:12 → 01:13:15] right now on our local system, all these API keys. But all of these need to go to
+[01:13:15 → 01:13:15] API keys. But all of these need to go to
+[01:13:15 → 01:13:18] API keys. But all of these need to go to our fly.io server as well because that
+[01:13:18 → 01:13:18] our fly.io server as well because that
+[01:13:18 → 01:13:19] our fly.io server as well because that is where the actual agent would be
+[01:13:19 → 01:13:20] is where the actual agent would be
+[01:13:20 → 01:13:20] is where the actual agent would be running.
+[01:13:20 → 01:13:20] running.
+[01:13:20 → 01:13:23] running. So, once you have created this file
+[01:13:23 → 01:13:23] So, once you have created this file
+[01:13:23 → 01:13:24] So, once you have created this file entirely
+[01:13:24 → 01:13:24] entirely
+[01:13:24 → 01:13:29] entirely and I will drop the structure of this
+[01:13:29 → 01:13:29] and I will drop the structure of this
+[01:13:29 → 01:13:31] and I will drop the structure of this file in a minute as well in the same
+[01:13:31 → 01:13:31] file in a minute as well in the same
+[01:13:31 → 01:13:35] file in a minute as well in the same document. Let me just remove all my keys
+[01:13:35 → 01:13:35] document. Let me just remove all my keys
+[01:13:35 → 01:13:39] document. Let me just remove all my keys from there and then add it there.
+[01:13:39 → 01:13:39] from there and then add it there.
+[01:13:39 → 01:13:42] from there and then add it there. So.
+[01:13:42 → 01:13:45] So, first like let me copy this and
+[01:13:45 → 01:13:48] So, first like let me copy this and let's go to fly.io.
+[01:13:48 → 01:13:48] let's go to fly.io.
+[01:13:48 → 01:13:51] let's go to fly.io. So, if I go back on fly.io and if I go
+[01:13:51 → 01:13:51] So, if I go back on fly.io and if I go
+[01:13:51 → 01:13:53] So, if I go back on fly.io and if I go on the home screen, I see that it there
+[01:13:53 → 01:13:53] on the home screen, I see that it there
+[01:13:53 → 01:13:55] on the home screen, I see that it there is like a new machine created here
+[01:13:55 → 01:13:55] is like a new machine created here
+[01:13:55 → 01:13:58] is like a new machine created here called capso hermes bridge. I'll select
+[01:13:58 → 01:13:58] called capso hermes bridge. I'll select
+[01:13:58 → 01:14:00] called capso hermes bridge. I'll select this.
+[01:14:00 → 01:14:00] this.
+[01:14:00 → 01:14:03] this. Not finding machines to root request.
+[01:14:03 → 01:14:03] Not finding machines to root request.
+[01:14:03 → 01:14:05] Not finding machines to root request. So, I see there are some errors here.
+[01:14:05 → 01:14:06] So, I see there are some errors here.
+[01:14:06 → 01:14:09] So, I see there are some errors here. So, that would be fixing in a minute.
+[01:14:09 → 01:14:09] So, that would be fixing in a minute.
+[01:14:09 → 01:14:12] So, that would be fixing in a minute. Before that, let's move on to the
+[01:14:12 → 01:14:12] Before that, let's move on to the
+[01:14:12 → 01:14:14] Before that, let's move on to the secrets panel here.
+[01:14:14 → 01:14:14] secrets panel here.
+[01:14:14 → 01:14:17] secrets panel here. And let's click on add secrets. Now,
+[01:14:17 → 01:14:17] And let's click on add secrets. Now,
+[01:14:17 → 01:14:19] And let's click on add secrets. Now, within this you will find two ways of
+[01:14:19 → 01:14:19] within this you will find two ways of
+[01:14:19 → 01:14:21] within this you will find two ways of doing it. Like like you can add them one
+[01:14:21 → 01:14:21] doing it. Like like you can add them one
+[01:14:21 → 01:14:23] doing it. Like like you can add them one by one or you can paste the entire
+[01:14:23 → 01:14:23] by one or you can paste the entire
+[01:14:23 → 01:14:26] by one or you can paste the entire thing, all the secrets down here and
+[01:14:26 → 01:14:26] thing, all the secrets down here and
+[01:14:26 → 01:14:29] thing, all the secrets down here and then press on set all the secrets. I
+[01:14:29 → 01:14:29] then press on set all the secrets. I
+[01:14:29 → 01:14:32] then press on set all the secrets. I will just paste this here and then I
+[01:14:32 → 01:14:32] will just paste this here and then I
+[01:14:32 → 01:14:33] will just paste this here and then I will
+[01:14:33 → 01:14:35] will create all the five secrets. So, all our
+[01:14:35 → 01:14:35] create all the five secrets. So, all our
+[01:14:35 → 01:14:38] create all the five secrets. So, all our secrets are now completed. So, now we
+[01:14:38 → 01:14:38] secrets are now completed. So, now we
+[01:14:38 → 01:14:40] secrets are now completed. So, now we would be going on to the next step,
+[01:14:40 → 01:14:40] would be going on to the next step,
+[01:14:40 → 01:14:44] would be going on to the next step, debugging. So, it's not there in our
+[01:14:44 → 01:14:44] debugging. So, it's not there in our
+[01:14:44 → 01:14:46] debugging. So, it's not there in our plan so far, but it is actually part of
+[01:14:46 → 01:14:47] plan so far, but it is actually part of
+[01:14:47 → 01:14:49] plan so far, but it is actually part of the process every time. So, now we will
+[01:14:49 → 01:14:49] the process every time. So, now we will
+[01:14:49 → 01:14:52] the process every time. So, now we will move on to debugging. At this point, all
+[01:14:52 → 01:14:52] move on to debugging. At this point, all
+[01:14:52 → 01:14:54] move on to debugging. At this point, all we have to do is we have to see the
+[01:14:54 → 01:14:54] we have to do is we have to see the
+[01:14:54 → 01:14:57] we have to do is we have to see the error that we are getting here. So,
+[01:14:57 → 01:14:57] error that we are getting here. So,
+[01:14:57 → 01:15:00] error that we are getting here. So, let's refresh this.

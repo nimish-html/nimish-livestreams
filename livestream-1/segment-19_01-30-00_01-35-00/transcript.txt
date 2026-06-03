@@ -1,0 +1,131 @@
+# Segment 19: 01:30:00 → 01:35:00
+
+[01:29:59 → 01:30:03] allows you to uh turn your voice recordings into text.
+[01:30:03 → 01:30:03] turn your voice recordings into text.
+[01:30:03 → 01:30:05] turn your voice recordings into text. So, you know, as I showed you in the
+[01:30:05 → 01:30:05] So, you know, as I showed you in the
+[01:30:05 → 01:30:09] So, you know, as I showed you in the demo initially like I was sending mostly
+[01:30:09 → 01:30:09] demo initially like I was sending mostly
+[01:30:09 → 01:30:11] demo initially like I was sending mostly voice notes to it and it was responding
+[01:30:11 → 01:30:11] voice notes to it and it was responding
+[01:30:11 → 01:30:13] voice notes to it and it was responding to me with actual text. So, that makes
+[01:30:13 → 01:30:14] to me with actual text. So, that makes
+[01:30:14 → 01:30:16] to me with actual text. So, that makes it much more easier to
+[01:30:16 → 01:30:16] it much more easier to
+[01:30:16 → 01:30:18] it much more easier to you know, communicate with the agent.
+[01:30:18 → 01:30:18] you know, communicate with the agent.
+[01:30:18 → 01:30:19] you know, communicate with the agent. So,
+[01:30:19 → 01:30:21] So, we would you can also set it up like
+[01:30:21 → 01:30:21] we would you can also set it up like
+[01:30:21 → 01:30:24] we would you can also set it up like that would be a one-line prompt that you
+[01:30:24 → 01:30:24] that would be a one-line prompt that you
+[01:30:24 → 01:30:27] that would be a one-line prompt that you have to drop in a new agent. But, all
+[01:30:27 → 01:30:27] have to drop in a new agent. But, all
+[01:30:27 → 01:30:29] have to drop in a new agent. But, all those things like make it much more
+[01:30:29 → 01:30:29] those things like make it much more
+[01:30:29 → 01:30:31] those things like make it much more functional and those optimizations are
+[01:30:31 → 01:30:31] functional and those optimizations are
+[01:30:31 → 01:30:34] functional and those optimizations are something that you cannot do with
+[01:30:34 → 01:30:34] something that you cannot do with
+[01:30:34 → 01:30:36] something that you cannot do with you know, already created apps like you
+[01:30:36 → 01:30:36] you know, already created apps like you
+[01:30:36 → 01:30:39] you know, already created apps like you can only do it with AI agents that you
+[01:30:39 → 01:30:39] can only do it with AI agents that you
+[01:30:39 → 01:30:45] can only do it with AI agents that you build for yourself.
+[01:30:45 → 01:30:47] So, let's wait for this process to wrap
+[01:30:47 → 01:30:48] So, let's wait for this process to wrap up.
+[01:30:48 → 01:30:48] up.
+[01:30:48 → 01:31:13] up. And then it should start working.
+[01:31:13 → 01:31:15] So, I see that it has completed all
+[01:31:15 → 01:31:17] So, I see that it has completed all these steps here.
+[01:31:17 → 01:31:17] these steps here.
+[01:31:17 → 01:31:19] these steps here. I will also ask it to push the code like
+[01:31:19 → 01:31:20] I will also ask it to push the code like
+[01:31:20 → 01:31:21] I will also ask it to push the code like once it is done
+[01:31:21 → 01:31:21] once it is done
+[01:31:21 → 01:31:34] once it is done with all the local steps.
+[01:31:35 → 01:31:36] So, now the next step is like we have to
+[01:31:36 → 01:31:36] now the next step is like we have to
+[01:31:36 → 01:31:40] now the next step is like we have to just check like if it is providing us
+[01:31:40 → 01:31:40] just check like if it is providing us
+[01:31:40 → 01:31:43] just check like if it is providing us the right responses. So, I will just go
+[01:31:43 → 01:31:43] the right responses. So, I will just go
+[01:31:43 → 01:31:45] the right responses. So, I will just go back on the agent and I will drop a
+[01:31:45 → 01:31:45] back on the agent and I will drop a
+[01:31:45 → 01:31:46] back on the agent and I will drop a message here.
+[01:31:46 → 01:31:46] message here.
+[01:31:46 → 01:31:47] message here. Hey.
+[01:31:47 → 01:31:48] Hey.
+[01:31:48 → 01:31:49] Hey. What
+[01:31:49 → 01:31:49] What
+[01:31:49 → 01:31:54] What model are you running on?
+[01:31:54 → 01:31:56] When I send this,
+[01:31:56 → 01:31:59] When I send this, this should read my message.
+[01:32:00 → 01:32:01] Sorry, I'm trouble processing your
+[01:32:01 → 01:32:04] Sorry, I'm trouble processing your message. So, there is some error here.
+[01:32:04 → 01:32:04] message. So, there is some error here.
+[01:32:04 → 01:32:07] message. So, there is some error here. So, let's
+[01:32:07 → 01:32:07] So, let's
+[01:32:07 → 01:32:08] So, let's And
+[01:32:08 → 01:32:09] And so, let's move on to the next step,
+[01:32:09 → 01:32:09] so, let's move on to the next step,
+[01:32:09 → 01:32:11] so, let's move on to the next step, which is debugging. So, what I will do
+[01:32:11 → 01:32:12] which is debugging. So, what I will do
+[01:32:12 → 01:32:14] which is debugging. So, what I will do is I will open up a new chat window and
+[01:32:14 → 01:32:14] is I will open up a new chat window and
+[01:32:14 → 01:32:17] is I will open up a new chat window and I will ask it to, "Can you check
+[01:32:17 → 01:32:17] I will ask it to, "Can you check
+[01:32:17 → 01:32:21] I will ask it to, "Can you check fly.io logs
+[01:32:21 → 01:32:24] and see why we are
+[01:32:24 → 01:32:28] and see why we are getting this error with the agent."
+[01:32:28 → 01:33:00] And then, I will paste the error.
+[01:33:00 → 01:33:02] So, now we face the error and now it has
+[01:33:03 → 01:33:05] So, now we face the error and now it has access to our fly.io logs directly. So,
+[01:33:05 → 01:33:05] access to our fly.io logs directly. So,
+[01:33:05 → 01:33:08] access to our fly.io logs directly. So, it can see like what is the error and
+[01:33:08 → 01:33:08] it can see like what is the error and
+[01:33:08 → 01:33:10] it can see like what is the error and why we did not got the response in the
+[01:33:10 → 01:33:10] why we did not got the response in the
+[01:33:10 → 01:33:11] why we did not got the response in the first place.
+[01:33:11 → 01:33:11] first place.
+[01:33:11 → 01:33:13] first place. And you know, that sort of becomes like
+[01:33:13 → 01:33:13] And you know, that sort of becomes like
+[01:33:13 → 01:33:16] And you know, that sort of becomes like a learning loop for the agent. And
+[01:33:16 → 01:33:16] a learning loop for the agent. And
+[01:33:16 → 01:33:19] a learning loop for the agent. And that's why it's important that you use
+[01:33:19 → 01:33:19] that's why it's important that you use
+[01:33:19 → 01:33:22] that's why it's important that you use fly.io directly from your
+[01:33:22 → 01:33:22] fly.io directly from your
+[01:33:22 → 01:33:25] fly.io directly from your terminal rather than using it through
+[01:33:25 → 01:33:25] terminal rather than using it through
+[01:33:25 → 01:33:27] terminal rather than using it through their app. Because in that case, you
+[01:33:27 → 01:33:27] their app. Because in that case, you
+[01:33:27 → 01:33:29] their app. Because in that case, you would have to copy paste your logs every
+[01:33:29 → 01:33:29] would have to copy paste your logs every
+[01:33:29 → 01:33:35] would have to copy paste your logs every time from fly.io and paste it here.
+[01:33:35 → 01:33:38] Let's see. It is going through the
+[01:33:38 → 01:34:08] Let's see. It is going through the status first.
+[01:34:08 → 01:34:09] &gt;&gt; But the good thing is like the
+[01:34:09 → 01:34:12] &gt;&gt; But the good thing is like the connection is working like once we send
+[01:34:12 → 01:34:12] connection is working like once we send
+[01:34:12 → 01:34:15] connection is working like once we send a message it sends us a response. So
+[01:34:15 → 01:34:15] a message it sends us a response. So
+[01:34:15 → 01:34:19] a message it sends us a response. So which is a good step like the connection
+[01:34:19 → 01:34:19] which is a good step like the connection
+[01:34:19 → 01:34:20] which is a good step like the connection is working. Now all we have to do is
+[01:34:20 → 01:34:20] is working. Now all we have to do is
+[01:34:20 → 01:34:22] is working. Now all we have to do is like we have to figure out where
+[01:34:22 → 01:34:22] like we have to figure out where
+[01:34:22 → 01:34:24] like we have to figure out where that missing link is and then just fix
+[01:34:24 → 01:34:25] that missing link is and then just fix
+[01:34:25 → 01:34:44] that missing link is and then just fix that part up.
+[01:34:44 → 01:34:47] Yeah, you can pass by.
+[01:34:47 → 01:34:48] Yeah, you can pass by. So
+[01:34:48 → 01:34:51] So with that like all we are doing right
+[01:34:51 → 01:34:51] with that like all we are doing right
+[01:34:51 → 01:34:54] with that like all we are doing right now is fixing these logs.
+[01:34:54 → 01:34:54] now is fixing these logs.
+[01:34:54 → 01:34:56] now is fixing these logs. I would want to like wrap up the video
+[01:34:56 → 01:34:56] I would want to like wrap up the video
+[01:34:56 → 01:34:57] I would want to like wrap up the video here.
+[01:34:57 → 01:35:01] here. The agent is working. All it is doing at

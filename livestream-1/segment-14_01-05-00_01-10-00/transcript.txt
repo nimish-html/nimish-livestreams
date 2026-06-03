@@ -1,0 +1,175 @@
+# Segment 14: 01:05:00 → 01:10:00
+
+[01:04:59 → 01:05:02] to do rest of the steps with Capsule. So I will move on to Capsule now. I will
+[01:05:02 → 01:05:02] So I will move on to Capsule now. I will
+[01:05:02 → 01:05:05] So I will move on to Capsule now. I will log in from this project and let's move
+[01:05:05 → 01:05:05] log in from this project and let's move
+[01:05:05 → 01:05:07] log in from this project and let's move on to the other project where we already
+[01:05:07 → 01:05:07] on to the other project where we already
+[01:05:07 → 01:05:24] on to the other project where we already have the setup.
+[01:05:24 → 01:05:26] &gt;&gt; So what here I see that I already have a
+[01:05:26 → 01:05:29] &gt;&gt; So what here I see that I already have a phone number. I will just click on the
+[01:05:29 → 01:05:29] phone number. I will just click on the
+[01:05:29 → 01:05:31] phone number. I will just click on the health check and this tells me that the
+[01:05:31 → 01:05:31] health check and this tells me that the
+[01:05:31 → 01:05:33] health check and this tells me that the number is now healthy.
+[01:05:33 → 01:05:33] number is now healthy.
+[01:05:33 → 01:05:34] number is now healthy. This is great.
+[01:05:34 → 01:05:34] This is great.
+[01:05:34 → 01:05:39] This is great. So I will quickly uh
+[01:05:39 → 01:05:41] Sorry, I will quickly come back on the
+[01:05:41 → 01:05:44] Sorry, I will quickly come back on the window to check if fly.io is deployed.
+[01:05:44 → 01:05:44] window to check if fly.io is deployed.
+[01:05:44 → 01:05:50] window to check if fly.io is deployed. It is not yet.
+[01:05:50 → 01:05:52] Meanwhile, I will go on to API and
+[01:05:52 → 01:05:54] Meanwhile, I will go on to API and webhooks here.
+[01:05:54 → 01:05:54] webhooks here.
+[01:05:54 → 01:05:56] webhooks here. This is uh again similar to how we did
+[01:05:56 → 01:05:56] This is uh again similar to how we did
+[01:05:56 → 01:06:00] This is uh again similar to how we did with OpenAI. We have to create a
+[01:06:00 → 01:06:00] with OpenAI. We have to create a
+[01:06:00 → 01:06:03] with OpenAI. We have to create a secret that we can use uh within our
+[01:06:03 → 01:06:03] secret that we can use uh within our
+[01:06:03 → 01:06:05] secret that we can use uh within our agent so that every time we send a
+[01:06:05 → 01:06:05] agent so that every time we send a
+[01:06:05 → 01:06:07] agent so that every time we send a request
+[01:06:07 → 01:06:07] request
+[01:06:07 → 01:06:09] request uh the servers of Capsule know that it
+[01:06:09 → 01:06:09] uh the servers of Capsule know that it
+[01:06:09 → 01:06:12] uh the servers of Capsule know that it is coming from our agent and it is like
+[01:06:12 → 01:06:12] is coming from our agent and it is like
+[01:06:12 → 01:06:15] is coming from our agent and it is like the verified agent. So I will give it a
+[01:06:15 → 01:06:15] the verified agent. So I will give it a
+[01:06:15 → 01:06:18] the verified agent. So I will give it a name. I will call it
+[01:06:18 → 01:06:18] name. I will call it
+[01:06:18 → 01:06:26] name. I will call it Hermes agent livestream.
+[01:06:26 → 01:06:29] And uh let's put in our expiry date. I
+[01:06:29 → 01:06:32] And uh let's put in our expiry date. I will keep it for tomorrow
+[01:06:32 → 01:06:32] will keep it for tomorrow
+[01:06:32 → 01:06:40] will keep it for tomorrow uh and let's create the key.
+[01:06:40 → 01:06:43] Okay. Uh so I have the key now. So I
+[01:06:43 → 01:06:47] Okay. Uh so I have the key now. So I will save it in the same .env file that
+[01:06:47 → 01:06:47] will save it in the same .env file that
+[01:06:47 → 01:06:51] will save it in the same .env file that we uh saved the other OpenAI key. So for
+[01:06:51 → 01:06:52] we uh saved the other OpenAI key. So for
+[01:06:52 → 01:06:54] we uh saved the other OpenAI key. So for that, uh just open the side panel, click
+[01:06:54 → 01:06:54] that, uh just open the side panel, click
+[01:06:54 → 01:06:57] that, uh just open the side panel, click on this files button here and this would
+[01:06:57 → 01:06:57] on this files button here and this would
+[01:06:57 → 01:07:01] on this files button here and this would redirect you to
+[01:07:01 → 01:07:02] all the files that you have within your
+[01:07:02 → 01:07:04] all the files that you have within your agent and there would be a bunch of
+[01:07:04 → 01:07:04] agent and there would be a bunch of
+[01:07:04 → 01:07:06] agent and there would be a bunch of files. You you to find the
+[01:07:06 → 01:07:07] files. You you to find the
+[01:07:07 → 01:07:09] files. You you to find the .env folder here.
+[01:07:09 → 01:07:09] .env folder here.
+[01:07:09 → 01:07:13] .env folder here. Uh so, it should be after the Okay.
+[01:07:13 → 01:07:13] Uh so, it should be after the Okay.
+[01:07:13 → 01:07:14] Uh so, it should be after the Okay. It's not here.
+[01:07:14 → 01:07:14] It's not here.
+[01:07:14 → 01:07:17] It's not here. Uh
+[01:07:17 → 01:07:18] Yes.
+[01:07:18 → 01:07:21] Yes. So, we found the folder. Now, if I look
+[01:07:21 → 01:07:21] So, we found the folder. Now, if I look
+[01:07:21 → 01:07:24] So, we found the folder. Now, if I look within the .env.example,
+[01:07:24 → 01:07:24] within the .env.example,
+[01:07:24 → 01:07:27] within the .env.example, like this would tell me that uh
+[01:07:27 → 01:07:27] like this would tell me that uh
+[01:07:27 → 01:07:30] like this would tell me that uh you know, where do I have to save my
+[01:07:30 → 01:07:30] you know, where do I have to save my
+[01:07:30 → 01:07:32] you know, where do I have to save my Capso API key? I think this is not
+[01:07:32 → 01:07:32] Capso API key? I think this is not
+[01:07:32 → 01:07:35] Capso API key? I think this is not updated. So, I will also ask this, "Can
+[01:07:35 → 01:07:35] updated. So, I will also ask this, "Can
+[01:07:35 → 01:07:38] updated. So, I will also ask this, "Can you please update
+[01:07:38 → 01:07:38] you please update
+[01:07:38 → 01:07:40] you please update the
+[01:07:40 → 01:07:40] the
+[01:07:40 → 01:07:42] the .env.example
+[01:07:42 → 01:07:42] .env.example
+[01:07:42 → 01:07:44] .env.example file
+[01:07:44 → 01:07:44] file
+[01:07:44 → 01:07:47] file with
+[01:07:47 → 01:07:48] with our
+[01:07:48 → 01:07:51] with our details that
+[01:07:51 → 01:07:51] details that
+[01:07:51 → 01:07:54] details that I need to get
+[01:07:54 → 01:07:54] I need to get
+[01:07:54 → 01:08:04] I need to get from Capso."
+[01:08:17 → 01:08:19] And this is the cool thing about using
+[01:08:19 → 01:08:21] And this is the cool thing about using parallel agents. Like, it's already
+[01:08:21 → 01:08:21] parallel agents. Like, it's already
+[01:08:21 → 01:08:23] parallel agents. Like, it's already working on the last request of deploying
+[01:08:23 → 01:08:23] working on the last request of deploying
+[01:08:23 → 01:08:25] working on the last request of deploying the bridge to fly.io. And meanwhile,
+[01:08:25 → 01:08:26] the bridge to fly.io. And meanwhile,
+[01:08:26 → 01:08:28] the bridge to fly.io. And meanwhile, like it is also uh
+[01:08:28 → 01:08:28] like it is also uh
+[01:08:28 → 01:08:30] like it is also uh editing this
+[01:08:30 → 01:08:30] editing this
+[01:08:30 → 01:08:31] editing this uh
+[01:08:31 → 01:08:33] uh Meanwhile, it is also editing the
+[01:08:33 → 01:08:33] Meanwhile, it is also editing the
+[01:08:33 → 01:08:36] Meanwhile, it is also editing the .env.example file. So, that we can use
+[01:08:36 → 01:08:36] .env.example file. So, that we can use
+[01:08:36 → 01:08:39] .env.example file. So, that we can use it alongside. So, I see that it updated
+[01:08:39 → 01:08:39] it alongside. So, I see that it updated
+[01:08:39 → 01:08:42] it alongside. So, I see that it updated the uh WhatsApp gateway. And yes, we
+[01:08:42 → 01:08:42] the uh WhatsApp gateway. And yes, we
+[01:08:42 → 01:08:45] the uh WhatsApp gateway. And yes, we also have the Capso WhatsApp bridge.
+[01:08:45 → 01:08:45] also have the Capso WhatsApp bridge.
+[01:08:45 → 01:08:49] also have the Capso WhatsApp bridge. So, over here, uh we need to paste
+[01:08:49 → 01:08:49] So, over here, uh we need to paste
+[01:08:49 → 01:08:51] So, over here, uh we need to paste our Capso API key and Capso phone
+[01:08:51 → 01:08:51] our Capso API key and Capso phone
+[01:08:51 → 01:08:52] our Capso API key and Capso phone number.
+[01:08:52 → 01:08:56] number. So,
+[01:08:56 → 01:08:57] let's
+[01:08:57 → 01:09:00] let's uh copy this from here. So, we already
+[01:09:00 → 01:09:00] uh copy this from here. So, we already
+[01:09:00 → 01:09:03] uh copy this from here. So, we already have our Capso API key. So, we'll just
+[01:09:03 → 01:09:03] have our Capso API key. So, we'll just
+[01:09:03 → 01:09:06] have our Capso API key. So, we'll just press uh
+[01:09:06 → 01:09:06] press uh
+[01:09:06 → 01:09:09] press uh I will just add the equal to number here
+[01:09:09 → 01:09:09] I will just add the equal to number here
+[01:09:09 → 01:09:12] I will just add the equal to number here and I will copy this and then we'll move
+[01:09:12 → 01:09:12] and I will copy this and then we'll move
+[01:09:12 → 01:09:14] and I will copy this and then we'll move on to our .env file
+[01:09:14 → 01:09:14] on to our .env file
+[01:09:14 → 01:09:18] on to our .env file and I will paste this here.
+[01:09:19 → 01:09:23] Then uh let's also get our phone number.
+[01:09:23 → 01:09:25] Then uh let's also get our phone number. So, we also need to get our Capso phone
+[01:09:25 → 01:09:25] So, we also need to get our Capso phone
+[01:09:25 → 01:09:27] So, we also need to get our Capso phone number ID. So, this is basically the
+[01:09:27 → 01:09:27] number ID. So, this is basically the
+[01:09:27 → 01:09:29] number ID. So, this is basically the phone number that we have created within
+[01:09:29 → 01:09:29] phone number that we have created within
+[01:09:29 → 01:09:30] phone number that we have created within Capso.
+[01:09:30 → 01:09:30] Capso.
+[01:09:30 → 01:09:32] Capso. So, I will uh
+[01:09:32 → 01:09:33] So, I will uh
+[01:09:33 → 01:09:35] So, I will uh write this and then let's copy our phone
+[01:09:35 → 01:09:35] write this and then let's copy our phone
+[01:09:35 → 01:09:37] write this and then let's copy our phone number. So, I'll just come on phone
+[01:09:37 → 01:09:37] number. So, I'll just come on phone
+[01:09:37 → 01:09:40] number. So, I'll just come on phone numbers and I will copy the phone number
+[01:09:40 → 01:09:40] numbers and I will copy the phone number
+[01:09:40 → 01:09:42] numbers and I will copy the phone number that I have.
+[01:09:42 → 01:09:42] that I have.
+[01:09:42 → 01:09:44] that I have. This part might become a bit
+[01:09:44 → 01:09:44] This part might become a bit
+[01:09:44 → 01:09:46] This part might become a bit overwhelming. Do let me know like if you
+[01:09:46 → 01:09:46] overwhelming. Do let me know like if you
+[01:09:46 → 01:09:48] overwhelming. Do let me know like if you are facing any trouble from this this
+[01:09:48 → 01:09:48] are facing any trouble from this this
+[01:09:48 → 01:09:50] are facing any trouble from this this point, but uh
+[01:09:50 → 01:09:50] point, but uh
+[01:09:50 → 01:09:52] point, but uh to make it a bit more easier, I will
+[01:09:52 → 01:09:52] to make it a bit more easier, I will
+[01:09:52 → 01:09:54] to make it a bit more easier, I will keep dropping all the prompts that I'm
+[01:09:54 → 01:09:54] keep dropping all the prompts that I'm
+[01:09:54 → 01:09:57] keep dropping all the prompts that I'm using here in the same document. So, uh
+[01:09:57 → 01:09:57] using here in the same document. So, uh
+[01:09:57 → 01:10:00] using here in the same document. So, uh after this point, I think uh the next

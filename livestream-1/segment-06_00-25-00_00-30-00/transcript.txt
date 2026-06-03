@@ -1,0 +1,188 @@
+# Segment 06: 00:25:00 → 00:30:00
+
+[00:24:59 → 00:25:02] files. So let's go back and check our repository. I will just click refresh.
+[00:25:02 → 00:25:02] repository. I will just click refresh.
+[00:25:02 → 00:25:05] repository. I will just click refresh. And we still have the readme file here.
+[00:25:05 → 00:25:05] And we still have the readme file here.
+[00:25:05 → 00:25:07] And we still have the readme file here. So, I will just ask it to push the code
+[00:25:07 → 00:25:07] So, I will just ask it to push the code
+[00:25:07 → 00:25:13] So, I will just ask it to push the code on GitHub.
+[00:25:13 → 00:25:16] And uh another thing, we also have to
+[00:25:16 → 00:25:18] And uh another thing, we also have to set up this Hermes Gateway and we have
+[00:25:18 → 00:25:18] set up this Hermes Gateway and we have
+[00:25:18 → 00:25:20] set up this Hermes Gateway and we have to do this Hermes setup.
+[00:25:20 → 00:25:20] to do this Hermes setup.
+[00:25:20 → 00:25:22] to do this Hermes setup. So, uh
+[00:25:22 → 00:25:22] So, uh
+[00:25:22 → 00:25:25] So, uh I will first ask it to
+[00:25:25 → 00:25:25] I will first ask it to
+[00:25:25 → 00:25:27] I will first ask it to push the code on GitHub and then we will
+[00:25:27 → 00:25:27] push the code on GitHub and then we will
+[00:25:27 → 00:25:31] push the code on GitHub and then we will move on to that setup.
+[00:25:32 → 00:25:32] So, it's
+[00:25:32 → 00:25:34] So, it's always recommended that you keep pushing
+[00:25:34 → 00:25:34] always recommended that you keep pushing
+[00:25:34 → 00:25:37] always recommended that you keep pushing your code on GitHub uh time to time. At
+[00:25:37 → 00:25:37] your code on GitHub uh time to time. At
+[00:25:37 → 00:25:39] your code on GitHub uh time to time. At least I like to do it because then I
+[00:25:39 → 00:25:39] least I like to do it because then I
+[00:25:39 → 00:25:43] least I like to do it because then I know that I have uh these uh you know
+[00:25:43 → 00:25:43] know that I have uh these uh you know
+[00:25:43 → 00:25:45] know that I have uh these uh you know time stamps that are saved within the
+[00:25:45 → 00:25:45] time stamps that are saved within the
+[00:25:45 → 00:25:47] time stamps that are saved within the code uh
+[00:25:47 → 00:25:47] code uh
+[00:25:47 → 00:25:50] code uh that
+[00:25:50 → 00:25:53] Yes, uh Shivam sir shared the code now.
+[00:25:53 → 00:25:55] Yes, uh Shivam sir shared the code now. Uh so, you're using VS Code with Cloud
+[00:25:55 → 00:25:55] Uh so, you're using VS Code with Cloud
+[00:25:55 → 00:25:57] Uh so, you're using VS Code with Cloud Code. I think that works out well as
+[00:25:57 → 00:25:57] Code. I think that works out well as
+[00:25:57 → 00:26:00] Code. I think that works out well as well. So, I've just uh dropped the
+[00:26:00 → 00:26:00] well. So, I've just uh dropped the
+[00:26:00 → 00:26:02] well. So, I've just uh dropped the second prompt that I used here. I will
+[00:26:02 → 00:26:02] second prompt that I used here. I will
+[00:26:02 → 00:26:05] second prompt that I used here. I will also drop the first one. Uh you can just
+[00:26:05 → 00:26:05] also drop the first one. Uh you can just
+[00:26:05 → 00:26:09] also drop the first one. Uh you can just replace the GitHub repository URL here
+[00:26:09 → 00:26:09] replace the GitHub repository URL here
+[00:26:09 → 00:26:11] replace the GitHub repository URL here with your own repository. So, I will
+[00:26:11 → 00:26:11] with your own repository. So, I will
+[00:26:11 → 00:26:13] with your own repository. So, I will just call it
+[00:26:13 → 00:26:13] just call it
+[00:26:13 → 00:26:17] just call it prompt number zero.
+[00:26:17 → 00:26:18] And yeah.
+[00:26:18 → 00:26:20] And yeah. So, these are basically series of
+[00:26:20 → 00:26:20] So, these are basically series of
+[00:26:20 → 00:26:22] So, these are basically series of prompts uh that you have to drop in. Uh
+[00:26:22 → 00:26:22] prompts uh that you have to drop in. Uh
+[00:26:22 → 00:26:25] prompts uh that you have to drop in. Uh I think as as you're following along, uh
+[00:26:25 → 00:26:25] I think as as you're following along, uh
+[00:26:25 → 00:26:27] I think as as you're following along, uh this would uh this would make sense to
+[00:26:27 → 00:26:27] this would uh this would make sense to
+[00:26:27 → 00:26:29] this would uh this would make sense to you, but if someone is watching through
+[00:26:29 → 00:26:29] you, but if someone is watching through
+[00:26:29 → 00:26:32] you, but if someone is watching through the recording, then uh
+[00:26:32 → 00:26:32] the recording, then uh
+[00:26:32 → 00:26:35] the recording, then uh yeah, like then you would have to uh
+[00:26:35 → 00:26:35] yeah, like then you would have to uh
+[00:26:35 → 00:26:37] yeah, like then you would have to uh basically adjust and figure out like
+[00:26:37 → 00:26:37] basically adjust and figure out like
+[00:26:37 → 00:26:39] basically adjust and figure out like where this is happening.
+[00:26:39 → 00:26:39] where this is happening.
+[00:26:39 → 00:26:42] where this is happening. But uh next, like our agent has now
+[00:26:42 → 00:26:42] But uh next, like our agent has now
+[00:26:42 → 00:26:44] But uh next, like our agent has now pushed all the code on GitHub. I will
+[00:26:44 → 00:26:44] pushed all the code on GitHub. I will
+[00:26:44 → 00:26:46] pushed all the code on GitHub. I will quickly refresh this and verify this.
+[00:26:46 → 00:26:46] quickly refresh this and verify this.
+[00:26:46 → 00:26:47] quickly refresh this and verify this. You don't have to actually verify this
+[00:26:47 → 00:26:47] You don't have to actually verify this
+[00:26:47 → 00:26:50] You don't have to actually verify this every time, but uh
+[00:26:50 → 00:26:50] every time, but uh
+[00:26:50 → 00:26:52] every time, but uh you know, at the start we are just
+[00:26:52 → 00:26:52] you know, at the start we are just
+[00:26:52 → 00:26:54] you know, at the start we are just verifying it and yes, like we have the
+[00:26:54 → 00:26:54] verifying it and yes, like we have the
+[00:26:54 → 00:26:57] verifying it and yes, like we have the entire Hermes agent there. It has copied
+[00:26:57 → 00:26:57] entire Hermes agent there. It has copied
+[00:26:57 → 00:27:00] entire Hermes agent there. It has copied all the files and the entire setup. So,
+[00:27:00 → 00:27:00] all the files and the entire setup. So,
+[00:27:00 → 00:27:03] all the files and the entire setup. So, the next step for us is we will ask it
+[00:27:03 → 00:27:03] the next step for us is we will ask it
+[00:27:03 → 00:27:05] the next step for us is we will ask it to set up the Hermes agent for us. Set
+[00:27:05 → 00:27:05] to set up the Hermes agent for us. Set
+[00:27:05 → 00:27:07] to set up the Hermes agent for us. Set up the Hermes agent
+[00:27:07 → 00:27:07] up the Hermes agent
+[00:27:07 → 00:27:12] up the Hermes agent and we are going to use
+[00:27:12 → 00:27:12] and we are going to use
+[00:27:12 → 00:27:16] and we are going to use OpenAI as a LLM provider.
+[00:27:16 → 00:27:16] OpenAI as a LLM provider.
+[00:27:16 → 00:27:18] OpenAI as a LLM provider. I will also mention the model that we
+[00:27:18 → 00:27:18] I will also mention the model that we
+[00:27:18 → 00:27:22] I will also mention the model that we want to use here. So, since Hermes agent
+[00:27:22 → 00:27:22] want to use here. So, since Hermes agent
+[00:27:22 → 00:27:25] want to use here. So, since Hermes agent requires a lot of tokens at once, so
+[00:27:25 → 00:27:25] requires a lot of tokens at once, so
+[00:27:25 → 00:27:28] requires a lot of tokens at once, so it's better to use like the smaller
+[00:27:28 → 00:27:28] it's better to use like the smaller
+[00:27:28 → 00:27:30] it's better to use like the smaller models. So, over here we would be using
+[00:27:30 → 00:27:30] models. So, over here we would be using
+[00:27:30 → 00:27:34] models. So, over here we would be using GPT 5.4 5.4 mini, which is a smaller
+[00:27:34 → 00:27:34] GPT 5.4 5.4 mini, which is a smaller
+[00:27:34 → 00:27:36] GPT 5.4 5.4 mini, which is a smaller model and that's why it's much more
+[00:27:36 → 00:27:36] model and that's why it's much more
+[00:27:36 → 00:27:40] model and that's why it's much more faster than something like GPT 5.4.
+[00:27:40 → 00:27:40] faster than something like GPT 5.4.
+[00:27:40 → 00:27:44] faster than something like GPT 5.4. So, I will just go on the portal here. I
+[00:27:44 → 00:27:44] So, I will just go on the portal here. I
+[00:27:44 → 00:27:46] So, I will just go on the portal here. I will copy the code for this and I will
+[00:27:46 → 00:27:46] will copy the code for this and I will
+[00:27:46 → 00:27:47] will copy the code for this and I will mention
+[00:27:47 → 00:27:47] mention
+[00:27:47 → 00:27:51] mention and we want to use
+[00:27:51 → 00:27:56] GPT 5.4 mini and like I will just put
+[00:27:56 → 00:27:59] GPT 5.4 mini and like I will just put this entire text into inverted commas
+[00:27:59 → 00:27:59] this entire text into inverted commas
+[00:27:59 → 00:28:03] this entire text into inverted commas and
+[00:28:03 → 00:28:07] once set up, then let me know
+[00:28:07 → 00:28:08] once set up, then let me know uh
+[00:28:08 → 00:28:10] uh and
+[00:28:10 → 00:28:10] and
+[00:28:10 → 00:28:12] and I will
+[00:28:12 → 00:28:12] I will
+[00:28:12 → 00:28:15] I will paste my API key
+[00:28:15 → 00:28:15] paste my API key
+[00:28:15 → 00:28:20] paste my API key in the .env file.
+[00:28:20 → 00:28:23] Create the .env.example
+[00:28:23 → 00:28:25] Create the .env.example file.
+[00:28:25 → 00:28:25] file.
+[00:28:25 → 00:28:26] file. So,
+[00:28:26 → 00:28:27] So, your
+[00:28:27 → 00:28:27] your
+[00:28:27 → 00:28:29] your code editor does not have permission to
+[00:28:29 → 00:28:29] code editor does not have permission to
+[00:28:29 → 00:28:32] code editor does not have permission to directly edit the .env file. .env file
+[00:28:32 → 00:28:32] directly edit the .env file. .env file
+[00:28:32 → 00:28:36] directly edit the .env file. .env file is basically where all your
+[00:28:36 → 00:28:36] is basically where all your
+[00:28:36 → 00:28:39] is basically where all your secrets basically
+[00:28:39 → 00:28:39] secrets basically
+[00:28:39 → 00:28:41] secrets basically you know, for using all these different
+[00:28:41 → 00:28:41] you know, for using all these different
+[00:28:41 → 00:28:45] you know, for using all these different APIs like OpenAI for Capso, your agent
+[00:28:45 → 00:28:45] APIs like OpenAI for Capso, your agent
+[00:28:45 → 00:28:49] APIs like OpenAI for Capso, your agent needs to have this secret keys so that
+[00:28:49 → 00:28:49] needs to have this secret keys so that
+[00:28:49 → 00:28:50] needs to have this secret keys so that the connection knows that it is coming
+[00:28:50 → 00:28:51] the connection knows that it is coming
+[00:28:51 → 00:28:53] the connection knows that it is coming from your system. And all of them are
+[00:28:53 → 00:28:53] from your system. And all of them are
+[00:28:53 → 00:28:56] from your system. And all of them are saved within these folders uh within the
+[00:28:56 → 00:28:56] saved within these folders uh within the
+[00:28:56 → 00:29:00] saved within these folders uh within the specific folder .env. Your uh most of
+[00:29:00 → 00:29:00] specific folder .env. Your uh most of
+[00:29:00 → 00:29:02] specific folder .env. Your uh most of these AI agents does not have access to
+[00:29:02 → 00:29:02] these AI agents does not have access to
+[00:29:02 → 00:29:04] these AI agents does not have access to use it. So, that's why they create
+[00:29:04 → 00:29:04] use it. So, that's why they create
+[00:29:04 → 00:29:06] use it. So, that's why they create something called .env.example,
+[00:29:06 → 00:29:06] something called .env.example,
+[00:29:06 → 00:29:09] something called .env.example, which is a example file for you. You can
+[00:29:09 → 00:29:09] which is a example file for you. You can
+[00:29:09 → 00:29:12] which is a example file for you. You can copy it and then uh rename it as .env
+[00:29:12 → 00:29:12] copy it and then uh rename it as .env
+[00:29:12 → 00:29:15] copy it and then uh rename it as .env and then paste all your variables there.
+[00:29:15 → 00:29:15] and then paste all your variables there.
+[00:29:15 → 00:29:17] and then paste all your variables there. So, this is our third prompt. I will uh
+[00:29:17 → 00:29:17] So, this is our third prompt. I will uh
+[00:29:17 → 00:29:27] So, this is our third prompt. I will uh paste this on the live document.
+[00:29:27 → 00:29:29] Prompt two.
+[00:29:29 → 00:29:35] Prompt two. And
+[00:29:35 → 00:29:38] Wait, how do I remove Okay, this is just
+[00:29:38 → 00:29:43] Wait, how do I remove Okay, this is just the font color.
+[00:29:43 → 00:29:55] And this is our prompt number two.
+[00:29:55 → 00:29:57] Meanwhile, if you have not created your
+[00:29:57 → 00:29:59] Meanwhile, if you have not created your API key, you can generate this from
+[00:29:59 → 00:29:59] API key, you can generate this from
+[00:29:59 → 00:30:02] API key, you can generate this from here. You would also need uh some tokens

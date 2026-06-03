@@ -1,0 +1,202 @@
+# Segment 07: 00:30:00 → 00:35:00
+
+[00:29:59 → 00:30:02] API key, you can generate this from here. You would also need uh some tokens
+[00:30:02 → 00:30:02] here. You would also need uh some tokens
+[00:30:02 → 00:30:04] here. You would also need uh some tokens on your account. I would recommend add
+[00:30:04 → 00:30:04] on your account. I would recommend add
+[00:30:04 → 00:30:05] on your account. I would recommend add like
+[00:30:05 → 00:30:05] like
+[00:30:05 → 00:30:08] like $5 worth of token uh because that's a
+[00:30:08 → 00:30:08] $5 worth of token uh because that's a
+[00:30:08 → 00:30:10] $5 worth of token uh because that's a minimum. If
+[00:30:10 → 00:30:10] minimum. If
+[00:30:10 → 00:30:10] minimum. If uh
+[00:30:10 → 00:30:13] uh And like honestly, if you use a smaller
+[00:30:13 → 00:30:13] And like honestly, if you use a smaller
+[00:30:13 → 00:30:15] And like honestly, if you use a smaller model, something like GPT-4 Auto Mini,
+[00:30:15 → 00:30:15] model, something like GPT-4 Auto Mini,
+[00:30:15 → 00:30:18] model, something like GPT-4 Auto Mini, you would not even have to pay money for
+[00:30:18 → 00:30:18] you would not even have to pay money for
+[00:30:18 → 00:30:20] you would not even have to pay money for it, but you still need like $5 in your
+[00:30:20 → 00:30:20] it, but you still need like $5 in your
+[00:30:20 → 00:30:23] it, but you still need like $5 in your account for uh it to be able to use the
+[00:30:23 → 00:30:23] account for uh it to be able to use the
+[00:30:23 → 00:30:25] account for uh it to be able to use the API key.
+[00:30:25 → 00:30:26] API key.
+[00:30:26 → 00:30:27] API key. So,
+[00:30:27 → 00:30:28] So, uh yeah.
+[00:30:28 → 00:30:28] uh yeah.
+[00:30:28 → 00:30:29] uh yeah. Uh
+[00:30:29 → 00:30:31] Uh So, I hope you're done with that step.
+[00:30:31 → 00:30:31] So, I hope you're done with that step.
+[00:30:31 → 00:30:32] So, I hope you're done with that step. Meanwhile, let's wait for it to finish
+[00:30:32 → 00:30:32] Meanwhile, let's wait for it to finish
+[00:30:32 → 00:30:36] Meanwhile, let's wait for it to finish the setup and then we will move on to
+[00:30:36 → 00:30:36] the setup and then we will move on to
+[00:30:36 → 00:30:38] the setup and then we will move on to the next step. So,
+[00:30:38 → 00:30:38] the next step. So,
+[00:30:38 → 00:30:41] the next step. So, uh right now, we have done all the basic
+[00:30:41 → 00:30:41] uh right now, we have done all the basic
+[00:30:41 → 00:30:43] uh right now, we have done all the basic plumbing, which is basically uh setting
+[00:30:43 → 00:30:44] plumbing, which is basically uh setting
+[00:30:44 → 00:30:46] plumbing, which is basically uh setting up a GitHub repository, setting up a
+[00:30:46 → 00:30:46] up a GitHub repository, setting up a
+[00:30:46 → 00:30:47] up a GitHub repository, setting up a local repo, and connecting it with
+[00:30:47 → 00:30:47] local repo, and connecting it with
+[00:30:47 → 00:30:50] local repo, and connecting it with GitHub. By local repo, I mean like a
+[00:30:50 → 00:30:50] GitHub. By local repo, I mean like a
+[00:30:50 → 00:30:53] GitHub. By local repo, I mean like a local folder where your code lives. And
+[00:30:53 → 00:30:53] local folder where your code lives. And
+[00:30:53 → 00:30:56] local folder where your code lives. And uh and then we basically uh installed
+[00:30:56 → 00:30:57] uh and then we basically uh installed
+[00:30:57 → 00:30:59] uh and then we basically uh installed the Hermes agent, which is basically the
+[00:30:59 → 00:30:59] the Hermes agent, which is basically the
+[00:30:59 → 00:31:02] the Hermes agent, which is basically the brain, the core engine of the agent.
+[00:31:02 → 00:31:02] brain, the core engine of the agent.
+[00:31:02 → 00:31:05] brain, the core engine of the agent. Now, what we'll be doing is we would be
+[00:31:05 → 00:31:05] Now, what we'll be doing is we would be
+[00:31:05 → 00:31:07] Now, what we'll be doing is we would be moving towards
+[00:31:07 → 00:31:07] moving towards
+[00:31:07 → 00:31:09] moving towards uh connecting this with Capso so that
+[00:31:09 → 00:31:09] uh connecting this with Capso so that
+[00:31:09 → 00:31:12] uh connecting this with Capso so that you can use this with a live WhatsApp
+[00:31:12 → 00:31:12] you can use this with a live WhatsApp
+[00:31:12 → 00:31:14] you can use this with a live WhatsApp number.
+[00:31:14 → 00:31:14] number.
+[00:31:14 → 00:31:16] number. So, let's wait while it does all of
+[00:31:16 → 00:31:16] So, let's wait while it does all of
+[00:31:16 → 00:31:19] So, let's wait while it does all of that, and then we'll move on to the next
+[00:31:19 → 00:31:19] that, and then we'll move on to the next
+[00:31:19 → 00:31:22] that, and then we'll move on to the next step.
+[00:31:22 → 00:31:25] And yes, now I see there are nine of us.
+[00:31:25 → 00:31:27] And yes, now I see there are nine of us. Uh thanks Thank you everyone of you to
+[00:31:27 → 00:31:27] Uh thanks Thank you everyone of you to
+[00:31:27 → 00:31:30] Uh thanks Thank you everyone of you to join in. Drop in any message. Uh drop in
+[00:31:30 → 00:31:30] join in. Drop in any message. Uh drop in
+[00:31:30 → 00:31:32] join in. Drop in any message. Uh drop in any question that you would have that
+[00:31:32 → 00:31:32] any question that you would have that
+[00:31:32 → 00:31:35] any question that you would have that you have. Like, it could be related to
+[00:31:35 → 00:31:35] you have. Like, it could be related to
+[00:31:35 → 00:31:37] you have. Like, it could be related to building agents. It could not It could
+[00:31:37 → 00:31:37] building agents. It could not It could
+[00:31:37 → 00:31:39] building agents. It could not It could be related to some other part of AI. I
+[00:31:39 → 00:31:39] be related to some other part of AI. I
+[00:31:39 → 00:31:41] be related to some other part of AI. I would love to answer and help you out in
+[00:31:41 → 00:31:41] would love to answer and help you out in
+[00:31:41 → 00:31:43] would love to answer and help you out in any way possible.
+[00:31:43 → 00:31:43] any way possible.
+[00:31:43 → 00:31:44] any way possible. And
+[00:31:44 → 00:31:45] And uh
+[00:31:45 → 00:31:49] uh Yeah, like now the .env file is present.
+[00:31:49 → 00:31:49] Yeah, like now the .env file is present.
+[00:31:49 → 00:31:51] Yeah, like now the .env file is present. So, let's move on to it. Like, when I
+[00:31:51 → 00:31:51] So, let's move on to it. Like, when I
+[00:31:51 → 00:31:54] So, let's move on to it. Like, when I click on .env, it will open up this file
+[00:31:54 → 00:31:54] click on .env, it will open up this file
+[00:31:54 → 00:31:56] click on .env, it will open up this file explorer. And
+[00:31:56 → 00:31:56] explorer. And
+[00:31:56 → 00:32:00] explorer. And uh like I can uh then
+[00:32:00 → 00:32:00] uh like I can uh then
+[00:32:00 → 00:32:02] uh like I can uh then like edit this Now, you will see that
+[00:32:02 → 00:32:02] like edit this Now, you will see that
+[00:32:02 → 00:32:05] like edit this Now, you will see that there is also a WhatsApp allowed users
+[00:32:05 → 00:32:05] there is also a WhatsApp allowed users
+[00:32:05 → 00:32:08] there is also a WhatsApp allowed users uh number here. So, we won't be using
+[00:32:08 → 00:32:08] uh number here. So, we won't be using
+[00:32:08 → 00:32:10] uh number here. So, we won't be using that. We would be using Capso. So, you
+[00:32:10 → 00:32:10] that. We would be using Capso. So, you
+[00:32:10 → 00:32:12] that. We would be using Capso. So, you can use Hermes agent directly within
+[00:32:12 → 00:32:12] can use Hermes agent directly within
+[00:32:12 → 00:32:14] can use Hermes agent directly within your WhatsApp, and for that you don't
+[00:32:14 → 00:32:14] your WhatsApp, and for that you don't
+[00:32:14 → 00:32:17] your WhatsApp, and for that you don't need any additional setup. But
+[00:32:17 → 00:32:17] need any additional setup. But
+[00:32:17 → 00:32:21] need any additional setup. But uh that is similar to sending notes like
+[00:32:21 → 00:32:21] uh that is similar to sending notes like
+[00:32:21 → 00:32:22] uh that is similar to sending notes like on, you know,
+[00:32:22 → 00:32:22] on, you know,
+[00:32:22 → 00:32:25] on, you know, So, I I know like all of us have created
+[00:32:25 → 00:32:25] So, I I know like all of us have created
+[00:32:25 → 00:32:27] So, I I know like all of us have created these uh groups with our own mobile
+[00:32:27 → 00:32:27] these uh groups with our own mobile
+[00:32:27 → 00:32:30] these uh groups with our own mobile number in WhatsApp where we just take
+[00:32:30 → 00:32:30] number in WhatsApp where we just take
+[00:32:30 → 00:32:32] number in WhatsApp where we just take notes, where we uh put links of things
+[00:32:32 → 00:32:32] notes, where we uh put links of things
+[00:32:32 → 00:32:34] notes, where we uh put links of things that we find interesting. So, you will
+[00:32:34 → 00:32:34] that we find interesting. So, you will
+[00:32:34 → 00:32:36] that we find interesting. So, you will be able to use
+[00:32:36 → 00:32:36] be able to use
+[00:32:36 → 00:32:39] be able to use uh the Hermes agent over there.
+[00:32:39 → 00:32:39] uh the Hermes agent over there.
+[00:32:39 → 00:32:41] uh the Hermes agent over there. But in our case, we want our agent to
+[00:32:41 → 00:32:42] But in our case, we want our agent to
+[00:32:42 → 00:32:44] But in our case, we want our agent to have a separate number so that we can
+[00:32:44 → 00:32:44] have a separate number so that we can
+[00:32:44 → 00:32:47] have a separate number so that we can access this using multiple devices so
+[00:32:47 → 00:32:47] access this using multiple devices so
+[00:32:47 → 00:32:50] access this using multiple devices so that it's much more cleaner and easier
+[00:32:50 → 00:32:50] that it's much more cleaner and easier
+[00:32:50 → 00:32:51] that it's much more cleaner and easier to
+[00:32:51 → 00:32:51] to
+[00:32:51 → 00:32:54] to keep all the contacts in one place.
+[00:32:54 → 00:32:54] keep all the contacts in one place.
+[00:32:54 → 00:32:58] keep all the contacts in one place. So it has created a .env file for us and
+[00:32:58 → 00:32:58] So it has created a .env file for us and
+[00:32:58 → 00:33:01] So it has created a .env file for us and we would be pasting our Open AI API key
+[00:33:01 → 00:33:01] we would be pasting our Open AI API key
+[00:33:01 → 00:33:02] we would be pasting our Open AI API key here.
+[00:33:02 → 00:33:06] here. So I already have my API key that I will
+[00:33:06 → 00:33:06] So I already have my API key that I will
+[00:33:06 → 00:33:08] So I already have my API key that I will just quickly paste here.
+[00:33:08 → 00:33:08] just quickly paste here.
+[00:33:08 → 00:33:09] just quickly paste here. I will
+[00:33:09 → 00:33:11] I will hide most of the screen so that you're
+[00:33:11 → 00:33:11] hide most of the screen so that you're
+[00:33:11 → 00:33:14] hide most of the screen so that you're not able to see my API key.
+[00:33:14 → 00:33:14] not able to see my API key.
+[00:33:14 → 00:33:49] not able to see my API key. So let me quickly get it.
+[00:33:49 → 00:33:53] And let me copy this API key from here.
+[00:33:53 → 00:33:54] And let me copy this API key from here. Uh
+[00:33:54 → 00:33:54] Uh yeah.
+[00:33:54 → 00:33:54] yeah.
+[00:33:54 → 00:33:57] yeah. So I have all of it.
+[00:33:57 → 00:33:57] So I have all of it.
+[00:33:57 → 00:33:59] So I have all of it. Now let's copy this and I will move back
+[00:33:59 → 00:33:59] Now let's copy this and I will move back
+[00:33:59 → 00:34:01] Now let's copy this and I will move back to the same
+[00:34:01 → 00:34:01] to the same
+[00:34:01 → 00:34:04] to the same workspace. So in your case like you
+[00:34:04 → 00:34:04] workspace. So in your case like you
+[00:34:04 → 00:34:06] workspace. So in your case like you would have to directly paste this there
+[00:34:06 → 00:34:06] would have to directly paste this there
+[00:34:06 → 00:34:09] would have to directly paste this there like rather than doing all of it. So I
+[00:34:09 → 00:34:09] like rather than doing all of it. So I
+[00:34:09 → 00:34:12] like rather than doing all of it. So I have this. I will quickly paste the API
+[00:34:12 → 00:34:12] have this. I will quickly paste the API
+[00:34:12 → 00:34:15] have this. I will quickly paste the API key. I will remove the initials and yes,
+[00:34:15 → 00:34:15] key. I will remove the initials and yes,
+[00:34:15 → 00:34:18] key. I will remove the initials and yes, like we are all set up with this.
+[00:34:18 → 00:34:18] like we are all set up with this.
+[00:34:18 → 00:34:20] like we are all set up with this. Now once you paste your API key here,
+[00:34:20 → 00:34:20] Now once you paste your API key here,
+[00:34:20 → 00:34:24] Now once you paste your API key here, then you can try out the agent directly
+[00:34:24 → 00:34:24] then you can try out the agent directly
+[00:34:24 → 00:34:27] then you can try out the agent directly in the chat. So let's ask it
+[00:34:27 → 00:34:27] in the chat. So let's ask it
+[00:34:27 → 00:34:32] in the chat. So let's ask it let's run the agent locally.
+[00:34:32 → 00:34:41] And test if it is working.
+[00:34:41 → 00:34:43] So, once our agent will start working,
+[00:34:43 → 00:34:45] So, once our agent will start working, we will be able to communicate with it
+[00:34:45 → 00:34:45] we will be able to communicate with it
+[00:34:45 → 00:34:48] we will be able to communicate with it using our terminal. So, it is checking
+[00:34:48 → 00:34:48] using our terminal. So, it is checking
+[00:34:48 → 00:34:50] using our terminal. So, it is checking the environment and like running our
+[00:34:50 → 00:34:50] the environment and like running our
+[00:34:50 → 00:34:53] the environment and like running our local smoke test. So, let's wait for it
+[00:34:53 → 00:34:53] local smoke test. So, let's wait for it
+[00:34:53 → 00:34:56] local smoke test. So, let's wait for it to do it. And once that seems to be
+[00:34:56 → 00:34:56] to do it. And once that seems to be
+[00:34:56 → 00:34:57] to do it. And once that seems to be working, then we will push our code back
+[00:34:57 → 00:34:58] working, then we will push our code back
+[00:34:58 → 00:35:00] working, then we will push our code back to GitHub again so that we can save that

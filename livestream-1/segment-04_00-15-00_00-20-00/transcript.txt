@@ -1,0 +1,264 @@
+# Segment 04: 00:15:00 → 00:20:00
+
+[00:14:50 → 00:15:12] now visible. Uh can anyone in the chat let me know?
+[00:15:12 → 00:15:14] Okay, this is working.
+[00:15:14 → 00:15:15] Okay, this is working. Awesome. Uh
+[00:15:15 → 00:15:15] Awesome. Uh
+[00:15:15 → 00:15:16] Awesome. Uh cool.
+[00:15:16 → 00:15:16] cool.
+[00:15:16 → 00:15:18] cool. Uh let's start from scratch again. I
+[00:15:18 → 00:15:18] Uh let's start from scratch again. I
+[00:15:18 → 00:15:20] Uh let's start from scratch again. I think then all the things that we
+[00:15:20 → 00:15:20] think then all the things that we
+[00:15:20 → 00:15:23] think then all the things that we covered so far, uh none of them would
+[00:15:23 → 00:15:23] covered so far, uh none of them would
+[00:15:23 → 00:15:25] covered so far, uh none of them would have been visible so far. So, let me
+[00:15:25 → 00:15:25] have been visible so far. So, let me
+[00:15:25 → 00:15:26] have been visible so far. So, let me start from scratch again. The first
+[00:15:26 → 00:15:27] start from scratch again. The first
+[00:15:27 → 00:15:28] start from scratch again. The first thing is we are going to build out this
+[00:15:28 → 00:15:28] thing is we are going to build out this
+[00:15:28 → 00:15:32] thing is we are going to build out this agent which basically works directly
+[00:15:32 → 00:15:32] agent which basically works directly
+[00:15:32 → 00:15:34] agent which basically works directly within our WhatsApp. So,
+[00:15:34 → 00:15:34] within our WhatsApp. So,
+[00:15:34 → 00:15:36] within our WhatsApp. So, like this is
+[00:15:36 → 00:15:36] like this is
+[00:15:36 → 00:15:39] like this is directly available on my Hermes agent.
+[00:15:39 → 00:15:39] directly available on my Hermes agent.
+[00:15:39 → 00:15:41] directly available on my Hermes agent. So, like if I go on my WhatsApp, you
+[00:15:41 → 00:15:41] So, like if I go on my WhatsApp, you
+[00:15:41 → 00:15:43] So, like if I go on my WhatsApp, you will see that I already have a chat
+[00:15:43 → 00:15:43] will see that I already have a chat
+[00:15:43 → 00:15:44] will see that I already have a chat here.
+[00:15:44 → 00:15:44] here.
+[00:15:44 → 00:15:48] here. And I send it audio messages and it
+[00:15:48 → 00:15:48] And I send it audio messages and it
+[00:15:48 → 00:15:50] And I send it audio messages and it responds to it. I've been primarily
+[00:15:50 → 00:15:50] responds to it. I've been primarily
+[00:15:50 → 00:15:51] responds to it. I've been primarily using it for tracking my workouts and
+[00:15:51 → 00:15:52] using it for tracking my workouts and
+[00:15:52 → 00:15:54] using it for tracking my workouts and helping me in doing these workouts. So,
+[00:15:54 → 00:15:54] helping me in doing these workouts. So,
+[00:15:54 → 00:15:55] helping me in doing these workouts. So, I
+[00:15:55 → 00:15:55] I
+[00:15:55 → 00:15:57] I tell it that what I did in the workout
+[00:15:57 → 00:15:57] tell it that what I did in the workout
+[00:15:57 → 00:15:59] tell it that what I did in the workout and it updates it on a sheet so that I
+[00:15:59 → 00:15:59] and it updates it on a sheet so that I
+[00:15:59 → 00:16:02] and it updates it on a sheet so that I have a tracker for myself. I tell it
+[00:16:02 → 00:16:02] have a tracker for myself. I tell it
+[00:16:02 → 00:16:05] have a tracker for myself. I tell it that what workout I want to do for the
+[00:16:05 → 00:16:05] that what workout I want to do for the
+[00:16:05 → 00:16:07] that what workout I want to do for the day and it tells me like, you know,
+[00:16:07 → 00:16:07] day and it tells me like, you know,
+[00:16:07 → 00:16:10] day and it tells me like, you know, these are the exercises that uh
+[00:16:10 → 00:16:10] these are the exercises that uh
+[00:16:10 → 00:16:12] these are the exercises that uh you know, these are the exercises that
+[00:16:12 → 00:16:12] you know, these are the exercises that
+[00:16:12 → 00:16:16] you know, these are the exercises that Jeff Nippard recommends. Then, I can ask
+[00:16:16 → 00:16:16] Jeff Nippard recommends. Then, I can ask
+[00:16:16 → 00:16:18] Jeff Nippard recommends. Then, I can ask it that what is my workout for the day.
+[00:16:18 → 00:16:18] it that what is my workout for the day.
+[00:16:18 → 00:16:20] it that what is my workout for the day. I can tell it the routine that I want to
+[00:16:20 → 00:16:20] I can tell it the routine that I want to
+[00:16:20 → 00:16:22] I can tell it the routine that I want to follow and it tells me the workout that
+[00:16:22 → 00:16:22] follow and it tells me the workout that
+[00:16:22 → 00:16:25] follow and it tells me the workout that I have to follow for that exact day.
+[00:16:25 → 00:16:25] I have to follow for that exact day.
+[00:16:25 → 00:16:27] I have to follow for that exact day. Like I've uploaded a Google Sheet and it
+[00:16:27 → 00:16:27] Like I've uploaded a Google Sheet and it
+[00:16:27 → 00:16:29] Like I've uploaded a Google Sheet and it keeps updating that. Similarly, there
+[00:16:29 → 00:16:29] keeps updating that. Similarly, there
+[00:16:29 → 00:16:31] keeps updating that. Similarly, there are a bunch of different use cases that
+[00:16:31 → 00:16:32] are a bunch of different use cases that
+[00:16:32 → 00:16:33] are a bunch of different use cases that I can do with it and honestly, the
+[00:16:33 → 00:16:33] I can do with it and honestly, the
+[00:16:33 → 00:16:36] I can do with it and honestly, the reason for having these streams is so
+[00:16:36 → 00:16:36] reason for having these streams is so
+[00:16:36 → 00:16:38] reason for having these streams is so that I can experiment with more of these
+[00:16:38 → 00:16:38] that I can experiment with more of these
+[00:16:38 → 00:16:40] that I can experiment with more of these agents and create these agents that just
+[00:16:40 → 00:16:41] agents and create these agents that just
+[00:16:41 → 00:16:43] agents and create these agents that just simplify what I'm doing in everyday
+[00:16:43 → 00:16:43] simplify what I'm doing in everyday
+[00:16:43 → 00:16:44] simplify what I'm doing in everyday life.
+[00:16:44 → 00:16:44] life.
+[00:16:44 → 00:16:47] life. So, the text act for that is going to be
+[00:16:47 → 00:16:47] So, the text act for that is going to be
+[00:16:47 → 00:16:49] So, the text act for that is going to be simple. We are going to use Hermes
+[00:16:49 → 00:16:49] simple. We are going to use Hermes
+[00:16:49 → 00:16:51] simple. We are going to use Hermes agent. Which is
+[00:16:51 → 00:16:51] agent. Which is
+[00:16:51 → 00:16:53] agent. Which is basically the best one out there. It's
+[00:16:53 → 00:16:53] basically the best one out there. It's
+[00:16:53 → 00:16:55] basically the best one out there. It's similar to Open Claw if you would have
+[00:16:55 → 00:16:55] similar to Open Claw if you would have
+[00:16:55 → 00:16:57] similar to Open Claw if you would have heard about it. So, it's like a personal
+[00:16:57 → 00:16:57] heard about it. So, it's like a personal
+[00:16:57 → 00:16:59] heard about it. So, it's like a personal assistant and you can
+[00:16:59 → 00:16:59] assistant and you can
+[00:16:59 → 00:17:01] assistant and you can and it comes with a bunch of different
+[00:17:01 → 00:17:01] and it comes with a bunch of different
+[00:17:01 → 00:17:02] and it comes with a bunch of different integrations. Like you can connect it to
+[00:17:02 → 00:17:02] integrations. Like you can connect it to
+[00:17:02 → 00:17:05] integrations. Like you can connect it to your email, you can connect it to your
+[00:17:05 → 00:17:05] your email, you can connect it to your
+[00:17:05 → 00:17:07] your email, you can connect it to your Slack, you can connect it to any app
+[00:17:07 → 00:17:07] Slack, you can connect it to any app
+[00:17:07 → 00:17:10] Slack, you can connect it to any app that you use and has like a API access
+[00:17:10 → 00:17:10] that you use and has like a API access
+[00:17:10 → 00:17:12] that you use and has like a API access available and it can programmatically
+[00:17:12 → 00:17:12] available and it can programmatically
+[00:17:12 → 00:17:15] available and it can programmatically make changes over there.
+[00:17:15 → 00:17:15] make changes over there.
+[00:17:15 → 00:17:16] make changes over there. So, So are going to use that. Then, we
+[00:17:16 → 00:17:16] So, So are going to use that. Then, we
+[00:17:16 → 00:17:19] So, So are going to use that. Then, we are to use Capsul for getting a WhatsApp
+[00:17:19 → 00:17:19] are to use Capsul for getting a WhatsApp
+[00:17:19 → 00:17:21] are to use Capsul for getting a WhatsApp number So, so that we can directly
+[00:17:21 → 00:17:21] number So, so that we can directly
+[00:17:21 → 00:17:22] number So, so that we can directly message our agent. Then we would be
+[00:17:22 → 00:17:22] message our agent. Then we would be
+[00:17:22 → 00:17:25] message our agent. Then we would be using Cursor for white coding. You can
+[00:17:25 → 00:17:25] using Cursor for white coding. You can
+[00:17:25 → 00:17:27] using Cursor for white coding. You can use Cursor or any other tool that you
+[00:17:27 → 00:17:27] use Cursor or any other tool that you
+[00:17:27 → 00:17:29] use Cursor or any other tool that you use Cloud,
+[00:17:29 → 00:17:29] use Cloud,
+[00:17:29 → 00:17:31] use Cloud, Codex, everything else works here.
+[00:17:31 → 00:17:31] Codex, everything else works here.
+[00:17:31 → 00:17:32] Codex, everything else works here. And
+[00:17:33 → 00:17:34] And please note like you would have to use
+[00:17:34 → 00:17:34] please note like you would have to use
+[00:17:34 → 00:17:36] please note like you would have to use the desktop version of Cloud which is
+[00:17:36 → 00:17:36] the desktop version of Cloud which is
+[00:17:36 → 00:17:38] the desktop version of Cloud which is Cloud code, not
+[00:17:38 → 00:17:38] Cloud code, not
+[00:17:38 → 00:17:41] Cloud code, not the cloud.ai.
+[00:17:41 → 00:17:41] the cloud.ai.
+[00:17:41 → 00:17:43] the cloud.ai. Now the next thing is we would be using
+[00:17:43 → 00:17:43] Now the next thing is we would be using
+[00:17:43 → 00:17:45] Now the next thing is we would be using OpenAI as our LLM and finally we would
+[00:17:45 → 00:17:45] OpenAI as our LLM and finally we would
+[00:17:45 → 00:17:47] OpenAI as our LLM and finally we would be using fly.io
+[00:17:47 → 00:17:47] be using fly.io
+[00:17:47 → 00:17:49] be using fly.io as our server. So basically a server is
+[00:17:49 → 00:17:49] as our server. So basically a server is
+[00:17:49 → 00:17:51] as our server. So basically a server is where all your code remains and it like
+[00:17:51 → 00:17:52] where all your code remains and it like
+[00:17:52 → 00:17:53] where all your code remains and it like keeps on working because when you are
+[00:17:53 → 00:17:53] keeps on working because when you are
+[00:17:53 → 00:17:55] keeps on working because when you are sending a message on WhatsApp, the code
+[00:17:55 → 00:17:56] sending a message on WhatsApp, the code
+[00:17:56 → 00:17:58] sending a message on WhatsApp, the code needs to be live somewhere.
+[00:17:58 → 00:17:58] needs to be live somewhere.
+[00:17:58 → 00:18:00] needs to be live somewhere. So that's everything. I've dropped this
+[00:18:00 → 00:18:00] So that's everything. I've dropped this
+[00:18:00 → 00:18:02] So that's everything. I've dropped this document in the description of the
+[00:18:02 → 00:18:02] document in the description of the
+[00:18:02 → 00:18:05] document in the description of the video. You can get it from there. And
+[00:18:05 → 00:18:05] video. You can get it from there. And
+[00:18:05 → 00:18:07] video. You can get it from there. And now the next thing is uh
+[00:18:07 → 00:18:07] now the next thing is uh
+[00:18:07 → 00:18:09] now the next thing is uh let's open up our Cursor. So
+[00:18:09 → 00:18:10] let's open up our Cursor. So
+[00:18:10 → 00:18:11] let's open up our Cursor. So I already reached the step but if you
+[00:18:11 → 00:18:11] I already reached the step but if you
+[00:18:11 → 00:18:13] I already reached the step but if you are using Cursor for the first time,
+[00:18:13 → 00:18:13] are using Cursor for the first time,
+[00:18:13 → 00:18:15] are using Cursor for the first time, either you will be on a screen that
+[00:18:15 → 00:18:15] either you will be on a screen that
+[00:18:15 → 00:18:17] either you will be on a screen that looks something like this.
+[00:18:17 → 00:18:17] looks something like this.
+[00:18:17 → 00:18:18] looks something like this. Uh
+[00:18:18 → 00:18:20] Uh so
+[00:18:20 → 00:18:20] so
+[00:18:20 → 00:18:22] so So basically a new window where you can
+[00:18:22 → 00:18:22] So basically a new window where you can
+[00:18:22 → 00:18:24] So basically a new window where you can create a new folder, you can open a new
+[00:18:24 → 00:18:25] create a new folder, you can open a new
+[00:18:25 → 00:18:27] create a new folder, you can open a new folder. You can create a new project
+[00:18:27 → 00:18:27] folder. You can create a new project
+[00:18:27 → 00:18:28] folder. You can create a new project here.
+[00:18:28 → 00:18:30] here. I have already created a new project
+[00:18:30 → 00:18:30] I have already created a new project
+[00:18:30 → 00:18:32] I have already created a new project which is basic which basically means
+[00:18:32 → 00:18:32] which is basic which basically means
+[00:18:32 → 00:18:34] which is basic which basically means creating a folder.
+[00:18:34 → 00:18:34] creating a folder.
+[00:18:34 → 00:18:36] creating a folder. And once you have done that, then I
+[00:18:36 → 00:18:36] And once you have done that, then I
+[00:18:36 → 00:18:38] And once you have done that, then I would recommend you to continue on this
+[00:18:38 → 00:18:38] would recommend you to continue on this
+[00:18:38 → 00:18:40] would recommend you to continue on this agent window. So if you just click on
+[00:18:40 → 00:18:40] agent window. So if you just click on
+[00:18:40 → 00:18:41] agent window. So if you just click on this
+[00:18:41 → 00:18:41] this
+[00:18:41 → 00:18:43] this button on top right agent window, you
+[00:18:43 → 00:18:43] button on top right agent window, you
+[00:18:43 → 00:18:45] button on top right agent window, you will directly land over here.
+[00:18:45 → 00:18:45] will directly land over here.
+[00:18:45 → 00:18:48] will directly land over here. Wait, let me check if
+[00:18:48 → 00:18:48] Wait, let me check if
+[00:18:48 → 00:18:49] Wait, let me check if uh yep.
+[00:18:49 → 00:18:49] uh yep.
+[00:18:49 → 00:18:50] uh yep. Okay. So
+[00:18:50 → 00:18:50] Okay. So
+[00:18:50 → 00:18:53] Okay. So now I will finally add my own video over
+[00:18:53 → 00:18:53] now I will finally add my own video over
+[00:18:53 → 00:18:56] now I will finally add my own video over here as well. Uh
+[00:18:56 → 00:18:56] here as well. Uh
+[00:18:56 → 00:18:59] here as well. Uh And I hope with that the entire setup is
+[00:18:59 → 00:19:00] And I hope with that the entire setup is
+[00:19:00 → 00:19:04] And I hope with that the entire setup is fine. So let me just minimize myself and
+[00:19:04 → 00:19:04] fine. So let me just minimize myself and
+[00:19:04 → 00:19:06] fine. So let me just minimize myself and thanks Shivan for letting me know.
+[00:19:06 → 00:19:06] thanks Shivan for letting me know.
+[00:19:06 → 00:19:07] thanks Shivan for letting me know. Uh
+[00:19:07 → 00:19:09] Uh Uh really appreciate you guys sticking
+[00:19:09 → 00:19:09] Uh really appreciate you guys sticking
+[00:19:09 → 00:19:12] Uh really appreciate you guys sticking around even after so many hassles. But
+[00:19:12 → 00:19:12] around even after so many hassles. But
+[00:19:12 → 00:19:15] around even after so many hassles. But and yeah, like I I promise you it's
+[00:19:15 → 00:19:15] and yeah, like I I promise you it's
+[00:19:15 → 00:19:16] and yeah, like I I promise you it's going to be fun. You are going to learn
+[00:19:16 → 00:19:16] going to be fun. You are going to learn
+[00:19:16 → 00:19:18] going to be fun. You are going to learn something new and hopefully I will learn
+[00:19:18 → 00:19:18] something new and hopefully I will learn
+[00:19:18 → 00:19:20] something new and hopefully I will learn also something new out of it.
+[00:19:20 → 00:19:20] also something new out of it.
+[00:19:20 → 00:19:24] also something new out of it. So, yes. Now my video's there.
+[00:19:24 → 00:19:24] So, yes. Now my video's there.
+[00:19:24 → 00:19:26] So, yes. Now my video's there. So, I will keep moving it around based
+[00:19:26 → 00:19:26] So, I will keep moving it around based
+[00:19:26 → 00:19:28] So, I will keep moving it around based on, you know, wherever
+[00:19:28 → 00:19:28] on, you know, wherever
+[00:19:28 → 00:19:30] on, you know, wherever you know, I which part of the screen I
+[00:19:30 → 00:19:30] you know, I which part of the screen I
+[00:19:30 → 00:19:34] you know, I which part of the screen I need to show. So, now we are moving on
+[00:19:34 → 00:19:34] need to show. So, now we are moving on
+[00:19:34 → 00:19:36] need to show. So, now we are moving on to the agent's window. So, I will just
+[00:19:36 → 00:19:36] to the agent's window. So, I will just
+[00:19:36 → 00:19:38] to the agent's window. So, I will just close this window and then we will
+[00:19:38 → 00:19:38] close this window and then we will
+[00:19:38 → 00:19:40] close this window and then we will continue on the agent's window.
+[00:19:40 → 00:19:40] continue on the agent's window.
+[00:19:40 → 00:19:43] continue on the agent's window. So, we are already within the folder
+[00:19:43 → 00:19:43] So, we are already within the folder
+[00:19:43 → 00:19:45] So, we are already within the folder that we just created Hermes WhatsApp
+[00:19:45 → 00:19:45] that we just created Hermes WhatsApp
+[00:19:45 → 00:19:46] that we just created Hermes WhatsApp Live.
+[00:19:46 → 00:19:46] Live.
+[00:19:46 → 00:19:47] Live. And
+[00:19:47 → 00:19:49] And I will the first thing I will do is I
+[00:19:49 → 00:19:49] I will the first thing I will do is I
+[00:19:49 → 00:19:51] I will the first thing I will do is I will
+[00:19:51 → 00:19:51] will
+[00:19:51 → 00:19:52] will basically
+[00:19:52 → 00:19:52] basically
+[00:19:52 → 00:19:55] basically connect it with the GitHub repository
+[00:19:55 → 00:19:55] connect it with the GitHub repository
+[00:19:55 → 00:19:56] connect it with the GitHub repository that
+[00:19:56 → 00:19:56] that
+[00:19:56 → 00:20:00] that we have. So, I will first tell it we are

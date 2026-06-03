@@ -1,0 +1,213 @@
+# Segment 02: 00:05:00 → 00:10:00
+
+[00:04:57 → 00:05:00] So, cool. Let's get started. So, for building out this agent, there are three
+[00:05:00 → 00:05:00] building out this agent, there are three
+[00:05:00 → 00:05:02] building out this agent, there are three major things that are needed. Like, we
+[00:05:02 → 00:05:02] major things that are needed. Like, we
+[00:05:02 → 00:05:04] major things that are needed. Like, we start with WhatsApp. You have WhatsApp,
+[00:05:04 → 00:05:04] start with WhatsApp. You have WhatsApp,
+[00:05:04 → 00:05:07] start with WhatsApp. You have WhatsApp, then the next thing is we would be using
+[00:05:07 → 00:05:07] then the next thing is we would be using
+[00:05:07 → 00:05:09] then the next thing is we would be using a mechanism for joining our agent with a
+[00:05:09 → 00:05:09] a mechanism for joining our agent with a
+[00:05:09 → 00:05:11] a mechanism for joining our agent with a WhatsApp. And this is where a layer
+[00:05:11 → 00:05:12] WhatsApp. And this is where a layer
+[00:05:12 → 00:05:14] WhatsApp. And this is where a layer called Capso comes in. And then we will
+[00:05:14 → 00:05:14] called Capso comes in. And then we will
+[00:05:14 → 00:05:15] called Capso comes in. And then we will be
+[00:05:15 → 00:05:15] be
+[00:05:15 → 00:05:18] be adding it on top of Hermes agent. So,
+[00:05:18 → 00:05:18] adding it on top of Hermes agent. So,
+[00:05:18 → 00:05:19] adding it on top of Hermes agent. So, you would have heard of all these
+[00:05:19 → 00:05:20] you would have heard of all these
+[00:05:20 → 00:05:22] you would have heard of all these personal agents that
+[00:05:22 → 00:05:22] personal agents that
+[00:05:22 → 00:05:24] personal agents that are now really really popular. It
+[00:05:24 → 00:05:24] are now really really popular. It
+[00:05:24 → 00:05:26] are now really really popular. It started with Open Claw and then a much
+[00:05:26 → 00:05:26] started with Open Claw and then a much
+[00:05:26 → 00:05:28] started with Open Claw and then a much more powerful and secure version of it
+[00:05:28 → 00:05:28] more powerful and secure version of it
+[00:05:28 → 00:05:33] more powerful and secure version of it called Hermes agent came in. And uh
+[00:05:33 → 00:05:33] called Hermes agent came in. And uh
+[00:05:33 → 00:05:36] called Hermes agent came in. And uh it is independently very very powerful,
+[00:05:36 → 00:05:36] it is independently very very powerful,
+[00:05:36 → 00:05:39] it is independently very very powerful, but when you connect it with WhatsApp,
+[00:05:39 → 00:05:39] but when you connect it with WhatsApp,
+[00:05:39 → 00:05:41] but when you connect it with WhatsApp, it becomes really accessible. So, that
+[00:05:41 → 00:05:41] it becomes really accessible. So, that
+[00:05:41 → 00:05:44] it becomes really accessible. So, that is what we are going to do today and it
+[00:05:44 → 00:05:44] is what we are going to do today and it
+[00:05:44 → 00:05:47] is what we are going to do today and it can directly talk with LLMs, with Open
+[00:05:47 → 00:05:47] can directly talk with LLMs, with Open
+[00:05:47 → 00:05:49] can directly talk with LLMs, with Open AI, with Claude, and it also have this
+[00:05:49 → 00:05:49] AI, with Claude, and it also have this
+[00:05:49 → 00:05:51] AI, with Claude, and it also have this personal tools, and then it responds
+[00:05:51 → 00:05:51] personal tools, and then it responds
+[00:05:51 → 00:05:53] personal tools, and then it responds back to you on WhatsApp.
+[00:05:53 → 00:05:53] back to you on WhatsApp.
+[00:05:53 → 00:05:57] back to you on WhatsApp. So, that's the entire agent that we are
+[00:05:57 → 00:05:57] So, that's the entire agent that we are
+[00:05:57 → 00:05:58] So, that's the entire agent that we are going to build out.
+[00:05:58 → 00:05:58] going to build out.
+[00:05:58 → 00:06:01] going to build out. Uh now, uh everything, like all the code
+[00:06:01 → 00:06:01] Uh now, uh everything, like all the code
+[00:06:01 → 00:06:04] Uh now, uh everything, like all the code that we would be creating right now, uh
+[00:06:04 → 00:06:04] that we would be creating right now, uh
+[00:06:04 → 00:06:06] that we would be creating right now, uh I would be pushing this on this uh
+[00:06:06 → 00:06:06] I would be pushing this on this uh
+[00:06:06 → 00:06:08] I would be pushing this on this uh GitHub repository. So, you can get it
+[00:06:08 → 00:06:08] GitHub repository. So, you can get it
+[00:06:08 → 00:06:10] GitHub repository. So, you can get it from here, uh you know, anytime you get
+[00:06:10 → 00:06:10] from here, uh you know, anytime you get
+[00:06:10 → 00:06:12] from here, uh you know, anytime you get stuck, you can just go on this
+[00:06:12 → 00:06:12] stuck, you can just go on this
+[00:06:12 → 00:06:14] stuck, you can just go on this repository and check like what happened
+[00:06:14 → 00:06:14] repository and check like what happened
+[00:06:14 → 00:06:16] repository and check like what happened differently in my code that it's
+[00:06:16 → 00:06:16] differently in my code that it's
+[00:06:16 → 00:06:18] differently in my code that it's working, or like what exactly
+[00:06:18 → 00:06:18] working, or like what exactly
+[00:06:18 → 00:06:19] working, or like what exactly uh
+[00:06:19 → 00:06:21] uh you need to fix there. Now, uh this
+[00:06:21 → 00:06:21] you need to fix there. Now, uh this
+[00:06:21 → 00:06:23] you need to fix there. Now, uh this document has this code, so let me
+[00:06:23 → 00:06:23] document has this code, so let me
+[00:06:23 → 00:06:25] document has this code, so let me quickly share this document in the
+[00:06:25 → 00:06:25] quickly share this document in the
+[00:06:25 → 00:06:28] quickly share this document in the description uh in the description of
+[00:06:28 → 00:06:28] description uh in the description of
+[00:06:28 → 00:07:02] description uh in the description of this stream. So, let's open up YouTube.
+[00:07:02 → 00:07:04] So, you would be able to get this
+[00:07:04 → 00:07:06] So, you would be able to get this document from the description here. Uh
+[00:07:06 → 00:07:06] document from the description here. Uh
+[00:07:06 → 00:07:11] document from the description here. Uh let me save this.
+[00:07:11 → 00:07:14] Awesome. So, now we are all set. So,
+[00:07:14 → 00:07:16] Awesome. So, now we are all set. So, let's start with the entire process.
+[00:07:16 → 00:07:16] let's start with the entire process.
+[00:07:16 → 00:07:17] let's start with the entire process. Like, uh
+[00:07:17 → 00:07:17] Like, uh
+[00:07:17 → 00:07:19] Like, uh so,
+[00:07:19 → 00:07:19] so,
+[00:07:19 → 00:07:21] so, our tech stack for this would be the
+[00:07:21 → 00:07:21] our tech stack for this would be the
+[00:07:21 → 00:07:24] our tech stack for this would be the Hermes agent Capso, and uh all the
+[00:07:24 → 00:07:24] Hermes agent Capso, and uh all the
+[00:07:24 → 00:07:27] Hermes agent Capso, and uh all the things that I already talked about. Uh
+[00:07:27 → 00:07:27] things that I already talked about. Uh
+[00:07:27 → 00:07:29] things that I already talked about. Uh then, there are three more things that
+[00:07:29 → 00:07:29] then, there are three more things that
+[00:07:29 → 00:07:31] then, there are three more things that we did not cover so far. The uh first
+[00:07:31 → 00:07:31] we did not cover so far. The uh first
+[00:07:31 → 00:07:33] we did not cover so far. The uh first one is Cursor. We'll be using it for
+[00:07:33 → 00:07:33] one is Cursor. We'll be using it for
+[00:07:33 → 00:07:36] one is Cursor. We'll be using it for writing code, and you can use, honestly,
+[00:07:36 → 00:07:36] writing code, and you can use, honestly,
+[00:07:36 → 00:07:37] writing code, and you can use, honestly, Claude
+[00:07:37 → 00:07:37] Claude
+[00:07:37 → 00:07:40] Claude or Codex or any other AI code editor for
+[00:07:40 → 00:07:40] or Codex or any other AI code editor for
+[00:07:40 → 00:07:42] or Codex or any other AI code editor for it. Uh all we have to do is just drop
+[00:07:42 → 00:07:42] it. Uh all we have to do is just drop
+[00:07:42 → 00:07:45] it. Uh all we have to do is just drop prompts. Next is uh we would be using
+[00:07:45 → 00:07:45] prompts. Next is uh we would be using
+[00:07:45 → 00:07:47] prompts. Next is uh we would be using open AI as our LLM. So, this is
+[00:07:47 → 00:07:47] open AI as our LLM. So, this is
+[00:07:47 → 00:07:51] open AI as our LLM. So, this is basically what powers the Hermes agent.
+[00:07:51 → 00:07:51] basically what powers the Hermes agent.
+[00:07:51 → 00:07:54] basically what powers the Hermes agent. And then finally we'll be deploying all
+[00:07:54 → 00:07:54] And then finally we'll be deploying all
+[00:07:54 → 00:07:56] And then finally we'll be deploying all our code on fly.io, which would be
+[00:07:56 → 00:07:56] our code on fly.io, which would be
+[00:07:56 → 00:07:58] our code on fly.io, which would be basically our server on which
+[00:07:58 → 00:07:58] basically our server on which
+[00:07:58 → 00:08:01] basically our server on which all this will like basically where the
+[00:08:01 → 00:08:01] all this will like basically where the
+[00:08:01 → 00:08:03] all this will like basically where the agent lives. Like we are accessing it
+[00:08:03 → 00:08:03] agent lives. Like we are accessing it
+[00:08:03 → 00:08:06] agent lives. Like we are accessing it through WhatsApp, but it is available
+[00:08:06 → 00:08:06] through WhatsApp, but it is available
+[00:08:06 → 00:08:09] through WhatsApp, but it is available all the time at fly.io where all the
+[00:08:09 → 00:08:10] all the time at fly.io where all the
+[00:08:10 → 00:08:12] all the time at fly.io where all the different aspects of it like its memory
+[00:08:12 → 00:08:12] different aspects of it like its memory
+[00:08:12 → 00:08:14] different aspects of it like its memory is being maintained.
+[00:08:14 → 00:08:14] is being maintained.
+[00:08:14 → 00:08:15] is being maintained. So, cool.
+[00:08:15 → 00:08:15] So, cool.
+[00:08:15 → 00:08:17] So, cool. So, the first thing over here is we'll
+[00:08:17 → 00:08:17] So, the first thing over here is we'll
+[00:08:17 → 00:08:20] So, the first thing over here is we'll start within cursor.
+[00:08:20 → 00:08:20] start within cursor.
+[00:08:20 → 00:08:24] start within cursor. Now, I will quickly open up my cursor.
+[00:08:24 → 00:08:24] Now, I will quickly open up my cursor.
+[00:08:24 → 00:08:30] Now, I will quickly open up my cursor. And I see there is no chart.
+[00:08:30 → 00:08:34] Cool. So, let me open up my cursor.
+[00:08:34 → 00:08:36] Cool. So, let me open up my cursor. So, this is basically the agent
+[00:08:36 → 00:08:36] So, this is basically the agent
+[00:08:36 → 00:08:38] So, this is basically the agent workflow. Like either you will be on
+[00:08:38 → 00:08:38] workflow. Like either you will be on
+[00:08:38 → 00:08:40] workflow. Like either you will be on this screen
+[00:08:40 → 00:08:40] this screen
+[00:08:40 → 00:08:42] this screen or you like your screen would look
+[00:08:42 → 00:08:42] or you like your screen would look
+[00:08:42 → 00:08:51] or you like your screen would look something like this.
+[00:08:51 → 00:08:53] Yeah, either you would be on this editor
+[00:08:53 → 00:08:54] Yeah, either you would be on this editor screen.
+[00:08:54 → 00:08:54] screen.
+[00:08:54 → 00:08:59] screen. So, on this editor screen
+[00:08:59 → 00:09:00] So, yes, either you would be on this
+[00:09:00 → 00:09:03] So, yes, either you would be on this screen. I have a pro plan of cursor, but
+[00:09:03 → 00:09:03] screen. I have a pro plan of cursor, but
+[00:09:03 → 00:09:05] screen. I have a pro plan of cursor, but honestly you can do it with the free
+[00:09:05 → 00:09:05] honestly you can do it with the free
+[00:09:05 → 00:09:07] honestly you can do it with the free plan. Like you don't need to spend any
+[00:09:07 → 00:09:07] plan. Like you don't need to spend any
+[00:09:07 → 00:09:09] plan. Like you don't need to spend any money on the tools that you are using
+[00:09:09 → 00:09:09] money on the tools that you are using
+[00:09:09 → 00:09:12] money on the tools that you are using today. Practically you can play around
+[00:09:12 → 00:09:12] today. Practically you can play around
+[00:09:12 → 00:09:14] today. Practically you can play around with the free tier of all of them and
+[00:09:14 → 00:09:14] with the free tier of all of them and
+[00:09:14 → 00:09:16] with the free tier of all of them and still complete what we are building out
+[00:09:16 → 00:09:16] still complete what we are building out
+[00:09:16 → 00:09:17] still complete what we are building out today.
+[00:09:17 → 00:09:17] today.
+[00:09:17 → 00:09:18] today. And there is still chances that you
+[00:09:18 → 00:09:18] And there is still chances that you
+[00:09:18 → 00:09:20] And there is still chances that you might run out of tokens. So, please
+[00:09:20 → 00:09:21] might run out of tokens. So, please
+[00:09:21 → 00:09:23] might run out of tokens. So, please don't quote me on that. So, let's start
+[00:09:23 → 00:09:23] don't quote me on that. So, let's start
+[00:09:23 → 00:09:25] don't quote me on that. So, let's start with this. So, either you will land on
+[00:09:25 → 00:09:25] with this. So, either you will land on
+[00:09:25 → 00:09:27] with this. So, either you will land on the screen if you're using cursor for
+[00:09:27 → 00:09:27] the screen if you're using cursor for
+[00:09:27 → 00:09:29] the screen if you're using cursor for the first time or this is like the agent
+[00:09:29 → 00:09:29] the first time or this is like the agent
+[00:09:29 → 00:09:31] the first time or this is like the agent screen that you would be on.
+[00:09:31 → 00:09:31] screen that you would be on.
+[00:09:31 → 00:09:32] screen that you would be on. So,
+[00:09:32 → 00:09:34] So, what we have to do is we have to set up
+[00:09:34 → 00:09:34] what we have to do is we have to set up
+[00:09:34 → 00:09:37] what we have to do is we have to set up a new project here. I will just click on
+[00:09:37 → 00:09:37] a new project here. I will just click on
+[00:09:37 → 00:09:39] a new project here. I will just click on open project.
+[00:09:39 → 00:09:39] open project.
+[00:09:39 → 00:09:41] open project. And this will take me to my file
+[00:09:41 → 00:09:41] And this will take me to my file
+[00:09:41 → 00:09:43] And this will take me to my file explorer.
+[00:09:43 → 00:09:43] explorer.
+[00:09:43 → 00:09:45] explorer. If you are using Windows, the process
+[00:09:45 → 00:09:45] If you are using Windows, the process
+[00:09:45 → 00:09:47] If you are using Windows, the process would very much look the same. And over
+[00:09:47 → 00:09:47] would very much look the same. And over
+[00:09:47 → 00:09:49] would very much look the same. And over here, I will just create a new folder. I
+[00:09:49 → 00:09:49] here, I will just create a new folder. I
+[00:09:49 → 00:09:53] here, I will just create a new folder. I will call it Hermes WhatsApp
+[00:09:53 → 00:09:53] will call it Hermes WhatsApp
+[00:09:53 → 00:09:56] will call it Hermes WhatsApp live.
+[00:09:56 → 00:09:56] live.
+[00:09:56 → 00:09:59] live. And this is where all our code will live
+[00:09:59 → 00:09:59] And this is where all our code will live
+[00:09:59 → 00:10:00] And this is where all our code will live locally.

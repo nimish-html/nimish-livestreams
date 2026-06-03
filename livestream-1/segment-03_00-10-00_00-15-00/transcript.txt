@@ -1,0 +1,132 @@
+# Segment 03: 00:10:00 → 00:15:00
+
+[00:09:59 → 00:10:00] And this is where all our code will live locally.
+[00:10:00 → 00:10:00] locally.
+[00:10:00 → 00:10:04] locally. And then we will update this along with
+[00:10:04 → 00:10:04] And then we will update this along with
+[00:10:04 → 00:10:06] And then we will update this along with our GitHub repository. So I would
+[00:10:06 → 00:10:06] our GitHub repository. So I would
+[00:10:06 → 00:10:09] our GitHub repository. So I would recommend you to you know as soon as you
+[00:10:09 → 00:10:09] recommend you to you know as soon as you
+[00:10:09 → 00:10:11] recommend you to you know as soon as you create this repository, you also go on
+[00:10:11 → 00:10:11] create this repository, you also go on
+[00:10:11 → 00:10:12] create this repository, you also go on your GitHub.
+[00:10:12 → 00:10:12] your GitHub.
+[00:10:12 → 00:10:14] your GitHub. So if you have never used GitHub, it's
+[00:10:14 → 00:10:14] So if you have never used GitHub, it's
+[00:10:14 → 00:10:18] So if you have never used GitHub, it's basically like Google Drive for code. So
+[00:10:18 → 00:10:18] basically like Google Drive for code. So
+[00:10:18 → 00:10:20] basically like Google Drive for code. So all your local code would then be on a
+[00:10:20 → 00:10:20] all your local code would then be on a
+[00:10:20 → 00:10:22] all your local code would then be on a cloud
+[00:10:22 → 00:10:22] cloud
+[00:10:22 → 00:10:24] cloud cloud. So
+[00:10:24 → 00:10:24] cloud. So
+[00:10:24 → 00:10:26] cloud. So you know with time if you mess up or
+[00:10:26 → 00:10:26] you know with time if you mess up or
+[00:10:26 → 00:10:28] you know with time if you mess up or your local files are deleted, your code
+[00:10:28 → 00:10:28] your local files are deleted, your code
+[00:10:28 → 00:10:31] your local files are deleted, your code is still secure. And this also helps in
+[00:10:31 → 00:10:31] is still secure. And this also helps in
+[00:10:31 → 00:10:34] is still secure. And this also helps in other tools like fly.io accessing your
+[00:10:34 → 00:10:34] other tools like fly.io accessing your
+[00:10:34 → 00:10:36] other tools like fly.io accessing your code system.
+[00:10:36 → 00:10:36] code system.
+[00:10:36 → 00:10:39] code system. So I have already created a repository
+[00:10:39 → 00:10:39] So I have already created a repository
+[00:10:39 → 00:10:42] So I have already created a repository for this. So I will just copy the link.
+[00:10:42 → 00:10:42] for this. So I will just copy the link.
+[00:10:42 → 00:10:44] for this. So I will just copy the link. And I will drop it in the agent window
+[00:10:44 → 00:10:44] And I will drop it in the agent window
+[00:10:44 → 00:10:46] And I will drop it in the agent window here. So this is like one way of how you
+[00:10:46 → 00:10:47] here. So this is like one way of how you
+[00:10:47 → 00:10:49] here. So this is like one way of how you can use cursor.
+[00:10:49 → 00:10:49] can use cursor.
+[00:10:49 → 00:10:51] can use cursor. A much more
+[00:10:51 → 00:10:51] A much more
+[00:10:51 → 00:10:53] A much more user-friendlier way would be to use it
+[00:10:53 → 00:10:53] user-friendlier way would be to use it
+[00:10:53 → 00:10:55] user-friendlier way would be to use it through the agent window. So you will
+[00:10:55 → 00:10:55] through the agent window. So you will
+[00:10:55 → 00:10:57] through the agent window. So you will just see a icon on top right if you are
+[00:10:57 → 00:10:57] just see a icon on top right if you are
+[00:10:57 → 00:10:59] just see a icon on top right if you are not already on agent window.
+[00:10:59 → 00:10:59] not already on agent window.
+[00:10:59 → 00:11:00] not already on agent window. And when you click on it, we are just
+[00:11:00 → 00:11:00] And when you click on it, we are just
+[00:11:00 → 00:11:02] And when you click on it, we are just redirected to this screen.
+[00:11:02 → 00:11:02] redirected to this screen.
+[00:11:02 → 00:11:05] redirected to this screen. So over here, I will also open the
+[00:11:05 → 00:11:05] So over here, I will also open the
+[00:11:05 → 00:11:08] So over here, I will also open the folder that we just created.
+[00:11:08 → 00:11:08] folder that we just created.
+[00:11:08 → 00:11:14] folder that we just created. So I will just search for this.
+[00:11:25 → 00:11:27] Okay.
+[00:11:27 → 00:11:29] Okay. Thanks a lot.
+[00:11:29 → 00:11:30] Thanks a lot.
+[00:11:30 → 00:11:32] Thanks a lot. Everyone like I think I missed
+[00:11:32 → 00:11:33] Everyone like I think I missed
+[00:11:33 → 00:11:35] Everyone like I think I missed that my screen is not moving. So, let me
+[00:11:35 → 00:11:35] that my screen is not moving. So, let me
+[00:11:35 → 00:11:39] that my screen is not moving. So, let me just check this.
+[00:11:39 → 00:11:47] So, this captures the
+[00:11:47 → 00:11:48] Also, this is the first time I'm doing
+[00:11:48 → 00:11:51] Also, this is the first time I'm doing it. So, thanks a lot for everyone who is
+[00:11:51 → 00:11:51] it. So, thanks a lot for everyone who is
+[00:11:51 → 00:11:53] it. So, thanks a lot for everyone who is being patient so far.
+[00:11:53 → 00:11:53] being patient so far.
+[00:11:53 → 00:11:53] being patient so far. Uh
+[00:11:53 → 00:11:56] Uh let me try doing this again.
+[00:11:56 → 00:11:56] let me try doing this again.
+[00:11:56 → 00:11:59] let me try doing this again. So, let's open up the cursor. Now, I
+[00:11:59 → 00:11:59] So, let's open up the cursor. Now, I
+[00:11:59 → 00:12:02] So, let's open up the cursor. Now, I will just quickly go on the
+[00:12:02 → 00:12:03] will just quickly go on the
+[00:12:03 → 00:12:05] will just quickly go on the stream and check if it is showing up
+[00:12:05 → 00:12:05] stream and check if it is showing up
+[00:12:05 → 00:12:29] stream and check if it is showing up fine.
+[00:12:29 → 00:12:31] Okay, I really see that my screen wasn't
+[00:12:31 → 00:12:33] Okay, I really see that my screen wasn't visible here.
+[00:12:33 → 00:12:33] visible here.
+[00:12:33 → 00:12:42] visible here. Uh
+[00:12:42 → 00:12:44] Yeah.
+[00:12:44 → 00:12:58] Yeah. So,
+[00:12:58 → 00:13:02] Okay. So, this is gone. Let's see if I
+[00:13:02 → 00:13:05] Okay. So, this is gone. Let's see if I remove this video capture again.
+[00:13:05 → 00:13:05] remove this video capture again.
+[00:13:05 → 00:13:07] remove this video capture again. And
+[00:13:07 → 00:13:20] And Yeah.
+[00:13:21 → 00:13:22] Okay, hopefully I think you can see me
+[00:13:22 → 00:13:25] Okay, hopefully I think you can see me now. Uh let's try again for the screen
+[00:13:25 → 00:13:25] now. Uh let's try again for the screen
+[00:13:25 → 00:13:26] now. Uh let's try again for the screen as well.
+[00:13:26 → 00:13:26] as well.
+[00:13:26 → 00:13:29] as well. So, I will put myself on the corner,
+[00:13:29 → 00:13:29] So, I will put myself on the corner,
+[00:13:29 → 00:13:32] So, I will put myself on the corner, then I will remove this layer as well.
+[00:13:32 → 00:13:32] then I will remove this layer as well.
+[00:13:32 → 00:13:57] then I will remove this layer as well. And let's try doing it again.
+[00:13:57 → 00:13:59] So, I guess with this,
+[00:13:59 → 00:14:01] So, I guess with this, uh the entire screen should be visible.
+[00:14:01 → 00:14:01] uh the entire screen should be visible.
+[00:14:01 → 00:14:03] uh the entire screen should be visible. Let's do a quick check.
+[00:14:03 → 00:14:03] Let's do a quick check.
+[00:14:03 → 00:14:04] Let's do a quick check. Uh
+[00:14:04 → 00:14:05] Uh you know, if you can let me know in the
+[00:14:05 → 00:14:05] you know, if you can let me know in the
+[00:14:05 → 00:14:08] you know, if you can let me know in the comments if the screen shows up now,
+[00:14:08 → 00:14:08] comments if the screen shows up now,
+[00:14:08 → 00:14:10] comments if the screen shows up now, that would be really helpful. So, let me
+[00:14:10 → 00:14:10] that would be really helpful. So, let me
+[00:14:10 → 00:14:25] that would be really helpful. So, let me just set up the frame here.
+[00:14:25 → 00:14:28] Okay, need to get this layer in front.
+[00:14:28 → 00:14:32] Okay, need to get this layer in front. So,
+[00:14:32 → 00:14:35] So, let's remove it for now, and then
+[00:14:35 → 00:14:37] So, let's remove it for now, and then let's add it
+[00:14:37 → 00:14:37] let's add it
+[00:14:37 → 00:14:40] let's add it back here.
+[00:14:44 → 00:14:47] Okay. Uh so, let's see if my cursor window is
+[00:14:47 → 00:14:47] Uh so, let's see if my cursor window is
+[00:14:47 → 00:14:50] Uh so, let's see if my cursor window is now visible. Uh
+[00:14:50 → 00:14:50] now visible. Uh
+[00:14:50 → 00:15:12] now visible. Uh can anyone in the chat let me know?

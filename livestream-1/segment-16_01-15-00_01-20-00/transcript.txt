@@ -1,0 +1,184 @@
+# Segment 16: 01:15:00 → 01:20:00
+
+[01:14:57 → 01:15:00] error that we are getting here. So, let's refresh this.
+[01:15:00 → 01:15:02] And yes,
+[01:15:02 → 01:15:07] And yes, let's go on to the error page and
+[01:15:07 → 01:15:09] let's copy the error that we are getting
+[01:15:09 → 01:15:13] let's copy the error that we are getting here.
+[01:15:13 → 01:15:15] And let's paste this error.
+[01:15:15 → 01:15:18] And let's paste this error. Here are the errors
+[01:15:18 → 01:15:18] Here are the errors
+[01:15:18 → 01:15:24] Here are the errors we got on fly.io.
+[01:15:24 → 01:15:26] Meanwhile,
+[01:15:26 → 01:15:30] Meanwhile, all the secrets
+[01:15:30 → 01:15:31] are
+[01:15:31 → 01:15:43] are now deployed on fly.io.
+[01:15:43 → 01:15:45] We have been live for more than an hour
+[01:15:45 → 01:15:47] We have been live for more than an hour now,
+[01:15:47 → 01:15:47] now,
+[01:15:47 → 01:15:49] now, which is actually uh pretty less than
+[01:15:49 → 01:15:49] which is actually uh pretty less than
+[01:15:49 → 01:15:51] which is actually uh pretty less than how much time it takes you to create
+[01:15:51 → 01:15:51] how much time it takes you to create
+[01:15:51 → 01:15:54] how much time it takes you to create most of these agents. Uh so, this is
+[01:15:54 → 01:15:54] most of these agents. Uh so, this is
+[01:15:54 → 01:15:56] most of these agents. Uh so, this is like the initial part and then now
+[01:15:56 → 01:15:56] like the initial part and then now
+[01:15:56 → 01:15:57] like the initial part and then now in some
+[01:15:57 → 01:15:57] in some
+[01:15:57 → 01:15:59] in some And now
+[01:15:59 → 01:15:59] And now
+[01:15:59 → 01:16:00] And now uh
+[01:16:00 → 01:16:02] uh in the uh upcoming part of this series,
+[01:16:02 → 01:16:02] in the uh upcoming part of this series,
+[01:16:02 → 01:16:06] in the uh upcoming part of this series, like we would be uh making this agent
+[01:16:06 → 01:16:06] like we would be uh making this agent
+[01:16:06 → 01:16:09] like we would be uh making this agent customized to specific use cases. And
+[01:16:09 → 01:16:09] customized to specific use cases. And
+[01:16:09 → 01:16:10] customized to specific use cases. And for that, we would be using different
+[01:16:10 → 01:16:10] for that, we would be using different
+[01:16:10 → 01:16:14] for that, we would be using different processes. But,
+[01:16:14 → 01:16:17] but yeah, like uh through uh through
+[01:16:17 → 01:16:19] but yeah, like uh through uh through this series, like I would want to keep
+[01:16:19 → 01:16:19] this series, like I would want to keep
+[01:16:19 → 01:16:23] this series, like I would want to keep myself and uh a bunch of you accountable
+[01:16:23 → 01:16:23] myself and uh a bunch of you accountable
+[01:16:23 → 01:16:26] myself and uh a bunch of you accountable on creating these agents because uh you
+[01:16:26 → 01:16:26] on creating these agents because uh you
+[01:16:26 → 01:16:29] on creating these agents because uh you know, definitely this is the way that
+[01:16:29 → 01:16:29] know, definitely this is the way that
+[01:16:29 → 01:16:31] know, definitely this is the way that future is moving towards. Like, I
+[01:16:31 → 01:16:31] future is moving towards. Like, I
+[01:16:31 → 01:16:34] future is moving towards. Like, I personally used to pay a trainer 9,000
+[01:16:34 → 01:16:34] personally used to pay a trainer 9,000
+[01:16:34 → 01:16:38] personally used to pay a trainer 9,000 bucks a month, which is around uh $120
+[01:16:38 → 01:16:38] bucks a month, which is around uh $120
+[01:16:38 → 01:16:40] bucks a month, which is around uh $120 every month for being my personal
+[01:16:40 → 01:16:40] every month for being my personal
+[01:16:40 → 01:16:43] every month for being my personal trainer. And now, honestly, like I can
+[01:16:43 → 01:16:43] trainer. And now, honestly, like I can
+[01:16:43 → 01:16:45] trainer. And now, honestly, like I can replace everything that I used to do.
+[01:16:45 → 01:16:45] replace everything that I used to do.
+[01:16:45 → 01:16:47] replace everything that I used to do. Basically, they used to remind me of
+[01:16:47 → 01:16:47] Basically, they used to remind me of
+[01:16:47 → 01:16:48] Basically, they used to remind me of doing a workout.
+[01:16:48 → 01:16:48] doing a workout.
+[01:16:48 → 01:16:50] doing a workout. They used to give me feedback on my
+[01:16:50 → 01:16:50] They used to give me feedback on my
+[01:16:50 → 01:16:54] They used to give me feedback on my diet. They used to give me workout plans
+[01:16:54 → 01:16:54] diet. They used to give me workout plans
+[01:16:54 → 01:16:57] diet. They used to give me workout plans every week. They used to tell me that,
+[01:16:57 → 01:16:57] every week. They used to tell me that,
+[01:16:57 → 01:16:59] every week. They used to tell me that, you know, if I'm making progress. So,
+[01:16:59 → 01:16:59] you know, if I'm making progress. So,
+[01:16:59 → 01:17:01] you know, if I'm making progress. So, all of those things can be honestly done
+[01:17:01 → 01:17:01] all of those things can be honestly done
+[01:17:01 → 01:17:03] all of those things can be honestly done with a simple agent. And that does not
+[01:17:03 → 01:17:03] with a simple agent. And that does not
+[01:17:03 → 01:17:06] with a simple agent. And that does not mean that it replaces it. But,
+[01:17:06 → 01:17:06] mean that it replaces it. But,
+[01:17:06 → 01:17:08] mean that it replaces it. But, that
+[01:17:08 → 01:17:10] that makes the process like someone who does
+[01:17:10 → 01:17:10] makes the process like someone who does
+[01:17:10 → 01:17:13] makes the process like someone who does not have the capacity of affording a
+[01:17:13 → 01:17:13] not have the capacity of affording a
+[01:17:13 → 01:17:14] not have the capacity of affording a personal trainer at this point, they can
+[01:17:14 → 01:17:14] personal trainer at this point, they can
+[01:17:14 → 01:17:17] personal trainer at this point, they can create it simply using
+[01:17:17 → 01:17:17] create it simply using
+[01:17:17 → 01:17:20] create it simply using AI. And that's the beauty of it.
+[01:17:20 → 01:17:20] AI. And that's the beauty of it.
+[01:17:20 → 01:17:23] AI. And that's the beauty of it. So, and that stands for businesses as
+[01:17:23 → 01:17:23] So, and that stands for businesses as
+[01:17:23 → 01:17:25] So, and that stands for businesses as well. Like right now, I think doing
+[01:17:25 → 01:17:25] well. Like right now, I think doing
+[01:17:25 → 01:17:27] well. Like right now, I think doing taxes is something that I spent so much
+[01:17:27 → 01:17:27] taxes is something that I spent so much
+[01:17:27 → 01:17:30] taxes is something that I spent so much time on. And I know like AI can do a
+[01:17:30 → 01:17:30] time on. And I know like AI can do a
+[01:17:30 → 01:17:32] time on. And I know like AI can do a pretty good job at it.
+[01:17:32 → 01:17:32] pretty good job at it.
+[01:17:32 → 01:17:33] pretty good job at it. So,
+[01:17:33 → 01:17:35] So, I think that those that is one of the
+[01:17:35 → 01:17:35] I think that those that is one of the
+[01:17:35 → 01:17:38] I think that those that is one of the things I would want to work on next.
+[01:17:38 → 01:17:38] things I would want to work on next.
+[01:17:38 → 01:17:42] things I would want to work on next. So, let's see it is still working on
+[01:17:42 → 01:17:42] So, let's see it is still working on
+[01:17:42 → 01:17:44] So, let's see it is still working on fixing the errors here.
+[01:17:44 → 01:17:44] fixing the errors here.
+[01:17:44 → 01:17:46] fixing the errors here. Meanwhile, I will check whether it
+[01:17:46 → 01:17:46] Meanwhile, I will check whether it
+[01:17:46 → 01:17:49] Meanwhile, I will check whether it Can you also check
+[01:17:49 → 01:17:50] Can you also check
+[01:17:50 → 01:17:52] Can you also check if we are done
+[01:17:52 → 01:17:52] if we are done
+[01:17:52 → 01:17:54] if we are done with
+[01:17:54 → 01:17:54] with
+[01:17:54 → 01:17:55] with all these steps
+[01:17:55 → 01:17:56] all these steps
+[01:17:56 → 01:17:57] all these steps of our
+[01:17:57 → 01:17:57] of our
+[01:17:57 → 01:18:00] of our plan.
+[01:18:00 → 01:18:02] Root cause gaps are secret source and
+[01:18:02 → 01:18:06] Root cause gaps are secret source and fly bird left in stage status. So, okay.
+[01:18:06 → 01:18:06] fly bird left in stage status. So, okay.
+[01:18:06 → 01:18:09] fly bird left in stage status. So, okay. So, I think they are still on staging
+[01:18:09 → 01:18:09] So, I think they are still on staging
+[01:18:09 → 01:18:12] So, I think they are still on staging status. Okay, now our agent is deployed.
+[01:18:12 → 01:18:12] status. Okay, now our agent is deployed.
+[01:18:12 → 01:18:15] status. Okay, now our agent is deployed. It is running fine. So, let's come back
+[01:18:15 → 01:18:15] It is running fine. So, let's come back
+[01:18:15 → 01:18:16] It is running fine. So, let's come back here.
+[01:18:16 → 01:18:27] here. Uh
+[01:18:27 → 01:18:29] Let's check our plan. Like if we are
+[01:18:29 → 01:18:31] Let's check our plan. Like if we are done through this. Like once we are done
+[01:18:31 → 01:18:31] done through this. Like once we are done
+[01:18:31 → 01:18:32] done through this. Like once we are done through this plan, then we will just
+[01:18:32 → 01:18:32] through this plan, then we will just
+[01:18:32 → 01:18:35] through this plan, then we will just quickly test our agent. And then we will
+[01:18:35 → 01:18:35] quickly test our agent. And then we will
+[01:18:35 → 01:18:37] quickly test our agent. And then we will see that if it's running properly or
+[01:18:37 → 01:18:37] see that if it's running properly or
+[01:18:37 → 01:19:11] see that if it's running properly or not.
+[01:19:11 → 01:19:14] So, I have both the agents here. So,
+[01:19:14 → 01:19:16] So, I have both the agents here. So, since we would be using it on the same
+[01:19:16 → 01:19:16] since we would be using it on the same
+[01:19:16 → 01:19:19] since we would be using it on the same WhatsApp number, then that's why like I
+[01:19:19 → 01:19:19] WhatsApp number, then that's why like I
+[01:19:19 → 01:19:22] WhatsApp number, then that's why like I have put up the other agent that I
+[01:19:22 → 01:19:22] have put up the other agent that I
+[01:19:22 → 01:19:24] have put up the other agent that I already have deployed
+[01:19:24 → 01:19:24] already have deployed
+[01:19:24 → 01:19:27] already have deployed on in active status. So, we would know
+[01:19:27 → 01:19:27] on in active status. So, we would know
+[01:19:27 → 01:19:29] on in active status. So, we would know that which agent is actually doing the
+[01:19:29 → 01:19:29] that which agent is actually doing the
+[01:19:29 → 01:19:32] that which agent is actually doing the thing that once that we created just now
+[01:19:32 → 01:19:32] thing that once that we created just now
+[01:19:32 → 01:19:34] thing that once that we created just now or if it's still routing responses
+[01:19:34 → 01:19:34] or if it's still routing responses
+[01:19:34 → 01:19:36] or if it's still routing responses through my older agent.
+[01:19:36 → 01:19:36] through my older agent.
+[01:19:36 → 01:19:38] through my older agent. So,
+[01:19:38 → 01:19:40] So, But yeah, like right now the last one is
+[01:19:40 → 01:19:40] But yeah, like right now the last one is
+[01:19:40 → 01:19:43] But yeah, like right now the last one is inactive. So, I've just
+[01:19:43 → 01:19:43] inactive. So, I've just
+[01:19:43 → 01:19:46] inactive. So, I've just kept it inactive for the entire duration
+[01:19:46 → 01:19:46] kept it inactive for the entire duration
+[01:19:46 → 01:19:48] kept it inactive for the entire duration of while we are trying to get the new
+[01:19:48 → 01:19:48] of while we are trying to get the new
+[01:19:48 → 01:19:50] of while we are trying to get the new agent
+[01:19:50 → 01:19:50] agent
+[01:19:50 → 01:19:51] agent in the setup.
+[01:19:51 → 01:19:51] in the setup.
+[01:19:51 → 01:19:53] in the setup. So, it's done.
+[01:19:53 → 01:19:53] So, it's done.
+[01:19:53 → 01:19:56] So, it's done. So, it's saying you are 75% done bridge
+[01:19:56 → 01:19:56] So, it's saying you are 75% done bridge
+[01:19:56 → 01:19:57] So, it's saying you are 75% done bridge code.
+[01:19:57 → 01:19:57] code.
+[01:19:57 → 01:19:59] code. Okay, and a real the plan trip. You are
+[01:19:59 → 01:19:59] Okay, and a real the plan trip. You are
+[01:19:59 → 01:20:01] Okay, and a real the plan trip. You are roughly three quarters
